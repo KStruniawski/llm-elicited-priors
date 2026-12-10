@@ -1,0 +1,6 @@
+dataset,n,events,prevalence,predictor_columns,auc_full_data_ridge,auc_n80_ridge_mean,auc_n80_sd_over_draws
+BRFSS diabetes (UCI 891),253680,35346,0.139,21,0.82,0.756,0.055
+Hospital readmission < 30 d (UCI 296),101766,11357,0.112,78,0.66,0.537,0.029
+SUPPORT2 hospital death (UCI 880),9105,2360,0.259,37,0.803,0.702,0.039
+IST death within 6 months,19279,4369,0.227,32,0.797,0.73,0.028
+IST death within 14 days,19410,2034,0.105,32,0.808,0.693,0.073

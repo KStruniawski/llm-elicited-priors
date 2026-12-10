@@ -1,0 +1,10 @@
+{
+  "id": "physionet2012_death",
+  "title": "PhysioNet 2012: in-hospital death after an ICU admission",
+  "population": "Adults admitted to an intensive care unit for at least 48 hours; descriptors at admission and measurements taken during the first 48 hours.",
+  "outcome": "death during the hospital stay",
+  "n_pool": 6399,
+  "n_reference": 1600,
+  "events_pool": 898,
+  "n_predictors": 41
+}

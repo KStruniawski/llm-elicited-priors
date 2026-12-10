@@ -1,0 +1,42 @@
+variable,label,type
+age,"Age, years",continuous
+sex_male,Male sex,binary
+height,"Height, cm",continuous
+weight,"Weight at admission, kg",continuous
+icu_coronary_care,Admitted to a coronary care unit (versus a medical ICU),binary
+icu_cardiac_surgery,Admitted to a cardiac surgery recovery unit (versus a medical ICU),binary
+icu_surgical,Admitted to a surgical ICU (versus a medical ICU),binary
+albumin,"Median over the first 48 hours: Serum albumin, g/dL",continuous
+alkaline_phosphatase,"Median over the first 48 hours: Alkaline phosphatase, IU/L",continuous
+alt,"Median over the first 48 hours: Alanine transaminase, IU/L",continuous
+ast,"Median over the first 48 hours: Aspartate transaminase, IU/L",continuous
+bilirubin,"Median over the first 48 hours: Bilirubin, mg/dL",continuous
+bun,"Median over the first 48 hours: Blood urea nitrogen, mg/dL",continuous
+cholesterol,"Median over the first 48 hours: Cholesterol, mg/dL",continuous
+creatinine,"Median over the first 48 hours: Serum creatinine, mg/dL",continuous
+gcs_lowest,Lowest Glasgow coma score (3-15),continuous
+glucose,"Median over the first 48 hours: Serum glucose, mg/dL",continuous
+bicarbonate,"Median over the first 48 hours: Serum bicarbonate, mmol/L",continuous
+hematocrit,"Median over the first 48 hours: Hematocrit, %",continuous
+heart_rate,"Median over the first 48 hours: Heart rate, beats per minute",continuous
+potassium,"Median over the first 48 hours: Serum potassium, mEq/L",continuous
+lactate,"Median over the first 48 hours: Lactate, mmol/L",continuous
+magnesium,"Median over the first 48 hours: Serum magnesium, mmol/L",continuous
+mean_arterial_pressure,"Median over the first 48 hours: Invasive mean arterial blood pressure, mmHg",continuous
+mechanical_ventilation,Mechanical ventilation,binary
+sodium,"Median over the first 48 hours: Serum sodium, mEq/L",continuous
+paco2,"Median over the first 48 hours: Partial pressure of arterial carbon dioxide, mmHg",continuous
+pao2,"Median over the first 48 hours: Partial pressure of arterial oxygen, mmHg",continuous
+arterial_ph,Median over the first 48 hours: Arterial pH,continuous
+platelets,"Median over the first 48 hours: Platelet count, cells per nanolitre",continuous
+respiratory_rate,"Median over the first 48 hours: Respiration rate, breaths per minute",continuous
+systolic_bp_invasive,"Median over the first 48 hours: Invasive systolic arterial blood pressure, mmHg",continuous
+systolic_bp_noninvasive,"Median over the first 48 hours: Non-invasive systolic arterial blood pressure, mmHg",continuous
+temperature,"Median over the first 48 hours: Body temperature, degrees Celsius",continuous
+troponin_i,"Median over the first 48 hours: Troponin I, microgram/L",continuous
+troponin_t,"Median over the first 48 hours: Troponin T, microgram/L",continuous
+urine_output_48h,"Total urine output in the first 48 hours, mL",continuous
+wbc,"Median over the first 48 hours: White blood cell count, cells per nanolitre",continuous
+fio2,Median over the first 48 hours: Fraction of inspired oxygen,continuous
+sao2,"Median over the first 48 hours: Oxygen saturation in haemoglobin, %",continuous
+diastolic_bp_invasive,"Median over the first 48 hours: Invasive diastolic arterial blood pressure, mmHg",continuous

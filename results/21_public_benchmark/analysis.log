@@ -1,0 +1,99 @@
+2026-10-22 17:23:42,915 | INFO | Meta-analysis:
+  n            comparison  k  pooled  ci_low  ci_high   tau2     i2
+ 40        M6_vs_M0_ridge  6  0.0330  0.0181   0.0479 0.0001 0.7432
+ 40   M6_vs_M0b_prior_off  6  0.0353  0.0213   0.0493 0.0001 0.7506
+ 40     M6_vs_M8_shuffled  6  0.0428  0.0307   0.0548 0.0001 0.7008
+ 40    M6_vs_M7_sign_only  6  0.0305  0.0207   0.0404 0.0001 0.8728
+ 40       M9_oracle_vs_M0  6  0.0529  0.0400   0.0657 0.0001 0.5692
+ 40       M6_vs_M3_tabpfn  6  0.0306  0.0052   0.0560 0.0006 0.9359
+ 40 M6_vs_M4_ridge_tabpfn  6  0.0304  0.0067   0.0541 0.0005 0.9256
+ 40    M6_vs_M5_screening  6  0.0356  0.0144   0.0569 0.0004 0.8855
+ 40   M6_vs_M10_llm_lasso  6  0.0469  0.0205   0.0732 0.0007 0.9061
+ 40 M1_logloss_vs_M0b_auc  6  0.0042  0.0004   0.0080 0.0000 0.4443
+ 40       M3_tabpfn_vs_M0  6  0.0035 -0.0123   0.0193 0.0003 0.9032
+ 40    M8_shuffled_vs_M0b  6 -0.0062 -0.0126   0.0003 0.0000 0.5332
+ 80        M6_vs_M0_ridge  6  0.0179  0.0089   0.0269 0.0001 0.8264
+ 80   M6_vs_M0b_prior_off  6  0.0161  0.0080   0.0241 0.0000 0.7743
+ 80     M6_vs_M8_shuffled  6  0.0230  0.0163   0.0296 0.0000 0.6378
+ 80    M6_vs_M7_sign_only  6  0.0209  0.0141   0.0278 0.0000 0.7832
+ 80       M9_oracle_vs_M0  6  0.0357  0.0212   0.0503 0.0001 0.9059
+ 80       M6_vs_M3_tabpfn  6  0.0165 -0.0003   0.0333 0.0003 0.9539
+ 80 M6_vs_M4_ridge_tabpfn  6  0.0140 -0.0005   0.0286 0.0002 0.9419
+ 80    M6_vs_M5_screening  6  0.0216  0.0019   0.0413 0.0004 0.9385
+ 80   M6_vs_M10_llm_lasso  6  0.0251  0.0061   0.0441 0.0004 0.9301
+ 80 M1_logloss_vs_M0b_auc  6 -0.0017 -0.0060   0.0026 0.0000 0.7866
+ 80       M3_tabpfn_vs_M0  6  0.0014 -0.0121   0.0149 0.0002 0.9130
+ 80    M8_shuffled_vs_M0b  6 -0.0058 -0.0090  -0.0025 0.0000 0.3737
+160        M6_vs_M0_ridge  6  0.0063 -0.0006   0.0133 0.0000 0.8832
+160   M6_vs_M0b_prior_off  6  0.0058 -0.0009   0.0125 0.0000 0.9210
+160     M6_vs_M8_shuffled  6  0.0087  0.0006   0.0168 0.0000 0.9077
+160    M6_vs_M7_sign_only  6  0.0103  0.0055   0.0151 0.0000 0.8479
+160       M9_oracle_vs_M0  6  0.0214  0.0103   0.0324 0.0001 0.9406
+160       M6_vs_M3_tabpfn  6  0.0036 -0.0063   0.0134 0.0001 0.9271
+160 M6_vs_M4_ridge_tabpfn  6  0.0013 -0.0081   0.0107 0.0001 0.9185
+160    M6_vs_M5_screening  6  0.0117 -0.0028   0.0262 0.0002 0.9532
+160   M6_vs_M10_llm_lasso  6  0.0090 -0.0011   0.0190 0.0001 0.9026
+160 M1_logloss_vs_M0b_auc  6 -0.0008 -0.0038   0.0022 0.0000 0.8223
+160       M3_tabpfn_vs_M0  6  0.0030 -0.0036   0.0097 0.0000 0.8916
+160    M8_shuffled_vs_M0b  6 -0.0022 -0.0043  -0.0001 0.0000 0.7086
+2026-10-22 17:23:42,926 | INFO | Gate G6: {
+  "outcomes": [
+    "brfss_diabetes",
+    "ist_death_14d",
+    "ist_death_6mo",
+    "nhanes_ckd",
+    "nhanes_hypertension",
+    "readmission_30d",
+    "support2_hospital_death"
+  ],
+  "G6_1_pooled_gain_m6_over_ridge": {
+    "k": 6,
+    "pooled": 0.017880368896977698,
+    "ci_low": 0.008850390313114867,
+    "ci_high": 0.026910347480840528,
+    "tau2": 6.22112103972318e-05,
+    "i2": 0.8264308146990589
+  },
+  "G6_1_pass": false,
+  "G6_2_share_outcomes_m6_beats_shuffled_by_0.01": 1.0,
+  "G6_2_pass": true,
+  "G6_3_worst_outcome_diff": 0.00562412216942928,
+  "G6_3_worst_outcome": "nhanes_ckd",
+  "G6_3_pass": true,
+  "G6_4_least_memorised_outcomes": [
+    "ist_death_14d",
+    "ist_death_6mo",
+    "nhanes_ckd",
+    "nhanes_hypertension",
+    "support2_hospital_death"
+  ],
+  "G6_4_pass": false,
+  "per_outcome_m6_minus_ridge": {
+    "brfss_diabetes": 0.0196,
+    "ist_death_14d": 0.02,
+    "ist_death_6mo": 0.0326,
+    "nhanes_ckd": 0.0056,
+    "nhanes_hypertension": 0.018,
+    "readmission_30d": 0.0278,
+    "support2_hospital_death": 0.011
+  },
+  "per_outcome_m6_minus_shuffled": {
+    "brfss_diabetes": 0.0226,
+    "ist_death_14d": 0.0262,
+    "ist_death_6mo": 0.0388,
+    "nhanes_ckd": 0.0135,
+    "nhanes_hypertension": 0.0208,
+    "readmission_30d": 0.0253,
+    "support2_hospital_death": 0.0248
+  },
+  "G6_go": false
+}
+2026-10-22 17:23:42,928 | INFO | Gain versus prior accuracy:
+                dataset  n_variables  sign_agreement  spearman_prior_vs_oracle  mean_abs_prior  mean_abs_oracle  gain_m6_minus_ridge  headroom_oracle_minus_ridge
+         brfss_diabetes           21           0.667                     0.699           0.144            0.142                0.020                        0.027
+          ist_death_14d           24           0.667                     0.541           0.127            0.153                0.020                        0.031
+          ist_death_6mo           24           0.625                     0.528           0.131            0.139                0.033                        0.048
+             nhanes_ckd           23           0.652                     0.508           0.154            0.122                0.006                        0.015
+    nhanes_hypertension           19           0.737                     0.704           0.151            0.165                0.018                        0.042
+        readmission_30d           25           0.680                     0.424           0.098            0.059                0.028                        0.041
+support2_hospital_death           26           0.615                     0.664           0.227            0.161                0.011                        0.055

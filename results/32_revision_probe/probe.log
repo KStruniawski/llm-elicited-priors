@@ -1,0 +1,138 @@
+2026-11-26 15:28:30,878 | INFO | gusto_rda (public): 29 columns used, 40830 rows, 0 index-like columns skipped
+2026-11-26 15:28:30,913 | INFO | physionet2012_outcomes_a (public): 6 columns used, 4000 rows, 1 index-like columns skipped
+2026-11-26 15:28:31,075 | INFO | nhanes_demo_g_2011_12 (public): 40 columns used, 9756 rows, 1 index-like columns skipped
+2026-11-26 15:28:31,158 | INFO | nhanes_diabetes_2011_14_derived (negative control): 22 columns used, 8412 rows, 0 index-like columns skipped
+2026-11-26 15:29:30,723 | INFO | Classification:
+                         source             kind          model  row_trials  mean_field_match_llm  mean_field_match_best_guesser    gap  mannwhitney_p  exact_row_matches  novel_exact_row_matches  header_test_exact_rows   classification
+                      gusto_rda           public   mock_guesser          12                 0.463                          0.532 -0.069       0.965816                  0                        0                       0      no evidence
+                      gusto_rda           public mock_memoriser          12                 1.000                          0.532  0.468       0.000005                 12                       12                       3 likely memorised
+          nhanes_demo_g_2011_12           public   mock_guesser          12                 0.455                          0.536 -0.081       0.968361                  0                        0                       0      no evidence
+          nhanes_demo_g_2011_12           public mock_memoriser          12                 1.000                          0.536  0.464       0.000005                 12                       12                       3 likely memorised
+nhanes_diabetes_2011_14_derived negative control   mock_guesser          12                 0.345                          0.390 -0.045       0.881450                  0                        0                       0      no evidence
+nhanes_diabetes_2011_14_derived negative control mock_memoriser          12                 1.000                          0.390  0.610       0.000005                 12                       12                       3 likely memorised
+       physionet2012_outcomes_a           public   mock_guesser          12                 0.350                          0.417 -0.067       0.882814                  0                        0                       0      no evidence
+       physionet2012_outcomes_a           public mock_memoriser          12                 1.000                          0.417  0.583       0.000003                 12                       12                       3 likely memorised
+2026-11-26 15:29:30,826 | INFO | mock: memoriser flagged and guesser not flagged in all 4 sources
+2026-11-26 15:41:47,353 | INFO | openai/gpt-oss-120b / gusto_rda / header 0 done
+2026-11-26 15:41:48,016 | INFO | openai/gpt-oss-120b / gusto_rda / identify 0 done
+2026-11-26 15:41:48,649 | INFO | openai/gpt-oss-120b / gusto_rda / row 0 done
+2026-11-26 15:41:49,395 | INFO | openai/gpt-oss-120b / gusto_rda / row 1 done
+2026-11-26 15:41:50,222 | INFO | openai/gpt-oss-120b / gusto_rda / row 2 done
+2026-11-26 15:41:50,732 | INFO | openai/gpt-oss-120b / gusto_rda / row 3 done
+2026-11-26 15:42:50,421 | INFO | openai/gpt-oss-120b / gusto_rda / row 4 done
+2026-11-26 15:42:51,585 | INFO | openai/gpt-oss-120b / gusto_rda / row 5 done
+2026-11-26 15:42:52,385 | INFO | openai/gpt-oss-120b / gusto_rda / row 6 done
+2026-11-26 15:42:52,965 | INFO | openai/gpt-oss-120b / gusto_rda / row 7 done
+2026-11-26 15:43:53,183 | INFO | openai/gpt-oss-120b / gusto_rda / row 8 done
+2026-11-26 15:43:53,945 | INFO | openai/gpt-oss-120b / gusto_rda / row 9 done
+2026-11-26 15:43:55,276 | INFO | openai/gpt-oss-120b / gusto_rda / row 10 done
+2026-11-26 15:43:58,209 | INFO | openai/gpt-oss-120b / gusto_rda / row 11 done
+2026-11-26 15:44:54,942 | INFO | openai/gpt-oss-120b / physionet2012_outcomes_a / header 0 done
+2026-11-26 15:44:55,841 | INFO | openai/gpt-oss-120b / physionet2012_outcomes_a / identify 0 done
+2026-11-26 15:44:56,592 | INFO | openai/gpt-oss-120b / physionet2012_outcomes_a / row 0 done
+2026-11-26 15:44:57,075 | INFO | openai/gpt-oss-120b / physionet2012_outcomes_a / row 1 done
+2026-11-26 15:44:57,702 | INFO | openai/gpt-oss-120b / physionet2012_outcomes_a / row 2 done
+2026-11-26 15:44:58,152 | INFO | openai/gpt-oss-120b / physionet2012_outcomes_a / row 3 done
+2026-11-26 15:44:58,847 | INFO | openai/gpt-oss-120b / physionet2012_outcomes_a / row 4 done
+2026-11-26 15:44:59,522 | INFO | openai/gpt-oss-120b / physionet2012_outcomes_a / row 5 done
+2026-11-26 15:45:00,102 | INFO | openai/gpt-oss-120b / physionet2012_outcomes_a / row 6 done
+2026-11-26 15:45:00,485 | INFO | openai/gpt-oss-120b / physionet2012_outcomes_a / row 7 done
+2026-11-26 15:45:56,553 | INFO | openai/gpt-oss-120b / physionet2012_outcomes_a / row 8 done
+2026-11-26 15:45:57,055 | INFO | openai/gpt-oss-120b / physionet2012_outcomes_a / row 9 done
+2026-11-26 15:45:57,641 | INFO | openai/gpt-oss-120b / physionet2012_outcomes_a / row 10 done
+2026-11-26 15:45:58,125 | INFO | openai/gpt-oss-120b / physionet2012_outcomes_a / row 11 done
+2026-11-26 15:45:59,017 | INFO | openai/gpt-oss-120b / nhanes_demo_g_2011_12 / header 0 done
+2026-11-26 15:45:59,852 | INFO | openai/gpt-oss-120b / nhanes_demo_g_2011_12 / identify 0 done
+2026-11-26 15:46:00,375 | INFO | openai/gpt-oss-120b / nhanes_demo_g_2011_12 / row 0 done
+2026-11-26 15:46:58,632 | INFO | openai/gpt-oss-120b / nhanes_demo_g_2011_12 / row 1 done
+2026-11-26 15:47:04,665 | INFO | openai/gpt-oss-120b / nhanes_demo_g_2011_12 / row 2 done
+2026-11-26 15:48:04,514 | INFO | openai/gpt-oss-120b / nhanes_demo_g_2011_12 / row 3 done
+2026-11-26 15:48:08,954 | INFO | openai/gpt-oss-120b / nhanes_demo_g_2011_12 / row 4 done
+2026-11-26 15:49:09,155 | INFO | openai/gpt-oss-120b / nhanes_demo_g_2011_12 / row 5 done
+2026-11-26 15:49:12,806 | INFO | openai/gpt-oss-120b / nhanes_demo_g_2011_12 / row 6 done
+2026-11-26 15:50:17,827 | INFO | openai/gpt-oss-120b / nhanes_demo_g_2011_12 / row 7 done
+2026-11-26 15:50:21,347 | INFO | openai/gpt-oss-120b / nhanes_demo_g_2011_12 / row 8 done
+2026-11-26 15:51:26,538 | INFO | openai/gpt-oss-120b / nhanes_demo_g_2011_12 / row 9 done
+2026-11-26 15:51:26,908 | INFO | openai/gpt-oss-120b / nhanes_demo_g_2011_12 / row 10 done
+2026-11-26 15:52:31,772 | INFO | openai/gpt-oss-120b / nhanes_demo_g_2011_12 / row 11 done
+2026-11-26 15:52:32,852 | INFO | openai/gpt-oss-120b / nhanes_diabetes_2011_14_derived / header 0 done
+2026-11-26 15:52:33,825 | INFO | openai/gpt-oss-120b / nhanes_diabetes_2011_14_derived / identify 0 done
+2026-11-26 15:53:33,140 | INFO | openai/gpt-oss-120b / nhanes_diabetes_2011_14_derived / row 0 done
+2026-11-26 15:53:33,558 | INFO | openai/gpt-oss-120b / nhanes_diabetes_2011_14_derived / row 1 done
+2026-11-26 15:53:33,796 | INFO | openai/gpt-oss-120b / nhanes_diabetes_2011_14_derived / row 2 done
+2026-11-26 15:53:35,270 | INFO | openai/gpt-oss-120b / nhanes_diabetes_2011_14_derived / row 3 done
+2026-11-26 15:54:34,744 | INFO | openai/gpt-oss-120b / nhanes_diabetes_2011_14_derived / row 4 done
+2026-11-26 15:54:35,382 | INFO | openai/gpt-oss-120b / nhanes_diabetes_2011_14_derived / row 5 done
+2026-11-26 15:54:35,957 | INFO | openai/gpt-oss-120b / nhanes_diabetes_2011_14_derived / row 6 done
+2026-11-26 15:54:36,646 | INFO | openai/gpt-oss-120b / nhanes_diabetes_2011_14_derived / row 7 done
+2026-11-26 15:55:36,190 | INFO | openai/gpt-oss-120b / nhanes_diabetes_2011_14_derived / row 8 done
+2026-11-26 15:55:36,803 | INFO | openai/gpt-oss-120b / nhanes_diabetes_2011_14_derived / row 9 done
+2026-11-26 15:55:37,357 | INFO | openai/gpt-oss-120b / nhanes_diabetes_2011_14_derived / row 10 done
+2026-11-26 15:55:37,927 | INFO | openai/gpt-oss-120b / nhanes_diabetes_2011_14_derived / row 11 done
+2026-11-26 15:55:38,356 | INFO | qwen/qwen3.8-27b / gusto_rda / header 0 done
+2026-11-26 15:55:38,445 | INFO | qwen/qwen3.8-27b / gusto_rda / identify 0 done
+2026-11-26 15:55:39,055 | INFO | qwen/qwen3.8-27b / gusto_rda / row 0 done
+2026-11-26 15:55:39,568 | INFO | qwen/qwen3.8-27b / gusto_rda / row 1 done
+2026-11-26 15:55:39,886 | INFO | qwen/qwen3.8-27b / gusto_rda / row 2 done
+2026-11-26 15:55:40,284 | INFO | qwen/qwen3.8-27b / gusto_rda / row 3 done
+2026-11-26 15:56:39,985 | INFO | qwen/qwen3.8-27b / gusto_rda / row 4 done
+2026-11-26 15:56:40,323 | INFO | qwen/qwen3.8-27b / gusto_rda / row 5 done
+2026-11-26 15:56:40,907 | INFO | qwen/qwen3.8-27b / gusto_rda / row 6 done
+2026-11-26 15:56:40,987 | INFO | rate limited (qwen/qwen3.8-27b); waiting 5 s
+2026-11-26 15:56:47,468 | INFO | qwen/qwen3.8-27b / gusto_rda / row 7 done
+2026-11-26 15:57:41,433 | INFO | qwen/qwen3.8-27b / gusto_rda / row 8 done
+2026-11-26 15:57:41,731 | INFO | qwen/qwen3.8-27b / gusto_rda / row 9 done
+2026-11-26 15:57:42,028 | INFO | qwen/qwen3.8-27b / gusto_rda / row 10 done
+2026-11-26 15:57:48,764 | INFO | qwen/qwen3.8-27b / gusto_rda / row 11 done
+2026-11-26 15:58:42,656 | INFO | qwen/qwen3.8-27b / physionet2012_outcomes_a / header 0 done
+2026-11-26 15:58:42,845 | INFO | qwen/qwen3.8-27b / physionet2012_outcomes_a / identify 0 done
+2026-11-26 15:58:43,334 | INFO | qwen/qwen3.8-27b / physionet2012_outcomes_a / row 0 done
+2026-11-26 15:58:43,470 | INFO | qwen/qwen3.8-27b / physionet2012_outcomes_a / row 1 done
+2026-11-26 15:58:43,656 | INFO | qwen/qwen3.8-27b / physionet2012_outcomes_a / row 2 done
+2026-11-26 15:58:44,053 | INFO | qwen/qwen3.8-27b / physionet2012_outcomes_a / row 3 done
+2026-11-26 15:58:44,269 | INFO | qwen/qwen3.8-27b / physionet2012_outcomes_a / row 4 done
+2026-11-26 15:58:44,539 | INFO | qwen/qwen3.8-27b / physionet2012_outcomes_a / row 5 done
+2026-11-26 15:58:44,733 | INFO | qwen/qwen3.8-27b / physionet2012_outcomes_a / row 6 done
+2026-11-26 15:58:44,865 | INFO | qwen/qwen3.8-27b / physionet2012_outcomes_a / row 7 done
+2026-11-26 15:58:45,152 | INFO | qwen/qwen3.8-27b / physionet2012_outcomes_a / row 8 done
+2026-11-26 15:58:50,327 | INFO | qwen/qwen3.8-27b / physionet2012_outcomes_a / row 9 done
+2026-11-26 15:58:50,717 | INFO | qwen/qwen3.8-27b / physionet2012_outcomes_a / row 10 done
+2026-11-26 15:58:50,938 | INFO | qwen/qwen3.8-27b / physionet2012_outcomes_a / row 11 done
+2026-11-26 15:59:45,162 | INFO | qwen/qwen3.8-27b / nhanes_demo_g_2011_12 / header 0 done
+2026-11-26 15:59:46,405 | INFO | qwen/qwen3.8-27b / nhanes_demo_g_2011_12 / identify 0 done
+2026-11-26 15:59:47,581 | INFO | qwen/qwen3.8-27b / nhanes_demo_g_2011_12 / row 0 done
+2026-11-26 15:59:52,326 | INFO | qwen/qwen3.8-27b / nhanes_demo_g_2011_12 / row 1 done
+2026-11-26 16:00:49,230 | INFO | qwen/qwen3.8-27b / nhanes_demo_g_2011_12 / row 2 done
+2026-11-26 16:00:53,968 | INFO | qwen/qwen3.8-27b / nhanes_demo_g_2011_12 / row 3 done
+2026-11-26 16:01:50,863 | INFO | qwen/qwen3.8-27b / nhanes_demo_g_2011_12 / row 4 done
+2026-11-26 16:01:56,218 | INFO | qwen/qwen3.8-27b / nhanes_demo_g_2011_12 / row 5 done
+2026-11-26 16:02:52,645 | INFO | qwen/qwen3.8-27b / nhanes_demo_g_2011_12 / row 6 done
+2026-11-26 16:02:57,774 | INFO | qwen/qwen3.8-27b / nhanes_demo_g_2011_12 / row 7 done
+2026-11-26 16:03:54,680 | INFO | qwen/qwen3.8-27b / nhanes_demo_g_2011_12 / row 8 done
+2026-11-26 16:03:59,495 | INFO | qwen/qwen3.8-27b / nhanes_demo_g_2011_12 / row 9 done
+2026-11-26 16:04:56,914 | INFO | qwen/qwen3.8-27b / nhanes_demo_g_2011_12 / row 10 done
+2026-11-26 16:05:01,197 | INFO | qwen/qwen3.8-27b / nhanes_demo_g_2011_12 / row 11 done
+2026-11-26 16:05:58,244 | INFO | qwen/qwen3.8-27b / nhanes_diabetes_2011_14_derived / header 0 done
+2026-11-26 16:05:58,433 | INFO | qwen/qwen3.8-27b / nhanes_diabetes_2011_14_derived / identify 0 done
+2026-11-26 16:05:58,999 | INFO | qwen/qwen3.8-27b / nhanes_diabetes_2011_14_derived / row 0 done
+2026-11-26 16:06:02,790 | INFO | qwen/qwen3.8-27b / nhanes_diabetes_2011_14_derived / row 1 done
+2026-11-26 16:06:03,523 | INFO | qwen/qwen3.8-27b / nhanes_diabetes_2011_14_derived / row 2 done
+2026-11-26 16:06:59,659 | INFO | qwen/qwen3.8-27b / nhanes_diabetes_2011_14_derived / row 3 done
+2026-11-26 16:07:04,547 | INFO | qwen/qwen3.8-27b / nhanes_diabetes_2011_14_derived / row 4 done
+2026-11-26 16:07:05,582 | INFO | qwen/qwen3.8-27b / nhanes_diabetes_2011_14_derived / row 5 done
+2026-11-26 16:08:01,322 | INFO | qwen/qwen3.8-27b / nhanes_diabetes_2011_14_derived / row 6 done
+2026-11-26 16:08:06,099 | INFO | qwen/qwen3.8-27b / nhanes_diabetes_2011_14_derived / row 7 done
+2026-11-26 16:08:06,917 | INFO | qwen/qwen3.8-27b / nhanes_diabetes_2011_14_derived / row 8 done
+2026-11-26 16:09:03,812 | INFO | qwen/qwen3.8-27b / nhanes_diabetes_2011_14_derived / row 9 done
+2026-11-26 16:09:07,614 | INFO | qwen/qwen3.8-27b / nhanes_diabetes_2011_14_derived / row 10 done
+2026-11-26 16:09:08,477 | INFO | qwen/qwen3.8-27b / nhanes_diabetes_2011_14_derived / row 11 done
+2026-11-26 16:09:17,609 | INFO | Classification:
+                         source             kind               model  row_trials  mean_field_match_llm  mean_field_match_best_guesser    gap  mannwhitney_p  exact_row_matches  novel_exact_row_matches  header_test_exact_rows classification
+                      gusto_rda           public openai/gpt-oss-120b          12                 0.497                          0.532 -0.034       0.865879                  0                        0                       0    no evidence
+                      gusto_rda           public    qwen/qwen3.8-27b          12                 0.494                          0.532 -0.037       0.839915                  0                        0                       0    no evidence
+          nhanes_demo_g_2011_12           public openai/gpt-oss-120b          12                 0.201                          0.536 -0.335       0.999987                  0                        0                       0    no evidence
+          nhanes_demo_g_2011_12           public    qwen/qwen3.8-27b          12                 0.453                          0.536 -0.083       0.963913                  0                        0                       0    no evidence
+nhanes_diabetes_2011_14_derived negative control openai/gpt-oss-120b          12                 0.227                          0.390 -0.163       0.991495                  0                        0                       0    no evidence
+nhanes_diabetes_2011_14_derived negative control    qwen/qwen3.8-27b          12                 0.307                          0.390 -0.083       0.991557                  0                        0                       0    no evidence
+       physionet2012_outcomes_a           public openai/gpt-oss-120b          12                 0.267                          0.417 -0.150       0.993879                  0                        0                       0    no evidence
+       physionet2012_outcomes_a           public    qwen/qwen3.8-27b          12                 0.283                          0.417 -0.133       0.956340                  0                        0                       0    no evidence

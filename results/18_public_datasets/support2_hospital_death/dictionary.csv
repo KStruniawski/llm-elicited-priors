@@ -1,0 +1,27 @@
+variable,label,type
+age,"Age, years",continuous
+sex_male,Male sex,binary
+num_comorbidities,Number of comorbid conditions,continuous
+coma_score,"Coma score on a 0-100 scale (0 = alert, higher = deeper coma)",continuous
+mean_bp,"Mean arterial blood pressure, mmHg",continuous
+wbc,"White blood cell count, 1000 per microlitre",continuous
+heart_rate,"Heart rate, beats per minute",continuous
+resp_rate,"Respiratory rate, breaths per minute",continuous
+temperature,"Body temperature, degrees Celsius",continuous
+pafi,PaO2/FiO2 ratio,continuous
+albumin,"Serum albumin, g/dL",continuous
+bilirubin,"Serum bilirubin, mg/dL",continuous
+creatinine,"Serum creatinine, mg/dL",continuous
+sodium,"Serum sodium, mEq/L",continuous
+ph,Arterial blood pH,continuous
+glucose,"Blood glucose, mg/dL",continuous
+bun,"Blood urea nitrogen, mg/dL",continuous
+urine_output,"Urine output over 24 hours, mL",continuous
+dx_resp_failure_multiorgan_sepsis,Diagnosis group: acute respiratory failure or multiorgan failure with sepsis (versus all other groups),binary
+dx_heart_failure,Diagnosis group: congestive heart failure (versus all other groups),binary
+dx_copd,Diagnosis group: chronic obstructive pulmonary disease (versus all other groups),binary
+dx_cirrhosis,Diagnosis group: cirrhosis (versus all other groups),binary
+dx_colon_cancer,Diagnosis group: colon cancer (versus all other groups),binary
+dx_coma,Diagnosis group: coma (versus all other groups),binary
+dx_lung_cancer,Diagnosis group: lung cancer (versus all other groups),binary
+dx_multiorgan_failure_malignancy,Diagnosis group: multiorgan failure with malignancy (versus all other groups),binary

@@ -1,0 +1,10 @@
+{
+  "id": "nhanes_ckd",
+  "title": "NHANES 2015-2018: chronic kidney disease",
+  "population": "Adults aged 20 years or more in a national health examination survey in the United States (examination, laboratory and questionnaire data).",
+  "outcome": "chronic kidney disease, defined as estimated glomerular filtration rate below 60 mL/min/1.73 m2 or urine albumin-to-creatinine ratio of 30 mg/g or more",
+  "n_pool": 7920,
+  "n_reference": 1981,
+  "events_pool": 1417,
+  "n_predictors": 23
+}

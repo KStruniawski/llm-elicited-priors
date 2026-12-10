@@ -1,0 +1,22 @@
+variable,label,type
+HighBP,Told by a doctor that blood pressure is high,binary
+HighChol,Told by a doctor that cholesterol is high,binary
+CholCheck,Had a cholesterol check in the past 5 years,binary
+BMI,"Body mass index, kg/m2",continuous
+Smoker,Has smoked at least 100 cigarettes in lifetime,binary
+Stroke,Ever told by a doctor of having had a stroke,binary
+HeartDiseaseorAttack,Ever told of coronary heart disease or myocardial infarction,binary
+PhysActivity,Physical activity in the past 30 days outside of work,binary
+Fruits,Eats fruit one or more times per day,binary
+Veggies,Eats vegetables one or more times per day,binary
+HvyAlcoholConsump,"Heavy drinker (more than 14 drinks per week for men, more than 7 for women)",binary
+AnyHealthcare,Has any health care coverage,binary
+NoDocbcCost,Needed to see a doctor in the past year but could not because of cost,binary
+GenHlth,"Self-rated general health (1 = excellent, 5 = poor)",continuous
+MentHlth,Days of poor mental health in the past 30 days (0-30),continuous
+PhysHlth,Days of poor physical health in the past 30 days (0-30),continuous
+DiffWalk,Serious difficulty walking or climbing stairs,binary
+sex_male,Male sex,binary
+Age,"Age category (1 = 18-24 years, increasing in 5-year steps, 13 = 80 or older)",continuous
+Education,"Education level (1 = never attended school, 6 = college graduate)",continuous
+Income,"Household income category (1 = lowest, 8 = highest)",continuous

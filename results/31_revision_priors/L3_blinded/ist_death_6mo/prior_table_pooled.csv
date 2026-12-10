@@ -1,0 +1,25 @@
+variable_neutral,variable,n_models,log_or_mean,log_or_sd,or_pooled,share_higher,share_lower,p_nonnull,between_model_sd_of_log_or,label,type,domain,scale
+v01,subtype_pacs,2,0.2561452896972959,0.353428532227962,1.291940419937054,0.75,0.15,0.7075,0.0518079289308126,Clinical syndrome: partial anterior circulation infarct,binary (yes = 1),ist_death_6mo,yes vs no
+v02,hemianopia,2,0.2430216484797055,0.2365792855259538,1.2750962277144788,0.775,0.0,0.5469999999999999,0.0915098682127207,Visual field loss (hemianopia),binary (yes = 1),ist_death_6mo,yes vs no
+v03,age,2,0.3467452241881014,0.2599189760202718,1.4144563102050174,1.0,0.0,0.8994749999999998,0.1237918685448259,Age in years,continuous or ordinal (per +1 SD),ist_death_6mo,per +1 SD
+v04,ct_before_randomisation,2,0.0369272215142297,0.1640139687740553,1.037617501859518,0.25,0.05,0.28,0.0480843990799402,Brain CT performed before study entry,binary (yes = 1),ist_death_6mo,yes vs no
+v05,atrial_fibrillation,2,0.4067470924919564,0.2618880444792181,1.5019242097155572,0.925,0.0,0.74825,0.1452846201733012,Atrial fibrillation present,binary (yes = 1),ist_death_6mo,yes vs no
+v06,dysphasia,2,0.3632954134009686,0.2287621542196561,1.4380606188764975,1.0,0.0,0.7269999999999999,0.0488305721629904,Language disturbance (dysphasia),binary (yes = 1),ist_death_6mo,yes vs no
+v07,delay_hours,2,0.1286742198796278,0.1571978106433915,1.1373195477066338,0.825,0.075,0.56275,0.0388295478812685,Hours from symptom onset to study entry (1-48),continuous or ordinal (per +1 SD),ist_death_6mo,per +1 SD
+v08,sex_male,2,0.1088544854297802,0.1677868354035494,1.115000089777237,0.75,0.075,0.5069999999999999,0.0367198071983623,Sex: male,binary (yes = 1),ist_death_6mo,yes vs no
+v09,unconscious,2,1.276277502022996,0.5329702513821943,3.5832761298774005,1.0,0.0,0.962225,0.3318360635816605,"Unresponsive (unconscious) at study entry, compared with fully alert",binary (yes = 1),ist_death_6mo,yes vs no
+v10,infarct_visible_on_ct,2,0.3635275491057613,0.3317761918864713,1.4383944828411694,0.85,0.05,0.68675,0.1069460912459685,Ischaemic lesion seen on brain CT,binary (yes = 1),ist_death_6mo,yes vs no
+v11,deficit_leg_foot,2,0.3167092232429663,0.2167825474777474,1.372603392729024,0.95,0.0,0.69225,0.019137725481482,Weakness of the leg or foot,binary (yes = 1),ist_death_6mo,yes vs no
+v12,deficit_arm_hand,2,0.3298277236788992,0.2245562053744801,1.3907285182320173,0.95,0.0,0.7032499999999999,0.0265548481921323,Weakness of the arm or hand,binary (yes = 1),ist_death_6mo,yes vs no
+v13,aspirin_within_3_days,2,-0.1439108739075111,0.1928196688782188,0.8659649246898982,0.0,0.75,0.44875,0.0850669590934995,Took aspirin in the 3 days before study entry,binary (yes = 1),ist_death_6mo,yes vs no
+v14,subtype_pocs,2,0.3656329445228431,0.3481097131837839,1.4414260622101165,0.825,0.1,0.73775,0.1253188869697028,Clinical syndrome: posterior circulation infarct,binary (yes = 1),ist_death_6mo,yes vs no
+v15,subtype_lacs,2,-0.3359234261089962,0.2437751840617154,0.7146778293830424,0.0,1.0,0.7582499999999999,0.0006659059180162,Clinical syndrome: lacunar infarct,binary (yes = 1),ist_death_6mo,yes vs no
+v16,visuospatial_disorder,2,0.2807238481305744,0.2453851511945751,1.3240879040932347,0.85,0.0,0.6090000000000001,0.1199824825971649,Visuospatial impairment,binary (yes = 1),ist_death_6mo,yes vs no
+v17,systolic_bp,2,0.1557837708406752,0.1548290216265291,1.1685734961048724,0.9,0.05,0.7015,0.0019788392794144,Systolic blood pressure at study entry (mmHg),continuous or ordinal (per +1 SD),ist_death_6mo,per +1 SD
+v18,other_deficit,2,0.2999105989202327,0.2177562045217856,1.3497381341353207,0.95,0.0,0.6617500000000001,0.0268684963115406,Any other neurological deficit,binary (yes = 1),ist_death_6mo,yes vs no
+v19,heparin_within_24h,2,-0.0047433074060838,0.2595489980564822,0.9952679243109775,0.325,0.425,0.4395,0.0288871962469361,Received heparin in the 24 hours before study entry,binary (yes = 1),ist_death_6mo,yes vs no
+v20,brainstem_cerebellar_signs,2,0.5789867447082461,0.3119775234313676,1.7842296343998325,1.0,0.0,0.83575,0.064318763087645,Signs of brainstem or cerebellar involvement,binary (yes = 1),ist_death_6mo,yes vs no
+v21,subtype_tacs,2,0.8896246914401749,0.3807976118177016,2.4342158977679462,1.0,0.0,0.9314749999999998,0.1378511591606783,Clinical syndrome: total anterior circulation infarct,binary (yes = 1),ist_death_6mo,yes vs no
+v22,drowsy,2,0.7489679527197495,0.3330045894563385,2.1148162995466957,1.0,0.0,0.917,0.1076189529610673,"Reduced alertness (drowsy) at study entry, compared with fully alert",binary (yes = 1),ist_death_6mo,yes vs no
+v23,deficit_face,2,0.259815535493225,0.2176154774709232,1.2966908711610767,0.875,0.0,0.595,0.0849698656124325,Facial weakness,binary (yes = 1),ist_death_6mo,yes vs no
+v24,symptoms_on_waking,2,0.2152114057255,0.2345102757172026,1.2401240385780523,0.725,0.05,0.52525,0.0470751893968822,Symptoms first noticed on waking up,binary (yes = 1),ist_death_6mo,yes vs no

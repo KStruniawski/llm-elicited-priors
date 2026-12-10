@@ -1,0 +1,2 @@
+dataset,n_predictors,sign_agree_multivariable,sign_agree_univariable,spearman_prior_multivariable,spearman_prior_univariable,spearman_confidence_vs_error,spearman_precision_vs_error,proposed - ridge,simple - ridge,median_pubmed_count
+gusto_death_30d,16,0.375,0.375,0.6336846641424968,0.5644018075295838,0.05601120336112039,-0.6643827727780499,0.024625843707419097,0.02540821747613117,3115.0

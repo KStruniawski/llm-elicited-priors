@@ -1,0 +1,7 @@
+{
+  "maximum_absolute_auc_difference": 5.551115123125783e-17,
+  "tolerance": 1e-10,
+  "within_tolerance": true,
+  "parameter_mismatches": 0,
+  "note": "Compare parameter and AUC mismatches separately; matching AUC does not prove identical predictions; alpha is not archived."
+}

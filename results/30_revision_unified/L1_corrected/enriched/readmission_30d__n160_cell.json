@@ -1,0 +1,15 @@
+{
+  "dataset": "readmission_30d",
+  "n": 160,
+  "arm": "enriched",
+  "prior_source": "L1_corrected",
+  "R": 30,
+  "test_n": 6000,
+  "test_prevalence": 0.08983333333333333,
+  "pool_n": 49989,
+  "pool_prevalence": 0.0897997559463082,
+  "test_idx_sha256": "f9bdb23114ff539d478be76e21b7e38dec8bc72d2c08e66c4d9a4133dfcf83dd",
+  "train_idx_sha256": "d45931570777ee286d308f5cabe1aa2136f779749abab4f14c2f49cce2560d83",
+  "seconds": 89.9,
+  "tabpfn": {}
+}

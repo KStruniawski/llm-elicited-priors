@@ -1,0 +1,17 @@
+{
+  "dataset": "ist_death_14d",
+  "n": 320,
+  "arm": "natural",
+  "prior_source": "original",
+  "R": 30,
+  "test_n": 3882,
+  "test_prevalence": 0.10484286450283359,
+  "pool_n": 11646,
+  "pool_prevalence": 0.10475699811093937,
+  "test_idx_sha256": "fa1cc1f6c5773c4a765df2c6888af581fa4222378951caa236a82e47d3cda0e6",
+  "train_idx_sha256": "161608d9e253111291463aba15b72136aa82e817bd4dda32a227e91c3824fad8",
+  "seconds": 658.1,
+  "tabpfn": {
+    "model_path": "~/Library/Caches/tabpfn/tabpfn-v2.5-classifier-v2.5_default.ckpt"
+  }
+}

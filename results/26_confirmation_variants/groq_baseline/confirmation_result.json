@@ -1,0 +1,107 @@
+{
+  "n80": {
+    "outcomes": [
+      "gusto_death_30d",
+      "nhanes_diabetes_2011_14",
+      "physionet2012_death"
+    ],
+    "mean_gain": 0.017382743310455532,
+    "bootstrap_ci": [
+      0.013126278161121175,
+      0.021811430811545286
+    ],
+    "n_outcomes_with_ci_excluding_zero": 2,
+    "worst_outcome_gain": 0.00560591933054276,
+    "n_outcomes_beating_shuffled_by_0.01": 3,
+    "share_of_oracle_gain": 0.5223617880300588,
+    "random_effects": {
+      "k": 3,
+      "pooled": 0.01738618672747372,
+      "ci_low": -0.013328543473983077,
+      "ci_high": 0.04810091692893052,
+      "tau2": 0.00013577546872144667,
+      "i2": 0.8902223811978258
+    },
+    "per_outcome": {
+      "gusto_death_30d": {
+        "gain": 0.030264081046953325,
+        "ci_low": 0.0222487636283544,
+        "ci_high": 0.03827939846555225,
+        "gain_over_shuffled": 0.03556010371305744,
+        "oracle_gain": 0.03504552891445945
+      },
+      "nhanes_diabetes_2011_14": {
+        "gain": 0.00560591933054276,
+        "ci_low": -0.002443258267317454,
+        "ci_high": 0.013655096928402975,
+        "gain_over_shuffled": 0.019775601710735856,
+        "oracle_gain": 0.01986202205975677
+      },
+      "physionet2012_death": {
+        "gain": 0.016278229553870517,
+        "ci_low": 0.008282632449066572,
+        "ci_high": 0.02427382665867446,
+        "gain_over_shuffled": 0.03178216148373192,
+        "oracle_gain": 0.0449240812897536
+      }
+    }
+  },
+  "n40": {
+    "outcomes": [
+      "gusto_death_30d",
+      "nhanes_diabetes_2011_14",
+      "physionet2012_death"
+    ],
+    "mean_gain": 0.028236316679415674,
+    "bootstrap_ci": [
+      0.020985118951159717,
+      0.03629972685738113
+    ],
+    "n_outcomes_with_ci_excluding_zero": 3,
+    "worst_outcome_gain": 0.02095457706302105,
+    "n_outcomes_beating_shuffled_by_0.01": 3,
+    "share_of_oracle_gain": 0.5809341970734608,
+    "random_effects": {
+      "k": 3,
+      "pooled": 0.028358125660171506,
+      "ci_low": 0.009575734015114194,
+      "ci_high": 0.04714051730522882,
+      "tau2": 8.04561018828214e-06,
+      "i2": 0.1384970803444572
+    },
+    "per_outcome": {
+      "gusto_death_30d": {
+        "gain": 0.03557840107692679,
+        "ci_low": 0.02245111101275477,
+        "ci_high": 0.04870569114109881,
+        "gain_over_shuffled": 0.05158301072325466,
+        "oracle_gain": 0.0440968783798127
+      },
+      "nhanes_diabetes_2011_14": {
+        "gain": 0.02095457706302105,
+        "ci_low": 0.007474659771157757,
+        "ci_high": 0.03443449435488434,
+        "gain_over_shuffled": 0.058664409209241195,
+        "oracle_gain": 0.032924457292509826
+      },
+      "physionet2012_death": {
+        "gain": 0.02817597189829919,
+        "ci_low": 0.013103206359948933,
+        "ci_high": 0.04324873743664945,
+        "gain_over_shuffled": 0.05016121482443141,
+        "oracle_gain": 0.06879371612696987
+      }
+    }
+  },
+  "primary_criteria": {
+    "1_mean_gain_ge_0.015": true,
+    "2_bootstrap_ci_excludes_zero": true,
+    "3_at_least_2_outcomes_ci_excludes_zero": true,
+    "4_no_outcome_below_minus_0.01": true
+  },
+  "primary_met": true,
+  "secondary": {
+    "mean_gain_n40_ge_0.02": true,
+    "shuffled_control_ge_0.01_in_at_least_2_outcomes": true
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "dataset": "ist_death_6mo",
+  "n": 320,
+  "arm": "enriched",
+  "prior_source": "L2_adjusted",
+  "R": 27,
+  "test_n": 3855,
+  "test_prevalence": 0.22671854734111543,
+  "pool_n": 11568,
+  "pool_prevalence": 0.22657330567081604,
+  "test_idx_sha256": "d8f18c986bb781c50b0d9351017ea8be04aa5e1d1fc816f1c6fb69c3a87db551",
+  "train_idx_sha256": "189d48784768ad3222a86e078cb555c27cbfdbd229f1a4b13a268b0d87551fdb",
+  "seconds": 106.6,
+  "tabpfn": {}
+}

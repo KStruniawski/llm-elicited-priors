@@ -1,0 +1,31 @@
+{
+  "analysis_name": "dev_variants",
+  "seed": 20261018,
+  "environment": {
+    "python": "3.14.2",
+    "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1",
+    "sklearn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "torch": "2.14.1",
+    "catboost": "1.2.10",
+    "tabpfn": "9.2.0",
+    "pytabkit": "1.7.3",
+    "shap": "0.54.1"
+  },
+  "prior_root": "results/19_public_prior_elicitation",
+  "sizes": [
+    40,
+    80
+  ],
+  "draws": 30,
+  "variants": [
+    "M6_baseline",
+    "V1_conf",
+    "V2_prec",
+    "V12_conf_prec",
+    "V5_enet"
+  ]
+}

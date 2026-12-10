@@ -1,0 +1,15 @@
+{
+  "dataset": "nhanes_hypertension",
+  "n": 40,
+  "arm": "enriched",
+  "prior_source": "L3_blinded",
+  "R": 30,
+  "test_n": 2062,
+  "test_prevalence": 0.3962172647914646,
+  "pool_n": 6189,
+  "pool_prevalence": 0.3961867830021005,
+  "test_idx_sha256": "f24778819c9707aacb01fb54226372e4b80c4e41c0ec1e36c1aadf40a04a1e43",
+  "train_idx_sha256": "33405b671b4a481951f17b03e6845b3ad1f72910983f509ec45bcd9526c1c2d7",
+  "seconds": 65.9,
+  "tabpfn": {}
+}

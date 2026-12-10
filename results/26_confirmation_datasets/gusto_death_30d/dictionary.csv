@@ -1,0 +1,18 @@
+variable,label,type
+age,"Age, years",continuous
+sex_male,Male sex,binary
+killip_ii,Killip class II (versus class I),binary
+killip_iii,Killip class III (versus class I),binary
+killip_iv,"Killip class IV, cardiogenic shock (versus class I)",binary
+heart_rate,"Heart rate, beats per minute",continuous
+systolic_bp,"Systolic blood pressure, mmHg",continuous
+st_elevation_leads,Number of ECG leads with ST elevation,continuous
+mi_anterior,Anterior location of the infarct (versus inferior),binary
+mi_other_location,Other location of the infarct (versus inferior),binary
+diabetes,Diabetes,binary
+chest_pain_relief_over_1h,Chest pain not relieved within 1 hour,binary
+height,"Height, cm",continuous
+weight,"Weight, kg",continuous
+previous_mi,Previous myocardial infarction,binary
+smoker_current,Current smoker (versus never),binary
+smoker_former,Former smoker (versus never),binary

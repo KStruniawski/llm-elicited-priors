@@ -1,0 +1,10 @@
+{
+  "id": "ist_death_14d",
+  "title": "International Stroke Trial: death within 14 days",
+  "population": "Adults with acute ischaemic stroke seen within 48 hours of onset; the variables were recorded at enrolment into a clinical study, before any study treatment.",
+  "outcome": "death within 14 days of enrolment",
+  "n_pool": 15528,
+  "n_reference": 3882,
+  "events_pool": 1627,
+  "n_predictors": 24
+}

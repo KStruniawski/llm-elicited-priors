@@ -1,0 +1,102 @@
+2026-10-22 18:10:07,855 | INFO | brfss_diabetes n=40 done (68 s): ridge 0.743, baseline 0.774, V12 0.776
+2026-10-22 18:11:17,322 | INFO | brfss_diabetes n=80 done (138 s): ridge 0.783, baseline 0.802, V12 0.803
+2026-10-22 18:12:25,990 | INFO | ist_death_14d n=40 done (207 s): ridge 0.699, baseline 0.765, V12 0.768
+2026-10-22 18:13:35,118 | INFO | ist_death_14d n=80 done (276 s): ridge 0.751, baseline 0.771, V12 0.776
+2026-10-22 18:15:05,071 | INFO | ist_death_6mo n=40 done (366 s): ridge 0.692, baseline 0.743, V12 0.750
+2026-10-22 18:16:38,317 | INFO | ist_death_6mo n=80 done (459 s): ridge 0.727, baseline 0.760, V12 0.765
+2026-10-22 18:17:50,600 | INFO | nhanes_ckd n=40 done (531 s): ridge 0.736, baseline 0.763, V12 0.770
+2026-10-22 18:18:58,613 | INFO | nhanes_ckd n=80 done (599 s): ridge 0.765, baseline 0.770, V12 0.776
+2026-10-22 18:20:09,462 | INFO | nhanes_hypertension n=40 done (670 s): ridge 0.772, baseline 0.792, V12 0.805
+2026-10-22 18:21:16,633 | INFO | nhanes_hypertension n=80 done (737 s): ridge 0.781, baseline 0.799, V12 0.812
+2026-10-22 18:22:33,289 | INFO | readmission_30d n=40 done (814 s): ridge 0.548, baseline 0.593, V12 0.588
+2026-10-22 18:23:46,819 | INFO | readmission_30d n=80 done (887 s): ridge 0.572, baseline 0.599, V12 0.601
+2026-10-22 18:25:08,024 | INFO | support2_hospital_death n=40 done (969 s): ridge 0.696, baseline 0.718, V12 0.719
+2026-10-22 18:26:38,342 | INFO | support2_hospital_death n=80 done (1059 s): ridge 0.727, baseline 0.738, V12 0.747
+2026-10-22 18:26:38,473 | INFO | Pooled differences:
+ n                comparison  pooled  ci_low  ci_high     i2
+40         M6_baseline_vs_M0  0.0330  0.0181   0.0479 0.7432
+40   M6_baseline_vs_shuffled  0.0432  0.0304   0.0561 0.7163
+40                  M9_vs_M0  0.0546  0.0409   0.0684 0.6277
+40       V12_conf_prec_vs_M0  0.0367  0.0238   0.0496 0.6469
+40       V12_conf_prec_vs_M6  0.0045 -0.0016   0.0106 0.7816
+40 V12_conf_prec_vs_shuffled  0.0500  0.0391   0.0609 0.6422
+40             V1_conf_vs_M0  0.0375  0.0218   0.0531 0.7657
+40             V1_conf_vs_M6  0.0043  0.0031   0.0056 0.0000
+40       V1_conf_vs_shuffled  0.0478  0.0343   0.0613 0.7408
+40             V2_prec_vs_M0  0.0332  0.0204   0.0460 0.6785
+40             V2_prec_vs_M6  0.0005 -0.0062   0.0071 0.8807
+40       V2_prec_vs_shuffled  0.0456  0.0357   0.0555 0.5463
+40             V5_enet_vs_M0  0.0262  0.0115   0.0409 0.6761
+40             V5_enet_vs_M6 -0.0077 -0.0171   0.0016 0.6870
+80         M6_baseline_vs_M0  0.0179  0.0089   0.0269 0.8264
+80   M6_baseline_vs_shuffled  0.0220  0.0146   0.0295 0.6835
+80                  M9_vs_M0  0.0349  0.0197   0.0501 0.9129
+80       V12_conf_prec_vs_M0  0.0239  0.0153   0.0326 0.8093
+80       V12_conf_prec_vs_M6  0.0056  0.0007   0.0106 0.8802
+80 V12_conf_prec_vs_shuffled  0.0325  0.0256   0.0394 0.5617
+80             V1_conf_vs_M0  0.0225  0.0135   0.0316 0.8154
+80             V1_conf_vs_M6  0.0037  0.0012   0.0063 0.8085
+80       V1_conf_vs_shuffled  0.0285  0.0209   0.0360 0.6683
+80             V2_prec_vs_M0  0.0205  0.0114   0.0296 0.8361
+80             V2_prec_vs_M6  0.0022 -0.0029   0.0074 0.8636
+80       V2_prec_vs_shuffled  0.0287  0.0244   0.0329 0.1042
+80             V5_enet_vs_M0  0.0140  0.0031   0.0249 0.7995
+80             V5_enet_vs_M6 -0.0038 -0.0081   0.0005 0.5114
+2026-10-22 18:26:38,496 | INFO | Selection by the pre-declared rule: V12_conf_prec
+{
+ "M6_baseline": {
+  "pooled_gain_over_ridge_n80": 0.017880368896977698,
+  "ci": [
+   0.008850390313114867,
+   0.026910347480840528
+  ],
+  "worst_outcome_gain": 0.00562412216942928,
+  "no_outcome_below_minus_0.01": true,
+  "pooled_gain_over_own_shuffled": 0.02204636188589207,
+  "passes_shuffled_ge_0.01": true
+ },
+ "V1_conf": {
+  "pooled_gain_over_ridge_n80": 0.022536767405603942,
+  "ci": [
+   0.013484857884021262,
+   0.03158867692718662
+  ],
+  "worst_outcome_gain": 0.009476277797921547,
+  "no_outcome_below_minus_0.01": true,
+  "pooled_gain_over_own_shuffled": 0.02848377010570973,
+  "passes_shuffled_ge_0.01": true
+ },
+ "V2_prec": {
+  "pooled_gain_over_ridge_n80": 0.020478044456113502,
+  "ci": [
+   0.011376797739556228,
+   0.029579291172670774
+  ],
+  "worst_outcome_gain": 0.007810250900432358,
+  "no_outcome_below_minus_0.01": true,
+  "pooled_gain_over_own_shuffled": 0.02868731541691615,
+  "passes_shuffled_ge_0.01": true
+ },
+ "V12_conf_prec": {
+  "pooled_gain_over_ridge_n80": 0.023920574508479897,
+  "ci": [
+   0.015283259537746707,
+   0.032557889479213085
+  ],
+  "worst_outcome_gain": 0.0114206458846046,
+  "no_outcome_below_minus_0.01": true,
+  "pooled_gain_over_own_shuffled": 0.03253224823332277,
+  "passes_shuffled_ge_0.01": true
+ },
+ "V5_enet": {
+  "pooled_gain_over_ridge_n80": 0.013962859444718327,
+  "ci": [
+   0.003066020189492702,
+   0.024859698699943953
+  ],
+  "worst_outcome_gain": -0.002046801932411505,
+  "no_outcome_below_minus_0.01": true,
+  "pooled_gain_over_own_shuffled": null,
+  "passes_shuffled_ge_0.01": null
+ }
+}

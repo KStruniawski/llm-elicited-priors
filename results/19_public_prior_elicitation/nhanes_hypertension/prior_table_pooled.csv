@@ -1,0 +1,20 @@
+variable,n_models,log_or_mean,log_or_sd,or_pooled,share_higher,share_lower,p_nonnull,between_model_sd_of_log_or,label,type,domain,scale
+age,2,0.44086436676042395,0.25056230647394906,1.554049907223837,1.0,0.0,0.9804499999999998,0.12752632912537354,"Age, years",continuous or ordinal (per +1 SD),nhanes_hypertension,per +1 SD
+bmi,2,0.3215659375274069,0.17748121680958662,1.3792859497328989,1.0,0.0,0.9564499999999999,0.05244531437997549,"Body mass index, kg/m2",continuous or ordinal (per +1 SD),nhanes_hypertension,per +1 SD
+coronary_disease,2,0.4924533803564577,0.26907755602288363,1.6363258290418516,0.975,0.0,0.8945,0.07124309671615123,Ever told of coronary heart disease,binary (yes = 1),nhanes_hypertension,yes vs no
+current_smoker,2,0.2239397400508784,0.12821121552859638,1.2509956322238214,1.0,0.0,0.8422499999999999,0.03010233539554734,Current smoker,binary (yes = 1),nhanes_hypertension,yes vs no
+diabetes_told,2,0.5321071859321668,0.21695117199836023,1.702516049356956,1.0,0.0,0.9609499999999999,0.059096395201613694,Ever told by a doctor of having diabetes,binary (yes = 1),nhanes_hypertension,yes vs no
+education_level,2,-0.09932277513157438,0.07771699803719062,0.9054504039785697,0.025,0.975,0.747,0.013512219196515629,"Education level (1 = less than 9th grade, 5 = college graduate or above)",continuous or ordinal (per +1 SD),nhanes_hypertension,per +1 SD
+ever_smoked,2,0.14371412578832218,0.10173122637338863,1.154554004127225,0.975,0.0,0.7369999999999999,0.023699878504316353,Has smoked at least 100 cigarettes in lifetime,binary (yes = 1),nhanes_hypertension,yes vs no
+hba1c,2,0.2166521393131457,0.11705673466572235,1.241912014622572,1.0,0.0,0.8875000000000002,0.0007803926306829273,"Glycated haemoglobin (HbA1c), %",continuous or ordinal (per +1 SD),nhanes_hypertension,per +1 SD
+hdl_cholesterol,2,-0.0893454960526015,0.09498200799378936,0.9145295526351791,0.0,1.0,0.6779999999999999,0.030488454756525563,"HDL cholesterol, mg/dL",continuous or ordinal (per +1 SD),nhanes_hypertension,per +1 SD
+heart_attack,2,0.49113050722513507,0.2864141803116656,1.6341626087170138,0.95,0.0,0.8614999999999999,0.06600753817680835,Ever told of a heart attack,binary (yes = 1),nhanes_hypertension,yes vs no
+heart_failure,2,0.6169428248350675,0.3258469304256533,1.8532536514257028,0.975,0.0,0.88975,0.005363061842671268,Ever told of congestive heart failure,binary (yes = 1),nhanes_hypertension,yes vs no
+income_poverty_ratio,2,-0.09474003634826389,0.07857639177195652,0.9096093691079404,0.02631578947368421,0.9736842105263157,0.7385131578947368,0.011841068079109889,Family income to poverty ratio (0-5; higher = higher income),continuous or ordinal (per +1 SD),nhanes_hypertension,per +1 SD
+potassium_intake,2,-0.09220840289568205,0.0730652336851351,0.911915083996552,0.0,1.0,0.7494999999999999,0.00010383712300955639,"Dietary potassium intake on the recall day, mg",continuous or ordinal (per +1 SD),nhanes_hypertension,per +1 SD
+recreational_activity,2,-0.1925199205402438,0.10549886931934567,0.8248778860268101,0.0,1.0,0.8772499999999999,0.016987130117827834,Any vigorous or moderate recreational physical activity,binary (yes = 1),nhanes_hypertension,yes vs no
+sex_male,2,0.23764758167916905,0.12795518557405805,1.2682621552382973,1.0,0.0,0.8862249999999999,0.02266789926202889,Male sex,binary (yes = 1),nhanes_hypertension,yes vs no
+sodium_intake,2,0.14054167716315336,0.09551343910742388,1.15089704468922,1.0,0.0,0.84525,0.008724651234764902,"Dietary sodium intake on the recall day, mg",continuous or ordinal (per +1 SD),nhanes_hypertension,per +1 SD
+stroke,2,0.5338537177628685,0.3016735347292453,1.7054921459966776,0.975,0.0,0.87975,0.07457944121041571,Ever told of a stroke,binary (yes = 1),nhanes_hypertension,yes vs no
+total_cholesterol,2,0.07807688244596944,0.07268975914472575,1.0812057812197662,0.975,0.025,0.616,0.02305972978648991,"Total cholesterol, mg/dL",continuous or ordinal (per +1 SD),nhanes_hypertension,per +1 SD
+waist,2,0.298803181015165,0.1699360898877775,1.3482442372951542,1.0,0.0,0.9442249999999999,0.04903199487259485,"Waist circumference, cm",continuous or ordinal (per +1 SD),nhanes_hypertension,per +1 SD

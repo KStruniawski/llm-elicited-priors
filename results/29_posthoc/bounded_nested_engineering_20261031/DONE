@@ -1,0 +1,14 @@
+{
+  "manifest_sha256": "3d0ccf52a4e122b69e72df9db4ab1ddb40c51be8eef8a3d6ed05082dd62dfd95",
+  "outputs": {
+    "physionet2012_death__n40__draw000.csv.gz": "2e470f05cdfb44082a62f0f28738ebf92c685206d43e02f1baef4620e0ffb796",
+    "physionet2012_death__n40__draw000.json": "fee2fd8e9ab4d8afaa923de0ef59592f64e4575ca064425d065f72ab80d1244f",
+    "physionet2012_death__n40__draw001.csv.gz": "6c5ecb034ac6bb89628d9c225126d6b20758653b7807db9cb825a6cea95d207b",
+    "physionet2012_death__n40__draw001.json": "f6722a5d6638d2ef909aeb3958b5e6d9012126fe416d99392dc8ef9a98cb4dcf",
+    "physionet2012_death__n80__draw000.csv.gz": "787059de62654581d39ed51f8b404b7c5c12389903ddfb3a8d9645664eb71bd5",
+    "physionet2012_death__n80__draw000.json": "27044adb9f778fcbdc0cdabccc6f02926e372a5cf8b8fe8ec221faf2af6e0c45",
+    "physionet2012_death__n80__draw001.csv.gz": "9a42cbb70d0f7e965deeef00172035850481b0f7a63b7cd0bb0b56270eee5381",
+    "physionet2012_death__n80__draw001.json": "3f622298aac0b66fd4943d8f13bf78e68f8975d53742c48c33d8af94a1424682"
+  },
+  "time": "2026-10-31T07:55:48+0100"
+}

@@ -1,0 +1,460 @@
+{
+  "analysis": "posthoc_bounded_nested_not_confirmation",
+  "command": [
+    "bounded_nested/experiment.py",
+    "--review-confirmed",
+    "--output",
+    "../../results/29_posthoc/bounded_nested_full_provisional_20261031",
+    "--jobs",
+    "4"
+  ],
+  "reference_gate": {
+    "maximum_absolute_auc_difference": 5.551115123125783e-17,
+    "tolerance": 1e-10,
+    "within_tolerance": true,
+    "parameter_mismatches": 0,
+    "unpaired_rows": 0,
+    "interpretation_gate_passed": true,
+    "note": "Compare parameter and AUC mismatches separately; matching AUC does not prove identical predictions; alpha is not archived."
+  },
+  "expected_tasks": [
+    {
+      "dataset": "physionet2012_death",
+      "n": 40,
+      "draw": 0
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 40,
+      "draw": 1
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 40,
+      "draw": 2
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 40,
+      "draw": 3
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 40,
+      "draw": 4
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 40,
+      "draw": 5
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 40,
+      "draw": 6
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 40,
+      "draw": 7
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 40,
+      "draw": 8
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 40,
+      "draw": 9
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 40,
+      "draw": 10
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 40,
+      "draw": 11
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 40,
+      "draw": 12
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 40,
+      "draw": 13
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 40,
+      "draw": 14
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 40,
+      "draw": 15
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 40,
+      "draw": 16
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 40,
+      "draw": 17
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 40,
+      "draw": 18
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 40,
+      "draw": 19
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 40,
+      "draw": 20
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 40,
+      "draw": 21
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 40,
+      "draw": 22
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 40,
+      "draw": 23
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 40,
+      "draw": 24
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 40,
+      "draw": 25
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 40,
+      "draw": 26
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 40,
+      "draw": 27
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 40,
+      "draw": 28
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 40,
+      "draw": 29
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 80,
+      "draw": 0
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 80,
+      "draw": 1
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 80,
+      "draw": 2
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 80,
+      "draw": 3
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 80,
+      "draw": 4
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 80,
+      "draw": 5
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 80,
+      "draw": 6
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 80,
+      "draw": 7
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 80,
+      "draw": 8
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 80,
+      "draw": 9
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 80,
+      "draw": 10
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 80,
+      "draw": 11
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 80,
+      "draw": 12
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 80,
+      "draw": 13
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 80,
+      "draw": 14
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 80,
+      "draw": 15
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 80,
+      "draw": 16
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 80,
+      "draw": 17
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 80,
+      "draw": 18
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 80,
+      "draw": 19
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 80,
+      "draw": 20
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 80,
+      "draw": 21
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 80,
+      "draw": 22
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 80,
+      "draw": 23
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 80,
+      "draw": 24
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 80,
+      "draw": 25
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 80,
+      "draw": 26
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 80,
+      "draw": 27
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 80,
+      "draw": 28
+    },
+    {
+      "dataset": "physionet2012_death",
+      "n": 80,
+      "draw": 29
+    }
+  ],
+  "caps": [
+    "none",
+    "5",
+    "10",
+    "20"
+  ],
+  "mask_scopes": [
+    "outer",
+    "nested"
+  ],
+  "prior_scale_scopes": [
+    "outer",
+    "nested"
+  ],
+  "expected_rows_per_task": 40,
+  "prior_normalization": "all features (mask-only); binary prior converted from uncapped imputed SD",
+  "seed": 20261018,
+  "python": "3.14.2 (main, Dec  5 2025, 16:49:16) [Clang 17.0.0 (clang-1700.4.4.1)]",
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "versions": {
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.7.0"
+  },
+  "thread_environment": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1"
+  },
+  "threadpools": [
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 1,
+      "prefix": "libomp",
+      "filepath": "<ARTICLE_ROOT>/.venv_ml/lib/python3.14/site-packages/sklearn/.dylibs/libomp.dylib",
+      "version": null
+    }
+  ],
+  "numpy_build_config": {
+    "Compilers": {
+      "c": {
+        "name": "clang",
+        "linker": "ld64",
+        "version": "15.0.0",
+        "commands": "cc"
+      },
+      "cython": {
+        "name": "cython",
+        "linker": "cython",
+        "version": "3.3.0",
+        "commands": "cython"
+      },
+      "c++": {
+        "name": "clang",
+        "linker": "ld64",
+        "version": "15.0.0",
+        "commands": "c++"
+      }
+    },
+    "Machine Information": {
+      "host": {
+        "cpu": "aarch64",
+        "family": "aarch64",
+        "endian": "little",
+        "system": "darwin"
+      },
+      "build": {
+        "cpu": "aarch64",
+        "family": "aarch64",
+        "endian": "little",
+        "system": "darwin"
+      }
+    },
+    "Build Dependencies": {
+      "blas": {
+        "name": "accelerate",
+        "found": true,
+        "version": "unknown",
+        "detection method": "system",
+        "include directory": "unknown",
+        "lib directory": "unknown",
+        "openblas configuration": "unknown",
+        "pc file directory": "unknown"
+      },
+      "lapack": {
+        "name": "accelerate",
+        "found": true,
+        "version": "unknown",
+        "detection method": "system",
+        "include directory": "unknown",
+        "lib directory": "unknown",
+        "openblas configuration": "unknown",
+        "pc file directory": "unknown"
+      }
+    },
+    "Python Information": {
+      "path": "/private/var/folders/s6/5hzmn6lx4dz5nxs7k_0slzph0000gn/T/build-env-buaiw__1/bin/python",
+      "version": "3.14"
+    },
+    "SIMD Extensions": {
+      "baseline": [
+        "NEON",
+        "NEON_FP16",
+        "NEON_VFPV4",
+        "ASIMD"
+      ],
+      "found": [
+        "ASIMDHP",
+        "ASIMDDP"
+      ],
+      "not found": [
+        "ASIMDFHM"
+      ]
+    }
+  },
+  "sha256": {
+    "publication/posthoc/bounded_nested/experiment.py": "c659ff2ac28e658d5fef97fab18d26b12bc21d83b7c2d3814a51d59ebf86ff89",
+    "publication/posthoc/bounded_nested/methods.py": "eaf747bff398dddc392a9385bc7f26bcb58da9fb2cd32e41f97cb73e0d70782b",
+    "publication/posthoc/bounded_nested/summarize.py": "009490e12b48654a86ad9b9e225b4610eec5fea1558cd725341bc5bb89a1cf0a",
+    "publication/posthoc/bounded_nested/reference_physionet_hashes_2026-10-31.json": "217a64fcc5b078e3e22b4600df94df34cc535945de4c0d419503353b1c17da14",
+    "publication/posthoc/runner.py": "b81d87995c2096460e4f813ead8e58c5d079bd8665885dd41d8f741ba498bc2c",
+    "codes/anchor_methods.py": "dd597078c772a348d214b297410e5d72efc5937227dcd2f005fcd0a45a6fddb5",
+    "codes/common.py": "100da5443c1a2a73be2daf3fd998b8f16328e52f5720c16788bfa4bee37038b4",
+    "results/29_posthoc/reviewed_sensitivity_20261030/manifest.json": "d99869b9a61d30c01de265d041078104f68832936615a98cba22da2b6d30d2fd",
+    "results/29_posthoc/reviewed_sensitivity_20261030/summary/replay_check.json": "7e1c3d2e29697a8ca64759ec683767edbdc50f557c12543209e001bb28c844f2",
+    "results/26_confirmation_datasets/physionet2012_death/pool.csv.gz": "fabf1b6066862ac2065fda3d93ea3c81f98a430591d8689d3da952d0a44f2669",
+    "results/26_confirmation_datasets/physionet2012_death/dictionary.csv": "d6dc840e9c0e375d8fbc4f28c15e4b01f0d9c7c582342a7f681e0aba9f80e94e",
+    "results/26_confirmation_datasets/physionet2012_death/spec.json": "4f8f94c5e3448d58df8390efdc9ae258da9c9026cf7d1697003b1ed835b5802b",
+    "results/26_confirmation_elicitation/physionet2012_death/prior_table_pooled.csv": "6871b1b693bad4c800443240a0e601e2a239d7670bbaa0498018be132162288e",
+    "results/26_confirmation_variants/groq_baseline/runs/physionet2012_death__n40.csv": "31b835acd95dc53e93308aecf8aa7a4cf09809358734d9521467b72b66c3cdf3",
+    "results/26_confirmation_variants/groq_baseline/runs/physionet2012_death__n80.csv": "fe8c3ad2121ec2664149cc47eb7712f68c8b2f2c8cf93ebc4f5881ecb556f5d9"
+  },
+  "started": "2026-10-31T08:18:18+0100"
+}

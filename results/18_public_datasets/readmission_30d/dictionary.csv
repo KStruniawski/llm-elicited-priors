@@ -1,0 +1,26 @@
+variable,label,type
+age,"Age, years (midpoint of the 10-year band)",continuous
+sex_male,Male sex,binary
+days_in_hospital,"Length of the index stay, days",continuous
+lab_tests,Number of laboratory tests during the stay,continuous
+procedures,Number of procedures (other than laboratory tests) during the stay,continuous
+medications,Number of distinct medications given during the stay,continuous
+outpatient_visits_prior_year,Outpatient visits in the year before admission,continuous
+emergency_visits_prior_year,Emergency visits in the year before admission,continuous
+inpatient_stays_prior_year,Inpatient stays in the year before admission,continuous
+diagnoses_entered,Number of diagnoses entered for the stay,continuous
+hba1c_above_7,HbA1c measured and above 7%,binary
+hba1c_above_8,HbA1c measured and above 8%,binary
+insulin_steady,Insulin continued at a steady dose,binary
+insulin_increased,Insulin dose increased during the stay,binary
+insulin_decreased,Insulin dose decreased during the stay,binary
+medication_changed,Diabetes medication changed during the stay,binary
+diabetes_medication,Any diabetes medication prescribed,binary
+admission_emergency,Emergency admission,binary
+admission_urgent,Urgent admission,binary
+admission_elective,Elective admission,binary
+admitted_via_emergency_room,Admitted through the emergency room,binary
+admitted_via_referral,Admitted on physician or clinic referral,binary
+discharged_home,Discharged to home,binary
+discharged_home_health,Discharged to home with home health service,binary
+discharged_to_facility,"Discharged to a hospital, nursing facility or rehabilitation unit",binary

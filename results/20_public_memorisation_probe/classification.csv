@@ -1,0 +1,13 @@
+source,kind,model,row_trials,mean_field_match_llm,mean_field_match_best_guesser,gap,mannwhitney_p,exact_row_matches,novel_exact_row_matches,header_test_exact_rows,classification
+brfss,public,openai/gpt-oss-120b,12,0.489,0.633,-0.144,0.9724523412996072,0,0,0,no evidence
+brfss,public,qwen/qwen3.8-27b,12,0.648,0.633,0.015,0.39459849440040057,0,0,0,no evidence
+ist,public,openai/gpt-oss-120b,12,0.406,0.642,-0.235,0.9990749133078123,0,0,0,no evidence
+ist,public,qwen/qwen3.8-27b,12,0.596,0.642,-0.046,0.8588953655553104,0,0,0,no evidence
+nhanes_ckd_derived,negative control,openai/gpt-oss-120b,12,0.174,0.427,-0.253,0.9997362794232063,0,0,0,no evidence
+nhanes_ckd_derived,negative control,qwen/qwen3.8-27b,12,0.375,0.427,-0.052,0.9410922283673933,0,0,0,no evidence
+nhanes_hypertension_derived,negative control,openai/gpt-oss-120b,12,0.188,0.425,-0.237,0.9976941857088967,0,0,0,no evidence
+nhanes_hypertension_derived,negative control,qwen/qwen3.8-27b,12,0.362,0.425,-0.062,0.980592424770844,0,0,0,no evidence
+readmission,public,openai/gpt-oss-120b,12,0.325,0.66,-0.335,0.9923153289072961,0,0,0,no evidence
+readmission,public,qwen/qwen3.8-27b,12,0.626,0.66,-0.034,0.9475112771949379,0,0,0,no evidence
+support2,public,openai/gpt-oss-120b,12,0.083,0.271,-0.188,0.999675514906391,0,0,0,no evidence
+support2,public,qwen/qwen3.8-27b,12,0.224,0.271,-0.047,0.9234790579205899,0,0,0,no evidence

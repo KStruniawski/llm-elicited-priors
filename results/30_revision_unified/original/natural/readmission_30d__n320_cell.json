@@ -1,0 +1,17 @@
+{
+  "dataset": "readmission_30d",
+  "n": 320,
+  "arm": "natural",
+  "prior_source": "original",
+  "R": 30,
+  "test_n": 6000,
+  "test_prevalence": 0.08983333333333333,
+  "pool_n": 49989,
+  "pool_prevalence": 0.0897997559463082,
+  "test_idx_sha256": "f9bdb23114ff539d478be76e21b7e38dec8bc72d2c08e66c4d9a4133dfcf83dd",
+  "train_idx_sha256": "fa9ee2e421b26f075ae88ce9d38f6c6c91a4446ab6a323c4d2cb33ff5a284beb",
+  "seconds": 2901.4,
+  "tabpfn": {
+    "model_path": "~/Library/Caches/tabpfn/tabpfn-v2.5-classifier-v2.5_default.ckpt"
+  }
+}

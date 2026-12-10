@@ -1,0 +1,5 @@
+POST HOC 4 tasks; 40 model variants per task
+[1/4] physionet2012_death__n40__draw001 ok
+[2/4] physionet2012_death__n40__draw000 ok
+[3/4] physionet2012_death__n80__draw000 ok
+[4/4] physionet2012_death__n80__draw001 ok

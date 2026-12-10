@@ -1,0 +1,1 @@
+Exploratory post hoc only. Caps are arbitrary, comparisons are paired within overlapping draws, not independent populations. Brier is raw on event-enriched training prevalence; no calibration claim or population interval. Prior scaling uses uncapped imputed SD. Recomputed prediction AUCs use round-trip parsing.

@@ -1,0 +1,8 @@
+2026-10-25 17:51:23,938 | INFO | gusto_death_30d n=80: 30 draws done (531 s elapsed); mean AUC ridge 0.771, anchored LLM 0.799
+2026-10-25 17:58:45,324 | INFO | nhanes_diabetes_2011_14 n=80: 30 draws done (973 s elapsed); mean AUC ridge 0.771, anchored LLM 0.778
+2026-10-25 18:10:25,313 | INFO | physionet2012_death n=80: 30 draws done (1673 s elapsed); mean AUC ridge 0.708, anchored LLM 0.728
+2026-10-25 18:10:25,413 | INFO | prior accuracy:
+                dataset  n_variables  sign_agreement  spearman_prior_vs_oracle  mean_abs_prior  mean_abs_oracle
+        gusto_death_30d           17           0.824                     0.846           0.149            0.201
+nhanes_diabetes_2011_14           21           0.714                     0.704           0.155            0.154
+    physionet2012_death           41           0.610                     0.420           0.140            0.173

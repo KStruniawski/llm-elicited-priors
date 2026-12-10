@@ -1,0 +1,8 @@
+2026-11-27 00:26:48,228 | INFO | gusto_death_30d n=40 enriched: test 6000 (prev 0.070), pool 26664, R = 30 disjoint draws, TabPFN False
+2026-11-27 00:28:20,006 | INFO | done gusto_death_30d n=40 enriched in 92 s
+2026-11-27 00:28:20,039 | INFO | gusto_death_30d n=80 enriched: test 6000 (prev 0.070), pool 26664, R = 30 disjoint draws, TabPFN False
+2026-11-27 00:29:46,035 | INFO | done gusto_death_30d n=80 enriched in 86 s
+2026-11-27 00:29:46,065 | INFO | gusto_death_30d n=160 enriched: test 6000 (prev 0.070), pool 26664, R = 30 disjoint draws, TabPFN False
+2026-11-27 00:31:11,144 | INFO | done gusto_death_30d n=160 enriched in 85 s
+2026-11-27 00:31:11,175 | INFO | gusto_death_30d n=320 enriched: test 6000 (prev 0.070), pool 26664, R = 19 disjoint draws, TabPFN False
+2026-11-27 00:32:09,958 | INFO | done gusto_death_30d n=320 enriched in 59 s

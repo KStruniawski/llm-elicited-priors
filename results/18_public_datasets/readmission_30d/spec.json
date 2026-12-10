@@ -1,0 +1,10 @@
+{
+  "id": "readmission_30d",
+  "title": "Hospital readmission within 30 days (patients with diabetes)",
+  "population": "Adults with diabetes admitted to hospitals in the United States, first admission of each patient, discharged alive.",
+  "outcome": "unplanned readmission to hospital within 30 days of discharge",
+  "n_pool": 55989,
+  "n_reference": 13998,
+  "events_pool": 5028,
+  "n_predictors": 25
+}

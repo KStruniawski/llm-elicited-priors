@@ -1,0 +1,4 @@
+2026-10-22 18:15:36,648 | INFO | gusto_death_30d: n=40830, events=2851 (7.0%), 17 predictors, missing 0.0%
+2026-10-22 18:28:39,518 | INFO | gusto_death_30d: n=40830, events=2851 (7.0%), 17 predictors, missing 0.0%
+2026-10-22 18:28:42,824 | INFO | physionet2012_death: n=7999, events=1122 (14.0%), 41 predictors, missing 24.7%
+2026-10-22 18:28:57,248 | INFO | nhanes_diabetes_2011_14: n=10516, events=1744 (16.6%), 21 predictors, missing 5.5%

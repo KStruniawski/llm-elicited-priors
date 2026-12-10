@@ -1,0 +1,10 @@
+{
+  "id": "support2_hospital_death",
+  "title": "SUPPORT2: death during the hospital stay",
+  "population": "Seriously ill hospitalised adults with acute respiratory failure, multiorgan failure, COPD, heart failure, cirrhosis, cancer or coma; physiological variables were measured early in the stay.",
+  "outcome": "death during the index hospitalisation",
+  "n_pool": 7284,
+  "n_reference": 1821,
+  "events_pool": 1888,
+  "n_predictors": 26
+}

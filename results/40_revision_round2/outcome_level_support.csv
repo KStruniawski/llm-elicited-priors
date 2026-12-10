@@ -1,0 +1,19 @@
+arm,contrast,n,k,mean_positive,interval_above_zero,interval_includes_zero,interval_below_zero,outcomes_interval_includes_zero
+enriched,map - ridge,40,10,10,10,0,0,
+enriched,map - ridge,80,10,10,9,1,0,support2_hospital_death
+enriched,map - ridge,160,10,10,7,3,0,nhanes_ckd; nhanes_diabetes_2011_14; support2_hospital_death
+enriched,map - ridge,320,10,10,6,4,0,ist_death_14d; nhanes_ckd; nhanes_diabetes_2011_14; support2_hospital_death
+enriched,proposed - ridge,40,10,10,10,0,0,
+enriched,proposed - ridge,80,10,10,9,1,0,nhanes_diabetes_2011_14
+enriched,proposed - ridge,160,10,10,7,3,0,nhanes_ckd; nhanes_diabetes_2011_14; support2_hospital_death
+enriched,proposed - ridge,320,10,10,5,5,0,ist_death_14d; nhanes_ckd; nhanes_diabetes_2011_14; physionet2012_death; support2_hospital_death
+enriched,simple - ridge,40,10,10,10,0,0,
+enriched,simple - ridge,80,10,10,7,3,0,nhanes_ckd; nhanes_diabetes_2011_14; support2_hospital_death
+enriched,simple - ridge,160,10,8,6,4,0,nhanes_ckd; nhanes_diabetes_2011_14; physionet2012_death; support2_hospital_death
+enriched,simple - ridge,320,10,7,3,7,0,gusto_death_30d; ist_death_14d; nhanes_ckd; nhanes_diabetes_2011_14; nhanes_hypertension; physionet2012_death; support2_hospital_death
+natural,map - ridge,160,10,10,8,2,0,nhanes_ckd; support2_hospital_death
+natural,map - ridge,320,10,9,8,2,0,nhanes_ckd; support2_hospital_death
+natural,proposed - ridge,160,10,10,7,3,0,nhanes_ckd; nhanes_diabetes_2011_14; support2_hospital_death
+natural,proposed - ridge,320,10,8,6,4,0,nhanes_ckd; nhanes_diabetes_2011_14; physionet2012_death; support2_hospital_death
+natural,simple - ridge,160,10,10,7,3,0,nhanes_ckd; nhanes_diabetes_2011_14; support2_hospital_death
+natural,simple - ridge,320,10,7,5,4,1,nhanes_diabetes_2011_14; nhanes_hypertension; physionet2012_death; support2_hospital_death

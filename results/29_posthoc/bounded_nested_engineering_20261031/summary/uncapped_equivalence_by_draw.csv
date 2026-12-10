@@ -1,0 +1,13 @@
+dataset,n,draw,method,max_probability_difference,parameters_match,passed
+physionet2012_death,40,0,ridge,0.0,True,True
+physionet2012_death,40,0,baseline,0.0,True,True
+physionet2012_death,40,0,v12,0.0,True,True
+physionet2012_death,40,1,ridge,0.0,True,True
+physionet2012_death,40,1,baseline,0.0,True,True
+physionet2012_death,40,1,v12,0.0,True,True
+physionet2012_death,80,0,ridge,0.0,True,True
+physionet2012_death,80,0,baseline,0.0,True,True
+physionet2012_death,80,0,v12,0.0,True,True
+physionet2012_death,80,1,ridge,0.0,True,True
+physionet2012_death,80,1,baseline,0.0,True,True
+physionet2012_death,80,1,v12,0.0,True,True

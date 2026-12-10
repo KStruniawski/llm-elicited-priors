@@ -1,0 +1,15 @@
+{
+  "dataset": "brfss_diabetes",
+  "n": 80,
+  "arm": "enriched",
+  "prior_source": "L3_blinded",
+  "R": 30,
+  "test_n": 6000,
+  "test_prevalence": 0.13933333333333334,
+  "pool_n": 196944,
+  "pool_prevalence": 0.13933402388496222,
+  "test_idx_sha256": "73e67dc7367623781fbc1cd3408fe1493fc5c1a6fb577fd6e6a7373d9418e77a",
+  "train_idx_sha256": "04ff302e71364368533f00b18f0a76ced4e6b054c30ee63cda5f2a5804bb7f9a",
+  "seconds": 68.6,
+  "tabpfn": {}
+}

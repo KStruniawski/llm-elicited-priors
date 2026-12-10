@@ -1,0 +1,23 @@
+{
+  "models": [
+    "qwen/qwen3.8-27b"
+  ],
+  "available": [
+    "qwen/qwen3.8-27b"
+  ],
+  "n_prompts": 20,
+  "temperature": 0.8,
+  "max_tokens": 4096,
+  "system": "You are an expert in clinical epidemiology and the medical literature. You give careful, literature-based numeric estimates and answer only with the requested JSON.",
+  "sources": [
+    "L1_corrected",
+    "L3_blinded"
+  ],
+  "seed": 20261018,
+  "backend": "openrouter",
+  "tpm": 60000,
+  "started": "2026-11-27 18:03:09",
+  "provider_pin": {
+    "qwen/qwen3.8-27b": "alibaba"
+  }
+}

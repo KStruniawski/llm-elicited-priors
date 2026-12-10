@@ -1,0 +1,155 @@
+2026-11-26 16:23:58,506 | INFO | L1_corrected / brfss_diabetes / qwen/qwen3.8-27b: 0 of 20 answered
+2026-11-26 16:24:02,849 | INFO | L1_corrected / brfss_diabetes / qwen/qwen3.8-27b prompt 0 attempt 0: ok
+2026-11-26 16:25:04,111 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-11-26 16:25:25,276 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-11-26 16:26:06,542 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-11-26 16:27:11,794 | INFO | L1_corrected / brfss_diabetes / qwen/qwen3.8-27b prompt 1 attempt 0: ok
+2026-11-26 16:28:12,864 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-11-26 16:28:34,046 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-11-26 16:29:15,591 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-11-26 16:30:21,284 | INFO | L1_corrected / brfss_diabetes / qwen/qwen3.8-27b prompt 2 attempt 0: ok
+2026-11-26 16:31:22,386 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-11-26 16:31:43,477 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-11-26 16:32:29,144 | INFO | L1_corrected / brfss_diabetes / qwen/qwen3.8-27b prompt 3 attempt 0: ok
+2026-11-26 16:33:30,274 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-11-26 16:33:55,711 | INFO | L1_corrected / brfss_diabetes / qwen/qwen3.8-27b prompt 4 attempt 0: ok
+2026-11-26 16:34:56,877 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-11-26 16:35:18,070 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-11-26 16:36:04,421 | INFO | L1_corrected / brfss_diabetes / qwen/qwen3.8-27b prompt 5 attempt 0: ok
+2026-11-26 16:37:05,495 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-11-26 16:37:26,567 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-11-26 16:38:07,665 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-11-26 16:39:13,123 | INFO | L1_corrected / brfss_diabetes / qwen/qwen3.8-27b prompt 6 attempt 0: ok
+2026-11-26 16:40:18,802 | INFO | L1_corrected / brfss_diabetes / qwen/qwen3.8-27b prompt 7 attempt 0: ok
+2026-11-26 16:41:19,909 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-11-26 16:41:40,989 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-11-26 16:42:26,555 | INFO | L1_corrected / brfss_diabetes / qwen/qwen3.8-27b prompt 8 attempt 0: ok
+2026-11-26 16:43:27,608 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-11-26 16:43:48,672 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-11-26 16:44:29,799 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-11-26 16:45:30,901 | INFO | rate limited (qwen/qwen3.8-27b); waiting 80 s
+2026-11-26 16:46:51,976 | INFO | rate limited (qwen/qwen3.8-27b); waiting 100 s
+2026-11-26 16:48:37,691 | INFO | L1_corrected / brfss_diabetes / qwen/qwen3.8-27b prompt 9 attempt 0: ok
+2026-11-26 16:49:43,089 | INFO | L1_corrected / brfss_diabetes / qwen/qwen3.8-27b prompt 10 attempt 0: ok
+2026-11-26 16:50:49,561 | INFO | L1_corrected / brfss_diabetes / qwen/qwen3.8-27b prompt 11 attempt 0: ok
+2026-11-26 16:51:50,631 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-11-26 16:52:11,706 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-11-26 16:52:52,773 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-11-26 16:53:53,917 | INFO | rate limited (qwen/qwen3.8-27b); waiting 80 s
+2026-11-26 16:55:15,040 | INFO | rate limited (qwen/qwen3.8-27b); waiting 100 s
+2026-11-26 16:57:00,966 | INFO | L1_corrected / brfss_diabetes / qwen/qwen3.8-27b prompt 12 attempt 0: ok
+2026-11-26 16:58:06,222 | INFO | L1_corrected / brfss_diabetes / qwen/qwen3.8-27b prompt 13 attempt 0: ok
+2026-11-26 16:59:13,211 | INFO | L1_corrected / brfss_diabetes / qwen/qwen3.8-27b prompt 14 attempt 0: ok
+2026-11-26 17:00:14,282 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-11-26 17:00:35,393 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-11-26 17:01:16,494 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-11-26 17:02:17,857 | INFO | rate limited (qwen/qwen3.8-27b); waiting 80 s
+2026-11-26 17:03:43,316 | INFO | L1_corrected / brfss_diabetes / qwen/qwen3.8-27b prompt 15 attempt 0: ok
+2026-11-26 17:04:44,367 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-11-26 17:05:10,025 | INFO | L1_corrected / brfss_diabetes / qwen/qwen3.8-27b prompt 16 attempt 0: ok
+2026-11-26 17:06:19,465 | INFO | L1_corrected / brfss_diabetes / qwen/qwen3.8-27b prompt 17 attempt 0: ok
+2026-11-26 17:07:20,686 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-11-26 17:07:41,782 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-11-26 17:08:22,855 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-11-26 17:09:23,930 | INFO | rate limited (qwen/qwen3.8-27b); waiting 80 s
+2026-11-26 17:10:49,803 | INFO | L1_corrected / brfss_diabetes / qwen/qwen3.8-27b prompt 18 attempt 0: ok
+2026-11-26 17:11:51,034 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-11-26 17:12:17,189 | INFO | L1_corrected / brfss_diabetes / qwen/qwen3.8-27b prompt 19 attempt 0: ok
+2026-11-26 17:12:18,286 | INFO | L1_corrected / ist_death_14d / qwen/qwen3.8-27b: 0 of 20 answered
+2026-11-26 17:12:18,513 | INFO | rate limited (qwen/qwen3.8-27b); waiting 4 s
+2026-11-26 17:12:31,446 | INFO | L1_corrected / ist_death_14d / qwen/qwen3.8-27b prompt 0 attempt 0: ok
+2026-11-26 17:13:33,150 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-11-26 17:13:54,335 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-11-26 17:14:35,422 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-11-26 17:15:36,555 | INFO | rate limited (qwen/qwen3.8-27b); waiting 80 s
+2026-11-26 17:17:02,355 | INFO | L1_corrected / ist_death_14d / qwen/qwen3.8-27b prompt 1 attempt 0: ok
+2026-11-26 17:18:04,050 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-11-26 17:18:30,958 | INFO | L1_corrected / ist_death_14d / qwen/qwen3.8-27b prompt 2 attempt 0: ok
+2026-11-26 17:19:32,105 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-11-26 17:19:53,470 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-11-26 17:20:34,860 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-11-26 17:21:35,974 | INFO | rate limited (qwen/qwen3.8-27b); waiting 80 s
+2026-11-26 17:22:57,171 | INFO | rate limited (qwen/qwen3.8-27b); waiting 100 s
+2026-11-26 17:24:43,573 | INFO | L1_corrected / ist_death_14d / qwen/qwen3.8-27b prompt 3 attempt 0: ok
+2026-11-26 17:25:50,218 | INFO | L1_corrected / ist_death_14d / qwen/qwen3.8-27b prompt 4 attempt 0: ok
+2026-11-26 17:26:51,460 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-11-26 17:27:12,543 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-11-26 17:27:59,295 | INFO | L1_corrected / ist_death_14d / qwen/qwen3.8-27b prompt 5 attempt 0: ok
+2026-11-26 17:29:00,485 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-11-26 17:29:21,575 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-11-26 17:30:02,705 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-11-26 17:31:03,817 | INFO | rate limited (qwen/qwen3.8-27b); waiting 80 s
+2026-11-26 17:32:24,905 | INFO | rate limited (qwen/qwen3.8-27b); waiting 100 s
+2026-11-26 17:34:11,688 | INFO | L1_corrected / ist_death_14d / qwen/qwen3.8-27b prompt 6 attempt 0: ok
+2026-11-26 17:35:17,314 | INFO | L1_corrected / ist_death_14d / qwen/qwen3.8-27b prompt 7 attempt 0: ok
+2026-11-26 17:36:23,700 | INFO | L1_corrected / ist_death_14d / qwen/qwen3.8-27b prompt 8 attempt 0: ok
+2026-11-26 17:37:24,855 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-11-26 17:37:45,924 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-11-26 17:38:27,050 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-11-26 17:39:33,734 | INFO | L1_corrected / ist_death_14d / qwen/qwen3.8-27b prompt 9 attempt 0: ok
+2026-11-26 17:40:38,397 | INFO | L1_corrected / ist_death_14d / qwen/qwen3.8-27b prompt 10 attempt 0: ok
+2026-11-26 17:41:39,491 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-11-26 17:42:00,569 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-11-26 17:42:41,657 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-11-26 17:43:48,234 | INFO | L1_corrected / ist_death_14d / qwen/qwen3.8-27b prompt 11 attempt 0: ok
+2026-11-26 17:44:49,314 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-11-26 17:45:18,192 | INFO | L1_corrected / ist_death_14d / qwen/qwen3.8-27b prompt 12 attempt 0: ok
+2026-11-26 17:46:24,876 | INFO | L1_corrected / ist_death_14d / qwen/qwen3.8-27b prompt 13 attempt 0: ok
+2026-11-26 17:47:25,968 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-11-26 17:47:47,160 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-11-26 17:48:28,250 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-11-26 17:49:29,322 | INFO | rate limited (qwen/qwen3.8-27b); waiting 80 s
+2026-11-26 17:50:55,661 | INFO | L1_corrected / ist_death_14d / qwen/qwen3.8-27b prompt 14 attempt 0: ok
+2026-11-26 17:51:56,881 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-11-26 17:52:17,962 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-11-26 17:53:07,150 | INFO | L1_corrected / ist_death_14d / qwen/qwen3.8-27b prompt 15 attempt 0: ok
+2026-11-26 17:54:08,406 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-11-26 17:54:29,481 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-11-26 17:55:16,052 | INFO | L1_corrected / ist_death_14d / qwen/qwen3.8-27b prompt 16 attempt 0: ok
+2026-11-26 17:56:17,173 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-11-26 17:56:38,255 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-11-26 17:57:24,346 | INFO | L1_corrected / ist_death_14d / qwen/qwen3.8-27b prompt 17 attempt 0: ok
+2026-11-26 17:58:25,748 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-11-26 17:58:52,227 | INFO | L1_corrected / ist_death_14d / qwen/qwen3.8-27b prompt 18 attempt 0: ok
+2026-11-26 17:59:53,163 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-11-26 18:00:20,586 | INFO | L1_corrected / ist_death_14d / qwen/qwen3.8-27b prompt 19 attempt 0: ok
+2026-11-26 18:00:20,850 | INFO | L1_corrected / ist_death_6mo / qwen/qwen3.8-27b: 0 of 20 answered
+2026-11-26 18:00:20,923 | INFO | rate limited (qwen/qwen3.8-27b); waiting 24 s
+2026-11-26 18:00:46,032 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-11-26 18:01:27,622 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-11-26 18:02:28,853 | INFO | rate limited (qwen/qwen3.8-27b); waiting 80 s
+2026-11-26 18:03:56,051 | INFO | L1_corrected / ist_death_6mo / qwen/qwen3.8-27b prompt 0 attempt 0: ok
+2026-11-26 18:05:02,079 | INFO | L1_corrected / ist_death_6mo / qwen/qwen3.8-27b prompt 1 attempt 0: ok
+2026-11-26 18:06:08,430 | INFO | L1_corrected / ist_death_6mo / qwen/qwen3.8-27b prompt 2 attempt 0: ok
+2026-11-26 18:07:09,518 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-11-26 18:07:30,598 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-11-26 18:08:11,675 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-11-26 18:09:12,849 | INFO | rate limited (qwen/qwen3.8-27b); waiting 80 s
+2026-11-26 18:10:39,194 | INFO | L1_corrected / ist_death_6mo / qwen/qwen3.8-27b prompt 3 attempt 0: ok
+2026-11-26 18:11:40,270 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-11-26 18:12:01,346 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-11-26 18:12:46,301 | INFO | L1_corrected / ist_death_6mo / qwen/qwen3.8-27b prompt 4 attempt 0: ok
+2026-11-26 18:13:47,389 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-11-26 18:14:08,481 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-11-26 18:14:49,565 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-11-26 18:15:56,278 | INFO | L1_corrected / ist_death_6mo / qwen/qwen3.8-27b prompt 5 attempt 0: ok
+2026-11-26 18:16:57,419 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-11-26 18:17:18,483 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-11-26 18:18:05,053 | INFO | L1_corrected / ist_death_6mo / qwen/qwen3.8-27b prompt 6 attempt 0: ok
+2026-11-26 18:19:12,561 | INFO | L1_corrected / ist_death_6mo / qwen/qwen3.8-27b prompt 7 attempt 0: ok
+2026-11-26 18:20:13,668 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-11-26 18:20:38,638 | INFO | L1_corrected / ist_death_6mo / qwen/qwen3.8-27b prompt 8 attempt 0: ok
+2026-11-26 18:21:52,951 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-11-26 18:22:19,102 | INFO | L1_corrected / ist_death_6mo / qwen/qwen3.8-27b prompt 9 attempt 0: ok
+2026-11-26 18:23:20,185 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-11-26 18:23:41,447 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-11-26 18:24:27,414 | INFO | L1_corrected / ist_death_6mo / qwen/qwen3.8-27b prompt 10 attempt 0: ok
+2026-11-26 18:25:28,538 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-11-26 18:25:49,649 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-11-26 18:26:36,850 | INFO | L1_corrected / ist_death_6mo / qwen/qwen3.8-27b prompt 11 attempt 0: ok
+2026-11-26 18:27:37,973 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-11-26 18:27:59,063 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-11-26 18:28:44,771 | INFO | L1_corrected / ist_death_6mo / qwen/qwen3.8-27b prompt 12 attempt 0: ok
+2026-11-26 18:29:45,898 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-11-26 18:30:07,009 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-11-26 18:30:48,090 | WARNING | daily limit for qwen/qwen3.8-27b ({"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01jegjdaxz); rerun later to resume

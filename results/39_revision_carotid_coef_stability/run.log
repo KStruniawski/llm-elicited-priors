@@ -1,0 +1,7 @@
+  arm    method  auc_mean_refit  auc_mean_script36      abs_diff
+0   C     ridge        0.678949           0.678949  1.110223e-16
+1   C    simple        0.667311           0.667311  1.110223e-16
+2   C  proposed        0.653320           0.653320  1.110223e-16
+3  CD     ridge        0.625693           0.625693  0.000000e+00
+4  CD    simple        0.620052           0.620052  0.000000e+00
+5  CD  proposed        0.606222           0.606222  0.000000e+00

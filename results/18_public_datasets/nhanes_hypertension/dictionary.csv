@@ -1,0 +1,20 @@
+variable,label,type
+age,"Age, years",continuous
+sex_male,Male sex,binary
+education_level,"Education level (1 = less than 9th grade, 5 = college graduate or above)",continuous
+income_poverty_ratio,Family income to poverty ratio (0-5; higher = higher income),continuous
+bmi,"Body mass index, kg/m2",continuous
+waist,"Waist circumference, cm",continuous
+total_cholesterol,"Total cholesterol, mg/dL",continuous
+hdl_cholesterol,"HDL cholesterol, mg/dL",continuous
+hba1c,"Glycated haemoglobin (HbA1c), %",continuous
+diabetes_told,Ever told by a doctor of having diabetes,binary
+ever_smoked,Has smoked at least 100 cigarettes in lifetime,binary
+current_smoker,Current smoker,binary
+recreational_activity,Any vigorous or moderate recreational physical activity,binary
+heart_failure,Ever told of congestive heart failure,binary
+coronary_disease,Ever told of coronary heart disease,binary
+heart_attack,Ever told of a heart attack,binary
+stroke,Ever told of a stroke,binary
+sodium_intake,"Dietary sodium intake on the recall day, mg",continuous
+potassium_intake,"Dietary potassium intake on the recall day, mg",continuous

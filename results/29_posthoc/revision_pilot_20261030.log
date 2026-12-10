@@ -1,0 +1,13 @@
+POST HOC: 12 draw tasks; outputs results/29_posthoc/revision_pilot_20261030
+[1/12] gusto_death_30d__n80__draw000 max replay AUC error=0
+[2/12] gusto_death_30d__n80__draw001 max replay AUC error=0
+[3/12] gusto_death_30d__n40__draw001 max replay AUC error=0
+[4/12] gusto_death_30d__n40__draw000 max replay AUC error=0
+[5/12] nhanes_diabetes_2011_14__n40__draw001 max replay AUC error=0
+[6/12] nhanes_diabetes_2011_14__n80__draw001 max replay AUC error=0
+[7/12] nhanes_diabetes_2011_14__n40__draw000 max replay AUC error=0
+[8/12] nhanes_diabetes_2011_14__n80__draw000 max replay AUC error=0
+[9/12] physionet2012_death__n40__draw001 max replay AUC error=0
+[10/12] physionet2012_death__n80__draw001 max replay AUC error=0
+[11/12] physionet2012_death__n40__draw000 max replay AUC error=0
+[12/12] physionet2012_death__n80__draw000 max replay AUC error=0

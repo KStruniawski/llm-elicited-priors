@@ -1,0 +1,25 @@
+variable,label,type
+age,"Age, years",continuous
+sex_male,Male sex,binary
+delay_hours,"Delay from stroke onset to randomisation, hours (1-48)",continuous
+systolic_bp,"Systolic blood pressure at randomisation, mmHg",continuous
+drowsy,Drowsy at randomisation (versus fully alert),binary
+unconscious,Unconscious at randomisation (versus fully alert),binary
+symptoms_on_waking,Stroke symptoms noted on waking,binary
+atrial_fibrillation,Atrial fibrillation,binary
+ct_before_randomisation,CT scan done before randomisation,binary
+infarct_visible_on_ct,Infarct visible on CT,binary
+heparin_within_24h,Heparin given in the 24 hours before randomisation,binary
+aspirin_within_3_days,Aspirin taken in the 3 days before randomisation,binary
+deficit_face,Face deficit,binary
+deficit_arm_hand,Arm or hand deficit,binary
+deficit_leg_foot,Leg or foot deficit,binary
+dysphasia,Dysphasia,binary
+hemianopia,Hemianopia,binary
+visuospatial_disorder,Visuospatial disorder,binary
+brainstem_cerebellar_signs,Brainstem or cerebellar signs,binary
+other_deficit,Other neurological deficit,binary
+subtype_tacs,Total anterior circulation stroke syndrome,binary
+subtype_pacs,Partial anterior circulation stroke syndrome,binary
+subtype_pocs,Posterior circulation stroke syndrome,binary
+subtype_lacs,Lacunar stroke syndrome,binary

@@ -1,0 +1,17 @@
+{
+  "dataset": "brfss_diabetes",
+  "n": 320,
+  "arm": "natural",
+  "prior_source": "original",
+  "R": 30,
+  "test_n": 6000,
+  "test_prevalence": 0.13933333333333334,
+  "pool_n": 196944,
+  "pool_prevalence": 0.13933402388496222,
+  "test_idx_sha256": "73e67dc7367623781fbc1cd3408fe1493fc5c1a6fb577fd6e6a7373d9418e77a",
+  "train_idx_sha256": "5e38770ab9fd06544b733cba5a7796ff91b7632057a90f531ba5e99c6c910bc4",
+  "seconds": 839.3,
+  "tabpfn": {
+    "model_path": "~/Library/Caches/tabpfn/tabpfn-v2.5-classifier-v2.5_default.ckpt"
+  }
+}

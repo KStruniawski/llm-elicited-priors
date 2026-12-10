@@ -1,0 +1,94 @@
+2026-10-25 17:33:37,829 | INFO | gusto_death_30d n=40 done (48 s): ridge 0.748, baseline 0.778, V12 0.783
+2026-10-25 17:34:16,349 | INFO | gusto_death_30d n=80 done (87 s): ridge 0.771, baseline 0.799, V12 0.801
+2026-10-25 17:35:04,869 | INFO | nhanes_diabetes_2011_14 n=40 done (135 s): ridge 0.756, baseline 0.778, V12 0.777
+2026-10-25 17:35:47,840 | INFO | nhanes_diabetes_2011_14 n=80 done (178 s): ridge 0.771, baseline 0.778, V12 0.776
+2026-10-25 17:41:13,841 | INFO | physionet2012_death n=40 done (61 s): ridge 0.668, baseline 0.690, V12 0.696
+2026-10-25 17:42:12,718 | INFO | physionet2012_death n=80 done (119 s): ridge 0.708, baseline 0.728, V12 0.724
+2026-10-25 17:42:12,823 | INFO | Pooled differences:
+ n                comparison  pooled  ci_low  ci_high     i2
+40         M6_baseline_vs_M0  0.0255  0.0126   0.0384 0.0660
+40   M6_baseline_vs_shuffled  0.0450  0.0314   0.0586 0.0000
+40                  M9_vs_M0  0.0476  0.0032   0.0920 0.7905
+40       V12_conf_prec_vs_M0  0.0283  0.0096   0.0471 0.2088
+40       V12_conf_prec_vs_M6  0.0030 -0.0066   0.0127 0.0000
+40 V12_conf_prec_vs_shuffled  0.0522  0.0431   0.0614 0.0000
+40             V1_conf_vs_M0  0.0313  0.0143   0.0483 0.5043
+40             V1_conf_vs_M6  0.0046 -0.0047   0.0139 0.5035
+40       V1_conf_vs_shuffled  0.0495  0.0337   0.0652 0.0000
+40             V2_prec_vs_M0  0.0233  0.0098   0.0368 0.0000
+40             V2_prec_vs_M6 -0.0027 -0.0041  -0.0013 0.0000
+40       V2_prec_vs_shuffled  0.0440  0.0270   0.0611 0.0114
+40             V5_enet_vs_M0  0.0176  0.0079   0.0274 0.0000
+40             V5_enet_vs_M6 -0.0073 -0.0118  -0.0029 0.0000
+80         M6_baseline_vs_M0  0.0186 -0.0074   0.0446 0.8651
+80   M6_baseline_vs_shuffled  0.0259  0.0029   0.0489 0.7815
+80                  M9_vs_M0  0.0328  0.0015   0.0642 0.8933
+80       V12_conf_prec_vs_M0  0.0174 -0.0133   0.0481 0.8992
+80       V12_conf_prec_vs_M6 -0.0007 -0.0084   0.0070 0.6398
+80 V12_conf_prec_vs_shuffled  0.0291  0.0085   0.0498 0.7276
+80             V1_conf_vs_M0  0.0201 -0.0080   0.0482 0.8797
+80             V1_conf_vs_M6  0.0018 -0.0001   0.0036 0.0000
+80       V1_conf_vs_shuffled  0.0291  0.0093   0.0489 0.6363
+80             V2_prec_vs_M0  0.0169 -0.0137   0.0475 0.8954
+80             V2_prec_vs_M6 -0.0012 -0.0090   0.0067 0.7133
+80       V2_prec_vs_shuffled  0.0268  0.0008   0.0527 0.7800
+80             V5_enet_vs_M0  0.0105 -0.0094   0.0304 0.7558
+80             V5_enet_vs_M6 -0.0079 -0.0189   0.0031 0.6440
+2026-10-25 17:42:12,843 | INFO | Selection by the pre-declared rule: V1_conf
+{
+ "M6_baseline": {
+  "pooled_gain_over_ridge_n80": 0.01860548473227025,
+  "ci": [
+   -0.007411802770817658,
+   0.044622772235358155
+  ],
+  "worst_outcome_gain": 0.0075731171577186045,
+  "no_outcome_below_minus_0.01": true,
+  "pooled_gain_over_own_shuffled": 0.025903026262921954,
+  "passes_shuffled_ge_0.01": true
+ },
+ "V1_conf": {
+  "pooled_gain_over_ridge_n80": 0.02011683796952307,
+  "ci": [
+   -0.008002970140962466,
+   0.048236646080008605
+  ],
+  "worst_outcome_gain": 0.008108525694455677,
+  "no_outcome_below_minus_0.01": true,
+  "pooled_gain_over_own_shuffled": 0.029108871080283958,
+  "passes_shuffled_ge_0.01": true
+ },
+ "V2_prec": {
+  "pooled_gain_over_ridge_n80": 0.016901950935588522,
+  "ci": [
+   -0.013739658714001544,
+   0.047543560585178585
+  ],
+  "worst_outcome_gain": 0.00529066525873109,
+  "no_outcome_below_minus_0.01": true,
+  "pooled_gain_over_own_shuffled": 0.026757557311501787,
+  "passes_shuffled_ge_0.01": true
+ },
+ "V12_conf_prec": {
+  "pooled_gain_over_ridge_n80": 0.017385905911192726,
+  "ci": [
+   -0.013329187057433623,
+   0.04810099887981907
+  ],
+  "worst_outcome_gain": 0.00560591933054276,
+  "no_outcome_below_minus_0.01": true,
+  "pooled_gain_over_own_shuffled": 0.02913496145198334,
+  "passes_shuffled_ge_0.01": true
+ },
+ "V5_enet": {
+  "pooled_gain_over_ridge_n80": 0.010472830019200833,
+  "ci": [
+   -0.009425480352412087,
+   0.030371140390813754
+  ],
+  "worst_outcome_gain": 0.004142465955136124,
+  "no_outcome_below_minus_0.01": true,
+  "pooled_gain_over_own_shuffled": null,
+  "passes_shuffled_ge_0.01": null
+ }
+}

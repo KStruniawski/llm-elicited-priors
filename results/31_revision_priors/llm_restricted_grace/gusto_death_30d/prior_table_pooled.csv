@@ -1,0 +1,18 @@
+variable,log_or_mean,log_or_sd,p_nonnull,or_pooled,note
+age,0.4166086703297592,0.3,1.0,1.516808824481605,original LLM prior mean (restricted to the GRACE variables)
+sex_male,0.0,0.3,0.01,1.0,no literature estimate: mean 0
+killip_ii,0.6887052996039988,0.3,1.0,1.9911359392137213,original LLM prior mean (restricted to the GRACE variables)
+killip_iii,1.324388933628268,0.3,1.0,3.7598871123061732,original LLM prior mean (restricted to the GRACE variables)
+killip_iv,2.14446759676788,0.3,1.0,8.537494637350106,original LLM prior mean (restricted to the GRACE variables)
+heart_rate,0.2581242322047609,0.3,1.0,1.2944996271779767,original LLM prior mean (restricted to the GRACE variables)
+systolic_bp,-0.1202079018609763,0.3,1.0,0.8867360634742604,original LLM prior mean (restricted to the GRACE variables)
+st_elevation_leads,0.0,0.3,0.01,1.0,no literature estimate: mean 0
+mi_anterior,0.0,0.3,0.01,1.0,no literature estimate: mean 0
+mi_other_location,0.0,0.3,0.01,1.0,no literature estimate: mean 0
+diabetes,0.0,0.3,0.01,1.0,no literature estimate: mean 0
+chest_pain_relief_over_1h,0.0,0.3,0.01,1.0,no literature estimate: mean 0
+height,0.0,0.3,0.01,1.0,no literature estimate: mean 0
+weight,0.0,0.3,0.01,1.0,no literature estimate: mean 0
+previous_mi,0.0,0.3,0.01,1.0,no literature estimate: mean 0
+smoker_current,0.0,0.3,0.01,1.0,no literature estimate: mean 0
+smoker_former,0.0,0.3,0.01,1.0,no literature estimate: mean 0

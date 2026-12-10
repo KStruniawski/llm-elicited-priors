@@ -1,0 +1,10 @@
+{
+  "id": "nhanes_diabetes_2011_14",
+  "title": "NHANES 2011-2014: diabetes",
+  "population": "Adults aged 20 years or more in a national health examination survey in the United States (examination and questionnaire data; glycaemic measures are not among the variables).",
+  "outcome": "diabetes, defined as a doctor's diagnosis or glycated haemoglobin of 6.5% or more",
+  "n_pool": 8412,
+  "n_reference": 2104,
+  "events_pool": 1395,
+  "n_predictors": 21
+}

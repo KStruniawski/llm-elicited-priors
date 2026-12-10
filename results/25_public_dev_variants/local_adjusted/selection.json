@@ -1,0 +1,68 @@
+{
+  "variants": {
+    "M6_baseline": {
+      "pooled_gain_over_ridge_n80": 0.009228751260789148,
+      "ci": [
+        -0.0006020405294558488,
+        0.019059543051034144
+      ],
+      "worst_outcome_gain": -0.0009979187919117857,
+      "no_outcome_below_minus_0.01": true,
+      "pooled_gain_over_own_shuffled": 0.01403862802391805,
+      "passes_shuffled_ge_0.01": true
+    },
+    "V1_conf": {
+      "pooled_gain_over_ridge_n80": 0.012431753098495276,
+      "ci": [
+        0.00212316756097968,
+        0.022740338636010875
+      ],
+      "worst_outcome_gain": 0.0014312569843346723,
+      "no_outcome_below_minus_0.01": true,
+      "pooled_gain_over_own_shuffled": 0.01887509227267198,
+      "passes_shuffled_ge_0.01": true
+    },
+    "V2_prec": {
+      "pooled_gain_over_ridge_n80": 0.01149690872397075,
+      "ci": [
+        0.002514238632080331,
+        0.02047957881586117
+      ],
+      "worst_outcome_gain": 0.0009039960217189447,
+      "no_outcome_below_minus_0.01": true,
+      "pooled_gain_over_own_shuffled": 0.020118931302309635,
+      "passes_shuffled_ge_0.01": true
+    },
+    "V12_conf_prec": {
+      "pooled_gain_over_ridge_n80": 0.013327775108182007,
+      "ci": [
+        0.004595357606827423,
+        0.02206019260953659
+      ],
+      "worst_outcome_gain": 0.001422654574670934,
+      "no_outcome_below_minus_0.01": true,
+      "pooled_gain_over_own_shuffled": 0.022509554335235073,
+      "passes_shuffled_ge_0.01": true
+    },
+    "V5_enet": {
+      "pooled_gain_over_ridge_n80": 0.005207645313208935,
+      "ci": [
+        -0.008111762729710096,
+        0.018527053356127966
+      ],
+      "worst_outcome_gain": -0.012439170926813759,
+      "no_outcome_below_minus_0.01": false,
+      "pooled_gain_over_own_shuffled": null,
+      "passes_shuffled_ge_0.01": null
+    }
+  },
+  "selected_by_rule": "V12_conf_prec",
+  "oracle_gain_n80": {
+    "k": 6,
+    "pooled": 0.0349159139556347,
+    "ci_low": 0.01970794789775261,
+    "ci_high": 0.050123880013516794,
+    "tau2": 0.00018202674972130135,
+    "i2": 0.9129140067668214
+  }
+}

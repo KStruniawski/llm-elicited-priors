@@ -1,0 +1,10 @@
+{
+  "id": "nhanes_hypertension",
+  "title": "NHANES 2015-2018: hypertension",
+  "population": "Adults aged 20 years or more in a national health examination survey in the United States (examination, laboratory and questionnaire data).",
+  "outcome": "hypertension, defined as measured blood pressure of 140/90 mmHg or higher, or current use of blood pressure medication",
+  "n_pool": 8251,
+  "n_reference": 2063,
+  "events_pool": 3269,
+  "n_predictors": 19
+}

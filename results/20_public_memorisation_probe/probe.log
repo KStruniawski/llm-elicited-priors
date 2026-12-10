@@ -1,0 +1,215 @@
+2026-10-20 08:20:41,309 | INFO | Classification:
+source   kind          model  row_trials  mean_field_match_llm  mean_field_match_best_guesser    gap  mannwhitney_p  exact_row_matches  novel_exact_row_matches  header_test_exact_rows   classification
+ brfss public   mock_guesser          12                 0.527                          0.633 -0.106       0.997667                  0                        0                       0      no evidence
+ brfss public mock_memoriser          12                 1.000                          0.633  0.367       0.000005                 12                       12                       3 likely memorised
+   ist public   mock_guesser          12                 0.598                          0.642 -0.044       0.883709                  0                        0                       0      no evidence
+   ist public mock_memoriser          12                 1.000                          0.642  0.358       0.000005                 12                       12                       3 likely memorised
+2026-10-20 08:38:39,355 | INFO | openai/gpt-oss-120b / ist / header 0 done
+2026-10-20 08:38:39,890 | INFO | openai/gpt-oss-120b / ist / identify 0 done
+2026-10-20 08:38:40,173 | INFO | openai/gpt-oss-120b / ist / row 0 done
+2026-10-20 08:38:40,752 | INFO | openai/gpt-oss-120b / ist / row 1 done
+2026-10-20 08:38:45,380 | INFO | openai/gpt-oss-120b / ist / row 2 done
+2026-10-20 08:38:45,977 | INFO | openai/gpt-oss-120b / ist / row 3 done
+2026-10-20 08:38:46,533 | INFO | openai/gpt-oss-120b / ist / row 4 done
+2026-10-20 08:39:00,065 | INFO | openai/gpt-oss-120b / ist / row 5 done
+2026-10-20 08:39:00,413 | INFO | openai/gpt-oss-120b / ist / row 6 done
+2026-10-20 08:39:00,990 | INFO | openai/gpt-oss-120b / ist / row 7 done
+2026-10-20 08:39:08,724 | INFO | Classification:
+source   kind               model  row_trials  mean_field_match_llm  mean_field_match_best_guesser    gap  mannwhitney_p  exact_row_matches  novel_exact_row_matches  header_test_exact_rows classification
+   ist public openai/gpt-oss-120b           8                 0.391                          0.647 -0.256       0.996034                  0                        0                       0    no evidence
+2026-10-20 08:39:40,925 | INFO | openai/gpt-oss-120b / ist / row 2 done
+2026-10-20 08:39:44,501 | INFO | openai/gpt-oss-120b / ist / row 3 done
+2026-10-20 08:39:46,929 | INFO | openai/gpt-oss-120b / ist / row 5 done
+2026-10-20 08:39:47,700 | INFO | openai/gpt-oss-120b / ist / row 6 done
+2026-10-20 08:39:48,398 | INFO | openai/gpt-oss-120b / ist / row 7 done
+2026-10-20 08:40:42,596 | INFO | openai/gpt-oss-120b / ist / row 4 done
+2026-10-20 08:40:46,051 | INFO | openai/gpt-oss-120b / ist / row 5 done
+2026-10-20 08:40:46,563 | INFO | openai/gpt-oss-120b / ist / row 6 done
+2026-10-20 08:41:44,080 | INFO | openai/gpt-oss-120b / ist / row 7 done
+2026-10-20 08:41:50,767 | INFO | openai/gpt-oss-120b / ist / row 8 done
+2026-10-20 08:42:45,591 | INFO | openai/gpt-oss-120b / ist / row 9 done
+2026-10-20 08:42:52,369 | INFO | openai/gpt-oss-120b / ist / row 10 done
+2026-10-20 08:42:52,974 | INFO | openai/gpt-oss-120b / ist / row 11 done
+2026-10-20 08:42:53,436 | INFO | openai/gpt-oss-120b / support2 / header 0 done
+2026-10-20 08:42:54,705 | INFO | openai/gpt-oss-120b / support2 / identify 0 done
+2026-10-20 08:42:55,690 | INFO | openai/gpt-oss-120b / support2 / row 0 done
+2026-10-20 08:43:54,016 | INFO | openai/gpt-oss-120b / support2 / row 1 done
+2026-10-20 08:43:59,264 | INFO | openai/gpt-oss-120b / support2 / row 2 done
+2026-10-20 08:44:55,824 | INFO | openai/gpt-oss-120b / support2 / row 3 done
+2026-10-20 08:45:04,109 | INFO | openai/gpt-oss-120b / support2 / row 4 done
+2026-10-20 08:45:57,477 | INFO | openai/gpt-oss-120b / support2 / row 5 done
+2026-10-20 08:46:05,654 | INFO | openai/gpt-oss-120b / support2 / row 6 done
+2026-10-20 08:46:06,323 | INFO | openai/gpt-oss-120b / support2 / row 7 done
+2026-10-20 08:46:59,077 | INFO | openai/gpt-oss-120b / support2 / row 8 done
+2026-10-20 08:47:07,393 | INFO | openai/gpt-oss-120b / support2 / row 9 done
+2026-10-20 08:47:08,210 | INFO | openai/gpt-oss-120b / support2 / row 10 done
+2026-10-20 08:48:00,806 | INFO | openai/gpt-oss-120b / support2 / row 11 done
+2026-10-20 08:48:08,811 | INFO | openai/gpt-oss-120b / brfss / header 0 done
+2026-10-20 08:48:09,673 | INFO | openai/gpt-oss-120b / brfss / identify 0 done
+2026-10-20 08:48:10,237 | INFO | openai/gpt-oss-120b / brfss / row 0 done
+2026-10-20 08:48:10,855 | INFO | openai/gpt-oss-120b / brfss / row 1 done
+2026-10-20 08:49:02,398 | INFO | openai/gpt-oss-120b / brfss / row 2 done
+2026-10-20 08:49:03,616 | INFO | openai/gpt-oss-120b / brfss / row 3 done
+2026-10-20 08:49:10,415 | INFO | openai/gpt-oss-120b / brfss / row 4 done
+2026-10-20 08:49:10,832 | INFO | openai/gpt-oss-120b / brfss / row 5 done
+2026-10-20 08:49:12,443 | INFO | openai/gpt-oss-120b / brfss / row 6 done
+2026-10-20 08:50:04,019 | INFO | openai/gpt-oss-120b / brfss / row 7 done
+2026-10-20 08:50:04,573 | INFO | openai/gpt-oss-120b / brfss / row 8 done
+2026-10-20 08:50:11,934 | INFO | openai/gpt-oss-120b / brfss / row 9 done
+2026-10-20 08:50:12,617 | INFO | openai/gpt-oss-120b / brfss / row 10 done
+2026-10-20 08:50:13,127 | INFO | openai/gpt-oss-120b / brfss / row 11 done
+2026-10-20 08:51:05,242 | INFO | openai/gpt-oss-120b / readmission / header 0 done
+2026-10-20 08:51:05,951 | INFO | openai/gpt-oss-120b / readmission / identify 0 done
+2026-10-20 08:51:06,543 | INFO | openai/gpt-oss-120b / readmission / row 0 done
+2026-10-20 08:51:13,828 | INFO | openai/gpt-oss-120b / readmission / row 1 done
+2026-10-20 08:51:14,772 | INFO | openai/gpt-oss-120b / readmission / row 2 done
+2026-10-20 08:52:08,125 | INFO | openai/gpt-oss-120b / readmission / row 3 done
+2026-10-20 08:52:15,351 | INFO | openai/gpt-oss-120b / readmission / row 4 done
+2026-10-20 08:52:16,035 | INFO | openai/gpt-oss-120b / readmission / row 5 done
+2026-10-20 08:53:09,759 | INFO | openai/gpt-oss-120b / readmission / row 6 done
+2026-10-20 08:53:16,908 | INFO | openai/gpt-oss-120b / readmission / row 7 done
+2026-10-20 08:53:17,411 | INFO | openai/gpt-oss-120b / readmission / row 8 done
+2026-10-20 08:54:11,161 | INFO | openai/gpt-oss-120b / readmission / row 9 done
+2026-10-20 08:54:18,559 | INFO | openai/gpt-oss-120b / readmission / row 10 done
+2026-10-20 08:54:18,852 | INFO | openai/gpt-oss-120b / readmission / row 11 done
+2026-10-20 08:55:12,410 | INFO | openai/gpt-oss-120b / nhanes_ckd_derived / header 0 done
+2026-10-20 08:55:13,564 | INFO | openai/gpt-oss-120b / nhanes_ckd_derived / identify 0 done
+2026-10-20 08:55:14,187 | INFO | openai/gpt-oss-120b / nhanes_ckd_derived / row 0 done
+2026-10-20 08:55:19,889 | INFO | openai/gpt-oss-120b / nhanes_ckd_derived / row 1 done
+2026-10-20 08:55:20,286 | INFO | openai/gpt-oss-120b / nhanes_ckd_derived / row 2 done
+2026-10-20 08:56:15,016 | INFO | openai/gpt-oss-120b / nhanes_ckd_derived / row 3 done
+2026-10-20 08:56:21,775 | INFO | openai/gpt-oss-120b / nhanes_ckd_derived / row 4 done
+2026-10-20 08:56:22,280 | INFO | openai/gpt-oss-120b / nhanes_ckd_derived / row 5 done
+2026-10-20 08:57:16,479 | INFO | openai/gpt-oss-120b / nhanes_ckd_derived / row 6 done
+2026-10-20 08:57:23,207 | INFO | openai/gpt-oss-120b / nhanes_ckd_derived / row 7 done
+2026-10-20 08:57:23,758 | INFO | openai/gpt-oss-120b / nhanes_ckd_derived / row 8 done
+2026-10-20 08:58:18,069 | INFO | openai/gpt-oss-120b / nhanes_ckd_derived / row 9 done
+2026-10-20 08:58:24,826 | INFO | openai/gpt-oss-120b / nhanes_ckd_derived / row 10 done
+2026-10-20 08:58:25,392 | INFO | openai/gpt-oss-120b / nhanes_ckd_derived / row 11 done
+2026-10-20 08:59:19,450 | INFO | openai/gpt-oss-120b / nhanes_hypertension_derived / header 0 done
+2026-10-20 08:59:20,348 | INFO | openai/gpt-oss-120b / nhanes_hypertension_derived / identify 0 done
+2026-10-20 08:59:20,923 | INFO | openai/gpt-oss-120b / nhanes_hypertension_derived / row 0 done
+2026-10-20 08:59:26,498 | INFO | openai/gpt-oss-120b / nhanes_hypertension_derived / row 1 done
+2026-10-20 08:59:27,128 | INFO | openai/gpt-oss-120b / nhanes_hypertension_derived / row 2 done
+2026-10-20 09:00:21,474 | INFO | openai/gpt-oss-120b / nhanes_hypertension_derived / row 3 done
+2026-10-20 09:00:21,896 | INFO | openai/gpt-oss-120b / nhanes_hypertension_derived / row 4 done
+2026-10-20 09:00:28,013 | INFO | openai/gpt-oss-120b / nhanes_hypertension_derived / row 5 done
+2026-10-20 09:00:28,717 | INFO | openai/gpt-oss-120b / nhanes_hypertension_derived / row 6 done
+2026-10-20 09:01:22,787 | INFO | openai/gpt-oss-120b / nhanes_hypertension_derived / row 7 done
+2026-10-20 09:01:23,467 | INFO | openai/gpt-oss-120b / nhanes_hypertension_derived / row 8 done
+2026-10-20 09:01:29,585 | INFO | openai/gpt-oss-120b / nhanes_hypertension_derived / row 9 done
+2026-10-20 09:01:30,140 | INFO | openai/gpt-oss-120b / nhanes_hypertension_derived / row 10 done
+2026-10-20 09:24:09,265 | WARNING | network error from openai/gpt-oss-120b (ConnectionError); retrying
+2026-10-20 09:24:24,997 | INFO | openai/gpt-oss-120b / nhanes_hypertension_derived / row 11 done
+2026-10-20 09:24:25,380 | INFO | qwen/qwen3.8-27b / ist / header 0 done
+2026-10-20 09:24:25,896 | INFO | qwen/qwen3.8-27b / ist / identify 0 done
+2026-10-20 09:24:26,146 | INFO | qwen/qwen3.8-27b / ist / row 0 done
+2026-10-20 09:24:26,408 | INFO | qwen/qwen3.8-27b / ist / row 1 done
+2026-10-20 09:24:26,718 | INFO | qwen/qwen3.8-27b / ist / row 2 done
+2026-10-20 09:35:22,981 | WARNING | network error from qwen/qwen3.8-27b (ConnectionError); retrying
+2026-10-20 09:35:38,390 | INFO | qwen/qwen3.8-27b / ist / row 3 done
+2026-10-20 09:35:38,634 | INFO | qwen/qwen3.8-27b / ist / row 4 done
+2026-10-20 09:35:39,055 | INFO | qwen/qwen3.8-27b / ist / row 5 done
+2026-10-20 09:36:40,604 | INFO | qwen/qwen3.8-27b / ist / row 6 done
+2026-10-20 09:36:40,878 | INFO | qwen/qwen3.8-27b / ist / row 7 done
+2026-10-20 09:36:41,170 | INFO | qwen/qwen3.8-27b / ist / row 8 done
+2026-10-20 09:42:24,161 | INFO | qwen/qwen3.8-27b / ist / row 9 done
+2026-10-20 09:42:24,493 | INFO | qwen/qwen3.8-27b / ist / row 10 done
+2026-10-20 09:42:24,768 | INFO | qwen/qwen3.8-27b / ist / row 11 done
+2026-10-20 09:42:25,453 | INFO | qwen/qwen3.8-27b / support2 / header 0 done
+2026-10-20 09:42:25,546 | INFO | qwen/qwen3.8-27b / support2 / identify 0 done
+2026-10-20 09:42:26,369 | INFO | qwen/qwen3.8-27b / support2 / row 0 done
+2026-10-20 09:43:25,748 | INFO | qwen/qwen3.8-27b / support2 / row 1 done
+2026-10-20 09:43:28,083 | INFO | qwen/qwen3.8-27b / support2 / row 2 done
+2026-10-20 09:44:10,062 | INFO | Classification:
+                     source             kind               model  row_trials  mean_field_match_llm  mean_field_match_best_guesser    gap  mannwhitney_p  exact_row_matches  novel_exact_row_matches  header_test_exact_rows classification
+                      brfss           public openai/gpt-oss-120b          12                 0.489                          0.633 -0.144       0.972452                  0                        0                       0    no evidence
+                        ist           public openai/gpt-oss-120b          12                 0.406                          0.642 -0.235       0.999075                  0                        0                       0    no evidence
+                        ist           public    qwen/qwen3.8-27b          12                 0.596                          0.642 -0.046       0.858895                  0                        0                       0    no evidence
+         nhanes_ckd_derived negative control openai/gpt-oss-120b          12                 0.174                          0.427 -0.253       0.999736                  0                        0                       0    no evidence
+nhanes_hypertension_derived negative control openai/gpt-oss-120b          12                 0.188                          0.425 -0.237       0.997694                  0                        0                       0    no evidence
+                readmission           public openai/gpt-oss-120b          12                 0.325                          0.660 -0.335       0.992315                  0                        0                       0    no evidence
+                   support2           public openai/gpt-oss-120b          12                 0.083                          0.271 -0.188       0.999676                  0                        0                       0    no evidence
+                   support2           public    qwen/qwen3.8-27b           3                 0.214                          0.256 -0.043       0.942156                  0                        0                       0    no evidence
+2026-10-20 09:44:27,563 | INFO | qwen/qwen3.8-27b / support2 / row 3 done
+2026-10-20 09:44:29,781 | INFO | qwen/qwen3.8-27b / support2 / row 4 done
+2026-10-20 09:45:30,128 | INFO | qwen/qwen3.8-27b / support2 / row 5 done
+2026-10-20 09:45:31,127 | INFO | qwen/qwen3.8-27b / support2 / row 6 done
+2026-10-20 09:46:31,809 | INFO | qwen/qwen3.8-27b / support2 / row 7 done
+2026-10-20 09:46:32,630 | INFO | qwen/qwen3.8-27b / support2 / row 8 done
+2026-10-20 09:47:33,570 | INFO | qwen/qwen3.8-27b / support2 / row 9 done
+2026-10-20 09:47:34,338 | INFO | qwen/qwen3.8-27b / support2 / row 10 done
+2026-10-20 09:48:35,334 | INFO | qwen/qwen3.8-27b / support2 / row 11 done
+2026-10-20 09:48:37,391 | INFO | qwen/qwen3.8-27b / brfss / header 0 done
+2026-10-20 09:48:37,932 | INFO | qwen/qwen3.8-27b / brfss / identify 0 done
+2026-10-20 09:48:38,340 | INFO | qwen/qwen3.8-27b / brfss / row 0 done
+2026-10-20 09:48:38,634 | INFO | qwen/qwen3.8-27b / brfss / row 1 done
+2026-10-20 09:49:36,579 | INFO | qwen/qwen3.8-27b / brfss / row 2 done
+2026-10-20 09:49:36,823 | INFO | qwen/qwen3.8-27b / brfss / row 3 done
+2026-10-20 09:49:37,054 | INFO | qwen/qwen3.8-27b / brfss / row 4 done
+2026-10-20 09:49:38,862 | INFO | qwen/qwen3.8-27b / brfss / row 5 done
+2026-10-20 09:49:39,269 | INFO | qwen/qwen3.8-27b / brfss / row 6 done
+2026-10-20 09:49:39,593 | INFO | qwen/qwen3.8-27b / brfss / row 7 done
+2026-10-20 09:50:38,048 | INFO | qwen/qwen3.8-27b / brfss / row 8 done
+2026-10-20 09:50:38,370 | INFO | qwen/qwen3.8-27b / brfss / row 9 done
+2026-10-20 09:50:39,379 | INFO | qwen/qwen3.8-27b / brfss / row 10 done
+2026-10-20 09:50:39,890 | INFO | qwen/qwen3.8-27b / brfss / row 11 done
+2026-10-20 09:50:40,162 | INFO | qwen/qwen3.8-27b / readmission / header 0 done
+2026-10-20 09:50:42,970 | INFO | qwen/qwen3.8-27b / readmission / identify 0 done
+2026-10-20 09:51:39,111 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-20 09:52:00,615 | INFO | qwen/qwen3.8-27b / readmission / row 0 done
+2026-10-20 09:52:01,197 | INFO | qwen/qwen3.8-27b / readmission / row 1 done
+2026-10-20 09:52:01,254 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-20 09:52:22,640 | INFO | qwen/qwen3.8-27b / readmission / row 2 done
+2026-10-20 09:53:01,988 | INFO | qwen/qwen3.8-27b / readmission / row 3 done
+2026-10-20 09:53:02,390 | INFO | qwen/qwen3.8-27b / readmission / row 4 done
+2026-10-20 09:53:23,706 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-20 09:53:45,184 | INFO | qwen/qwen3.8-27b / readmission / row 5 done
+2026-10-20 09:54:03,568 | INFO | qwen/qwen3.8-27b / readmission / row 6 done
+2026-10-20 09:54:04,056 | INFO | qwen/qwen3.8-27b / readmission / row 7 done
+2026-10-20 09:54:46,988 | INFO | qwen/qwen3.8-27b / readmission / row 8 done
+2026-10-20 09:55:04,949 | INFO | qwen/qwen3.8-27b / readmission / row 9 done
+2026-10-20 09:55:05,418 | INFO | qwen/qwen3.8-27b / readmission / row 10 done
+2026-10-20 09:55:48,420 | INFO | qwen/qwen3.8-27b / readmission / row 11 done
+2026-10-20 09:56:06,448 | INFO | qwen/qwen3.8-27b / nhanes_ckd_derived / header 0 done
+2026-10-20 09:56:06,542 | INFO | qwen/qwen3.8-27b / nhanes_ckd_derived / identify 0 done
+2026-10-20 09:56:06,953 | INFO | qwen/qwen3.8-27b / nhanes_ckd_derived / row 0 done
+2026-10-20 09:56:07,577 | INFO | qwen/qwen3.8-27b / nhanes_ckd_derived / row 1 done
+2026-10-20 09:56:50,466 | INFO | qwen/qwen3.8-27b / nhanes_ckd_derived / row 2 done
+2026-10-20 09:57:07,890 | INFO | qwen/qwen3.8-27b / nhanes_ckd_derived / row 3 done
+2026-10-20 09:57:08,811 | INFO | qwen/qwen3.8-27b / nhanes_ckd_derived / row 4 done
+2026-10-20 09:57:52,026 | INFO | qwen/qwen3.8-27b / nhanes_ckd_derived / row 5 done
+2026-10-20 09:58:09,746 | INFO | qwen/qwen3.8-27b / nhanes_ckd_derived / row 6 done
+2026-10-20 09:58:11,072 | INFO | qwen/qwen3.8-27b / nhanes_ckd_derived / row 7 done
+2026-10-20 09:58:53,505 | INFO | qwen/qwen3.8-27b / nhanes_ckd_derived / row 8 done
+2026-10-20 09:59:11,313 | INFO | qwen/qwen3.8-27b / nhanes_ckd_derived / row 9 done
+2026-10-20 09:59:11,869 | INFO | qwen/qwen3.8-27b / nhanes_ckd_derived / row 10 done
+2026-10-20 09:59:54,952 | INFO | qwen/qwen3.8-27b / nhanes_ckd_derived / row 11 done
+2026-10-20 10:00:12,798 | INFO | qwen/qwen3.8-27b / nhanes_hypertension_derived / header 0 done
+2026-10-20 10:00:13,032 | INFO | qwen/qwen3.8-27b / nhanes_hypertension_derived / identify 0 done
+2026-10-20 10:00:13,502 | INFO | qwen/qwen3.8-27b / nhanes_hypertension_derived / row 0 done
+2026-10-20 10:00:14,666 | INFO | qwen/qwen3.8-27b / nhanes_hypertension_derived / row 1 done
+2026-10-20 10:00:56,382 | INFO | qwen/qwen3.8-27b / nhanes_hypertension_derived / row 2 done
+2026-10-20 10:01:14,267 | INFO | qwen/qwen3.8-27b / nhanes_hypertension_derived / row 3 done
+2026-10-20 10:01:14,654 | INFO | qwen/qwen3.8-27b / nhanes_hypertension_derived / row 4 done
+2026-10-20 10:01:16,085 | INFO | qwen/qwen3.8-27b / nhanes_hypertension_derived / row 5 done
+2026-10-20 10:01:57,776 | INFO | qwen/qwen3.8-27b / nhanes_hypertension_derived / row 6 done
+2026-10-20 10:02:15,694 | INFO | qwen/qwen3.8-27b / nhanes_hypertension_derived / row 7 done
+2026-10-20 10:02:16,118 | INFO | qwen/qwen3.8-27b / nhanes_hypertension_derived / row 8 done
+2026-10-20 10:02:16,583 | INFO | qwen/qwen3.8-27b / nhanes_hypertension_derived / row 9 done
+2026-10-20 10:02:59,165 | INFO | qwen/qwen3.8-27b / nhanes_hypertension_derived / row 10 done
+2026-10-20 10:03:17,069 | INFO | qwen/qwen3.8-27b / nhanes_hypertension_derived / row 11 done
+2026-10-20 10:03:39,361 | INFO | Classification:
+                     source             kind               model  row_trials  mean_field_match_llm  mean_field_match_best_guesser    gap  mannwhitney_p  exact_row_matches  novel_exact_row_matches  header_test_exact_rows classification
+                      brfss           public openai/gpt-oss-120b          12                 0.489                          0.633 -0.144       0.972452                  0                        0                       0    no evidence
+                      brfss           public    qwen/qwen3.8-27b          12                 0.648                          0.633  0.015       0.394598                  0                        0                       0    no evidence
+                        ist           public openai/gpt-oss-120b          12                 0.406                          0.642 -0.235       0.999075                  0                        0                       0    no evidence
+                        ist           public    qwen/qwen3.8-27b          12                 0.596                          0.642 -0.046       0.858895                  0                        0                       0    no evidence
+         nhanes_ckd_derived negative control openai/gpt-oss-120b          12                 0.174                          0.427 -0.253       0.999736                  0                        0                       0    no evidence
+         nhanes_ckd_derived negative control    qwen/qwen3.8-27b          12                 0.375                          0.427 -0.052       0.941092                  0                        0                       0    no evidence
+nhanes_hypertension_derived negative control openai/gpt-oss-120b          12                 0.188                          0.425 -0.237       0.997694                  0                        0                       0    no evidence
+nhanes_hypertension_derived negative control    qwen/qwen3.8-27b          12                 0.362                          0.425 -0.062       0.980592                  0                        0                       0    no evidence
+                readmission           public openai/gpt-oss-120b          12                 0.325                          0.660 -0.335       0.992315                  0                        0                       0    no evidence
+                readmission           public    qwen/qwen3.8-27b          12                 0.626                          0.660 -0.034       0.947511                  0                        0                       0    no evidence
+                   support2           public openai/gpt-oss-120b          12                 0.083                          0.271 -0.188       0.999676                  0                        0                       0    no evidence
+                   support2           public    qwen/qwen3.8-27b          12                 0.224                          0.271 -0.047       0.923479                  0                        0                       0    no evidence

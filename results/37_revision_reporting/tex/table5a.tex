@@ -1,0 +1,15 @@
+\footnotesize
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{4.0cm}CCCC}
+\toprule
+\textbf{Model} & \textbf{AUC, 28 predictors} & \textbf{Difference from ridge} & \textbf{AUC, 39 predictors} & \textbf{Difference from ridge}\\
+\midrule
+Ridge & 0.679 (0.053) & --- & 0.626 (0.055) & ---\\
+Simple anchoring & 0.667 (0.045) & \ensuremath{-}0.010 (\ensuremath{-}0.042, 0.020) & 0.620 (0.050) & \ensuremath{-}0.021 (\ensuremath{-}0.057, 0.011)\\
+Proposed model & 0.653 (0.055) & \ensuremath{-}0.018 (\ensuremath{-}0.053, 0.014) & 0.606 (0.043) & \ensuremath{-}0.035 (\ensuremath{-}0.077, 0.000)\\
+Simple anchoring, w up to 16 & 0.666 (0.042) & \ensuremath{-}0.006 (\ensuremath{-}0.051, 0.033) & 0.621 (0.050) & \ensuremath{-}0.023 (\ensuremath{-}0.075, 0.024)\\
+Proposed model, w up to 16 & 0.657 (0.050) & \ensuremath{-}0.023 (\ensuremath{-}0.073, 0.021) & 0.603 (0.035) & \ensuremath{-}0.034 (\ensuremath{-}0.096, 0.027)\\
+Fixed Gaussian prior & 0.557 (0.024) & \ensuremath{-}0.155 (\ensuremath{-}0.294, \ensuremath{-}0.023) & 0.572 (0.021) & \ensuremath{-}0.091 (\ensuremath{-}0.217, 0.034)\\
+Simple anchoring, shuffled & 0.665 (0.646--0.678) & \ensuremath{-}0.013 & 0.615 (0.594--0.626) & \ensuremath{-}0.015\\
+Proposed model, shuffled & 0.645 (0.627--0.663) & \ensuremath{-}0.029 & 0.600 (0.578--0.627) & \ensuremath{-}0.036\\
+\bottomrule
+\end{tabularx}

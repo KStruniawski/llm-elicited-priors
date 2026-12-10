@@ -1,0 +1,10 @@
+{
+  "spearman_sign_agree_multivariable_vs_simple - ridge": 0.01823716631040194,
+  "spearman_sign_agree_multivariable_vs_proposed - ridge": 0.18845071854082002,
+  "spearman_spearman_prior_multivariable_vs_simple - ridge": -0.43030303030303024,
+  "spearman_spearman_prior_multivariable_vs_proposed - ridge": -0.406060606060606,
+  "spearman_median_pubmed_count_vs_simple - ridge": -0.686933264358473,
+  "spearman_median_pubmed_count_vs_proposed - ridge": -0.5471149893120582,
+  "k": 10,
+  "n_training": 80
+}

@@ -1,0 +1,68 @@
+{
+  "variants": {
+    "M6_baseline": {
+      "pooled_gain_over_ridge_n80": 0.01183773418649135,
+      "ci": [
+        0.0024886231658115265,
+        0.021186845207171172
+      ],
+      "worst_outcome_gain": 9.299891938105987e-05,
+      "no_outcome_below_minus_0.01": true,
+      "pooled_gain_over_own_shuffled": 0.01625875713799758,
+      "passes_shuffled_ge_0.01": true
+    },
+    "V1_conf": {
+      "pooled_gain_over_ridge_n80": 0.016150850766867786,
+      "ci": [
+        0.007592090062858353,
+        0.02470961147087722
+      ],
+      "worst_outcome_gain": 0.0059146420860019715,
+      "no_outcome_below_minus_0.01": true,
+      "pooled_gain_over_own_shuffled": 0.02218704170379235,
+      "passes_shuffled_ge_0.01": true
+    },
+    "V2_prec": {
+      "pooled_gain_over_ridge_n80": 0.013802496040682767,
+      "ci": [
+        0.003835468494183092,
+        0.023769523587182442
+      ],
+      "worst_outcome_gain": 0.0014777911928850473,
+      "no_outcome_below_minus_0.01": true,
+      "pooled_gain_over_own_shuffled": 0.02226872686464409,
+      "passes_shuffled_ge_0.01": true
+    },
+    "V12_conf_prec": {
+      "pooled_gain_over_ridge_n80": 0.01865406716330518,
+      "ci": [
+        0.008748295339928994,
+        0.028559838986681362
+      ],
+      "worst_outcome_gain": 0.003956058224948981,
+      "no_outcome_below_minus_0.01": true,
+      "pooled_gain_over_own_shuffled": 0.027603209713778852,
+      "passes_shuffled_ge_0.01": true
+    },
+    "V5_enet": {
+      "pooled_gain_over_ridge_n80": 0.008430710297205742,
+      "ci": [
+        -0.004638153826218875,
+        0.021499574420630357
+      ],
+      "worst_outcome_gain": -0.009562317573013578,
+      "no_outcome_below_minus_0.01": true,
+      "pooled_gain_over_own_shuffled": null,
+      "passes_shuffled_ge_0.01": null
+    }
+  },
+  "selected_by_rule": "V12_conf_prec",
+  "oracle_gain_n80": {
+    "k": 6,
+    "pooled": 0.0349159139556347,
+    "ci_low": 0.01970794789775261,
+    "ci_high": 0.050123880013516794,
+    "tau2": 0.00018202674972130135,
+    "i2": 0.9129140067668214
+  }
+}

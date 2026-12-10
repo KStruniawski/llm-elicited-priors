@@ -1,0 +1,20 @@
+variable_neutral,variable,n_models,log_or_mean,log_or_sd,or_pooled,share_higher,share_lower,p_nonnull,between_model_sd_of_log_or,label,type,domain,scale
+v01,coronary_disease,2,0.567921762900699,0.3832102698831449,1.764595989236098,0.975,0.0,0.8975,0.1781678856928379,History of coronary heart disease,binary (yes = 1),nhanes_hypertension,yes vs no
+v02,diabetes_told,2,0.5508630274544092,0.24239465067284,1.7347495084706062,1.0,0.0,0.9465,0.085966865211163,Previously diagnosed with diabetes by a physician,binary (yes = 1),nhanes_hypertension,yes vs no
+v03,income_poverty_ratio,2,-0.0877168436010849,0.0845896648891223,0.9160202169906412,0.05,0.95,0.7049999999999998,0.009585854242673,Ratio of family income to the poverty threshold (0-5),continuous or ordinal (per +1 SD),nhanes_hypertension,per +1 SD
+v04,stroke,2,0.5917170797511888,0.3967227952844426,1.8070886683063396,1.0,0.0,0.8952499999999999,0.1855484113942393,History of stroke,binary (yes = 1),nhanes_hypertension,yes vs no
+v05,age,2,0.33657659707783,0.215603582916631,1.4001461122633023,1.0,0.0,0.94,0.0708986563691538,Age in years,continuous or ordinal (per +1 SD),nhanes_hypertension,per +1 SD
+v06,potassium_intake,2,-0.0649098360340578,0.0726125500376409,0.9371519569053356,0.0,0.975,0.65525,0.0034443035685295,Potassium intake from a 24-hour dietary recall (mg),continuous or ordinal (per +1 SD),nhanes_hypertension,per +1 SD
+v07,hba1c,2,0.2473166174149125,0.1442217391444027,1.2805845039531492,1.0,0.0,0.879,0.0027515881574388,"Glycated haemoglobin, % (HbA1c)",continuous or ordinal (per +1 SD),nhanes_hypertension,per +1 SD
+v08,hdl_cholesterol,2,-0.1116824136591795,0.0998956990172139,0.8943282388365382,0.0,0.975,0.7222500000000001,0.0011685548590801,Serum HDL cholesterol (mg/dL),continuous or ordinal (per +1 SD),nhanes_hypertension,per +1 SD
+v09,total_cholesterol,2,0.0936488395243384,0.0865690918026385,1.0981740428800493,1.0,0.0,0.6877499999999999,0.0124987471242085,Serum total cholesterol (mg/dL),continuous or ordinal (per +1 SD),nhanes_hypertension,per +1 SD
+v10,education_level,2,-0.0979467531075079,0.0890157155582071,0.9066971812759296,0.025,0.975,0.71025,0.0105750348621533,"Educational attainment (5 ordered levels, lowest to highest)",continuous or ordinal (per +1 SD),nhanes_hypertension,per +1 SD
+v11,waist,2,0.3215617344751926,0.17605849416324,1.3792801525342169,1.0,0.0,0.9329999999999998,0.0429121392616367,Waist circumference (cm),continuous or ordinal (per +1 SD),nhanes_hypertension,per +1 SD
+v12,ever_smoked,2,0.1619658859803202,0.127061100681938,1.175820128685792,0.925,0.0,0.7045,0.0425452129557089,Lifetime consumption of at least 100 cigarettes,binary (yes = 1),nhanes_hypertension,yes vs no
+v13,current_smoker,2,0.2259106028804351,0.1266194623073165,1.2534636042335965,1.0,0.0,0.8352499999999999,0.0004592060660986,Smokes at present,binary (yes = 1),nhanes_hypertension,yes vs no
+v14,sex_male,2,0.2502932743074536,0.1521736071550901,1.284402043577369,0.975,0.0,0.8827499999999999,0.0008395789830979,Sex: male,binary (yes = 1),nhanes_hypertension,yes vs no
+v15,heart_attack,2,0.5743331460837026,0.4007268326061256,1.7759458355143458,0.975,0.0,0.8852500000000001,0.179140683016303,History of myocardial infarction,binary (yes = 1),nhanes_hypertension,yes vs no
+v16,bmi,2,0.3545269192322339,0.1912266125270736,1.4255061152108903,1.0,0.0,0.9432499999999996,0.0425478227425473,Body mass index (kg/m2),continuous or ordinal (per +1 SD),nhanes_hypertension,per +1 SD
+v17,sodium_intake,2,0.1338835301335978,0.1149563599159044,1.14325965659059,0.975,0.025,0.7974999999999999,0.0465907057313956,Sodium intake from a 24-hour dietary recall (mg),continuous or ordinal (per +1 SD),nhanes_hypertension,per +1 SD
+v18,recreational_activity,2,-0.1874456045808689,0.1203311241706853,0.829074214793269,0.0,1.0,0.8504999999999999,0.0241226571998358,Takes part in moderate or vigorous leisure-time exercise,binary (yes = 1),nhanes_hypertension,yes vs no
+v19,heart_failure,2,0.6644816829468168,0.3977366359696003,1.943482919890933,1.0,0.0,0.9149999999999998,0.1534802947149671,History of heart failure,binary (yes = 1),nhanes_hypertension,yes vs no

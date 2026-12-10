@@ -1,0 +1,15 @@
+{
+  "dataset": "nhanes_diabetes_2011_14",
+  "n": 320,
+  "arm": "enriched",
+  "prior_source": "L1_corrected",
+  "R": 10,
+  "test_n": 2103,
+  "test_prevalence": 0.16595339990489777,
+  "pool_n": 6309,
+  "pool_prevalence": 0.16579489618006024,
+  "test_idx_sha256": "4ded338db095307ed73ca31496e5682cfcf25dc5781eb866c8dbdf69e65c30ca",
+  "train_idx_sha256": "3a240890072e37d641cff8cae01cfa08ad55193d86dc9f7482295c8fa87c743e",
+  "seconds": 47.9,
+  "tabpfn": {}
+}

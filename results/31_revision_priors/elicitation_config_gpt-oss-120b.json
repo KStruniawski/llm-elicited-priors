@@ -1,0 +1,18 @@
+{
+  "models": [
+    "openai/gpt-oss-120b"
+  ],
+  "available": [
+    "openai/gpt-oss-120b"
+  ],
+  "n_prompts": 20,
+  "temperature": 0.8,
+  "system": "You are an expert in clinical epidemiology and the medical literature. You give careful, literature-based numeric estimates and answer only with the requested JSON.",
+  "sources": [
+    "L1_corrected",
+    "L2_adjusted",
+    "L3_blinded"
+  ],
+  "seed": 20261018,
+  "started": "2026-11-26 16:23:58"
+}

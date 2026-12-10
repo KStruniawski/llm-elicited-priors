@@ -1,0 +1,80 @@
+2026-11-26 15:22:50,447 | INFO | brfss_diabetes n=40 enriched: test 6000 (prev 0.139), pool 196944, R = 30 disjoint draws, TabPFN False
+2026-11-26 15:24:32,072 | INFO | done brfss_diabetes n=40 enriched in 102 s
+2026-11-26 15:24:32,314 | INFO | brfss_diabetes n=80 enriched: test 6000 (prev 0.139), pool 196944, R = 30 disjoint draws, TabPFN True
+2026-11-26 15:36:30,351 | INFO | done brfss_diabetes n=80 enriched in 718 s
+2026-11-26 15:36:30,836 | INFO | brfss_diabetes n=160 enriched: test 6000 (prev 0.139), pool 196944, R = 30 disjoint draws, TabPFN False
+2026-11-26 15:38:31,005 | INFO | done brfss_diabetes n=160 enriched in 120 s
+2026-11-26 15:38:31,296 | INFO | brfss_diabetes n=320 enriched: test 6000 (prev 0.139), pool 196944, R = 30 disjoint draws, TabPFN True
+2026-11-26 15:55:50,372 | INFO | done brfss_diabetes n=320 enriched in 1039 s
+2026-11-26 15:55:50,492 | INFO | ist_death_14d n=40 enriched: test 3882 (prev 0.105), pool 11646, R = 30 disjoint draws, TabPFN False
+2026-11-26 15:57:37,311 | INFO | done ist_death_14d n=40 enriched in 107 s
+2026-11-26 15:57:37,375 | INFO | ist_death_14d n=80 enriched: test 3882 (prev 0.105), pool 11646, R = 30 disjoint draws, TabPFN True
+2026-11-26 16:05:44,304 | INFO | done ist_death_14d n=80 enriched in 487 s
+2026-11-26 16:05:44,449 | INFO | ist_death_14d n=160 enriched: test 3882 (prev 0.105), pool 11646, R = 25 disjoint draws, TabPFN False
+2026-11-26 16:07:22,865 | INFO | done ist_death_14d n=160 enriched in 98 s
+2026-11-26 16:07:22,894 | INFO | ist_death_14d n=320 enriched: test 3882 (prev 0.105), pool 11646, R = 12 disjoint draws, TabPFN True
+2026-11-26 16:12:15,439 | INFO | done ist_death_14d n=320 enriched in 293 s
+2026-11-26 16:12:15,505 | INFO | ist_death_6mo n=40 enriched: test 3855 (prev 0.227), pool 11568, R = 30 disjoint draws, TabPFN False
+2026-11-26 16:14:06,511 | INFO | done ist_death_6mo n=40 enriched in 111 s
+2026-11-26 16:14:06,538 | INFO | ist_death_6mo n=80 enriched: test 3855 (prev 0.227), pool 11568, R = 30 disjoint draws, TabPFN True
+2026-11-26 16:21:50,964 | INFO | done ist_death_6mo n=80 enriched in 464 s
+2026-11-26 16:21:51,076 | INFO | ist_death_6mo n=160 enriched: test 3855 (prev 0.227), pool 11568, R = 30 disjoint draws, TabPFN False
+2026-11-26 16:23:36,711 | INFO | done ist_death_6mo n=160 enriched in 106 s
+2026-11-26 16:23:36,735 | INFO | ist_death_6mo n=320 enriched: test 3855 (prev 0.227), pool 11568, R = 27 disjoint draws, TabPFN True
+2026-11-26 16:37:01,932 | INFO | done ist_death_6mo n=320 enriched in 805 s
+2026-11-26 16:37:02,027 | INFO | nhanes_ckd n=40 enriched: test 1980 (prev 0.179), pool 5940, R = 30 disjoint draws, TabPFN False
+2026-11-26 16:39:02,647 | INFO | done nhanes_ckd n=40 enriched in 121 s
+2026-11-26 16:39:02,669 | INFO | nhanes_ckd n=80 enriched: test 1980 (prev 0.179), pool 5940, R = 30 disjoint draws, TabPFN True
+2026-11-26 16:46:40,869 | INFO | done nhanes_ckd n=80 enriched in 458 s
+2026-11-26 16:46:40,974 | INFO | nhanes_ckd n=160 enriched: test 1980 (prev 0.179), pool 5940, R = 22 disjoint draws, TabPFN False
+2026-11-26 16:48:06,164 | INFO | done nhanes_ckd n=160 enriched in 85 s
+2026-11-26 16:48:06,186 | INFO | nhanes_ckd n=320 enriched: test 1980 (prev 0.179), pool 5940, R = 11 disjoint draws, TabPFN True
+2026-11-26 16:51:20,855 | INFO | done nhanes_ckd n=320 enriched in 195 s
+2026-11-26 16:51:20,910 | INFO | nhanes_hypertension n=40 enriched: test 2062 (prev 0.396), pool 6189, R = 30 disjoint draws, TabPFN False
+2026-11-26 16:53:15,323 | INFO | done nhanes_hypertension n=40 enriched in 114 s
+2026-11-26 16:53:15,340 | INFO | nhanes_hypertension n=80 enriched: test 2062 (prev 0.396), pool 6189, R = 30 disjoint draws, TabPFN True
+2026-11-26 16:58:33,189 | INFO | done nhanes_hypertension n=80 enriched in 318 s
+2026-11-26 16:58:33,298 | INFO | nhanes_hypertension n=160 enriched: test 2062 (prev 0.396), pool 6189, R = 30 disjoint draws, TabPFN False
+2026-11-26 17:00:25,010 | INFO | done nhanes_hypertension n=160 enriched in 112 s
+2026-11-26 17:00:25,045 | INFO | nhanes_hypertension n=320 enriched: test 2062 (prev 0.396), pool 6189, R = 19 disjoint draws, TabPFN True
+2026-11-26 17:08:34,873 | INFO | done nhanes_hypertension n=320 enriched in 490 s
+2026-11-26 17:08:35,012 | INFO | readmission_30d n=40 enriched: test 6000 (prev 0.090), pool 49989, R = 30 disjoint draws, TabPFN False
+2026-11-26 17:10:36,564 | INFO | done readmission_30d n=40 enriched in 122 s
+2026-11-26 17:10:36,649 | INFO | readmission_30d n=80 enriched: test 6000 (prev 0.090), pool 49989, R = 30 disjoint draws, TabPFN True
+2026-11-26 18:11:27,121 | INFO | done readmission_30d n=80 enriched in 3650 s
+2026-11-26 18:11:27,318 | INFO | readmission_30d n=160 enriched: test 6000 (prev 0.090), pool 49989, R = 30 disjoint draws, TabPFN False
+2026-11-26 18:13:33,653 | INFO | done readmission_30d n=160 enriched in 126 s
+2026-11-26 18:13:33,749 | INFO | readmission_30d n=320 enriched: test 6000 (prev 0.090), pool 49989, R = 30 disjoint draws, TabPFN True
+2026-11-26 19:53:44,224 | INFO | done readmission_30d n=320 enriched in 6010 s
+2026-11-26 19:53:44,393 | INFO | support2_hospital_death n=40 enriched: test 1821 (prev 0.259), pool 5463, R = 30 disjoint draws, TabPFN False
+2026-11-26 19:56:09,182 | INFO | done support2_hospital_death n=40 enriched in 145 s
+2026-11-26 19:56:09,204 | INFO | support2_hospital_death n=80 enriched: test 1821 (prev 0.259), pool 5463, R = 30 disjoint draws, TabPFN True
+2026-11-26 20:22:28,541 | INFO | done support2_hospital_death n=80 enriched in 1579 s
+2026-11-26 20:22:28,640 | INFO | support2_hospital_death n=160 enriched: test 1821 (prev 0.259), pool 5463, R = 29 disjoint draws, TabPFN False
+2026-11-26 20:24:41,485 | INFO | done support2_hospital_death n=160 enriched in 133 s
+2026-11-26 20:24:41,503 | INFO | support2_hospital_death n=320 enriched: test 1821 (prev 0.259), pool 5463, R = 14 disjoint draws, TabPFN True
+2026-11-26 20:29:03,927 | INFO | done support2_hospital_death n=320 enriched in 262 s
+2026-11-26 20:29:04,019 | INFO | gusto_death_30d n=40 enriched: test 6000 (prev 0.070), pool 26664, R = 30 disjoint draws, TabPFN False
+2026-11-26 20:31:10,114 | INFO | done gusto_death_30d n=40 enriched in 126 s
+2026-11-26 20:31:10,152 | INFO | gusto_death_30d n=80 enriched: test 6000 (prev 0.070), pool 26664, R = 30 disjoint draws, TabPFN True
+2026-11-26 20:47:53,145 | INFO | done gusto_death_30d n=80 enriched in 1003 s
+2026-11-26 20:47:53,297 | INFO | gusto_death_30d n=160 enriched: test 6000 (prev 0.070), pool 26664, R = 30 disjoint draws, TabPFN False
+2026-11-26 20:49:46,660 | INFO | done gusto_death_30d n=160 enriched in 113 s
+2026-11-26 20:49:46,701 | INFO | gusto_death_30d n=320 enriched: test 6000 (prev 0.070), pool 26664, R = 19 disjoint draws, TabPFN True
+2026-11-26 21:01:06,814 | INFO | done gusto_death_30d n=320 enriched in 680 s
+2026-11-26 21:01:06,975 | INFO | nhanes_diabetes_2011_14 n=40 enriched: test 2103 (prev 0.166), pool 6309, R = 30 disjoint draws, TabPFN False
+2026-11-26 21:03:23,404 | INFO | done nhanes_diabetes_2011_14 n=40 enriched in 136 s
+2026-11-26 21:03:23,427 | INFO | nhanes_diabetes_2011_14 n=80 enriched: test 2103 (prev 0.166), pool 6309, R = 30 disjoint draws, TabPFN True
+2026-11-26 21:15:24,546 | INFO | done nhanes_diabetes_2011_14 n=80 enriched in 721 s
+2026-11-26 21:15:24,673 | INFO | nhanes_diabetes_2011_14 n=160 enriched: test 2103 (prev 0.166), pool 6309, R = 21 disjoint draws, TabPFN False
+2026-11-26 21:17:05,546 | INFO | done nhanes_diabetes_2011_14 n=160 enriched in 101 s
+2026-11-26 21:17:05,566 | INFO | nhanes_diabetes_2011_14 n=320 enriched: test 2103 (prev 0.166), pool 6309, R = 10 disjoint draws, TabPFN True
+2026-11-26 21:20:29,481 | INFO | done nhanes_diabetes_2011_14 n=320 enriched in 204 s
+2026-11-26 21:20:29,586 | INFO | physionet2012_death n=40 enriched: test 1599 (prev 0.140), pool 4800, R = 30 disjoint draws, TabPFN False
+2026-11-26 21:23:01,300 | INFO | done physionet2012_death n=40 enriched in 152 s
+2026-11-26 21:23:01,327 | INFO | physionet2012_death n=80 enriched: test 1599 (prev 0.140), pool 4800, R = 28 disjoint draws, TabPFN True
+2026-11-26 21:39:38,805 | INFO | done physionet2012_death n=80 enriched in 997 s
+2026-11-26 21:39:38,872 | INFO | physionet2012_death n=160 enriched: test 1599 (prev 0.140), pool 4800, R = 14 disjoint draws, TabPFN False
+2026-11-26 21:40:57,277 | INFO | done physionet2012_death n=160 enriched in 78 s
+2026-11-26 21:40:57,303 | INFO | physionet2012_death n=320 enriched: test 1599 (prev 0.140), pool 4800, R = 7 disjoint draws, TabPFN True
+2026-11-26 21:43:07,323 | INFO | done physionet2012_death n=320 enriched in 130 s

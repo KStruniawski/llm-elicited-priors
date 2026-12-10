@@ -1,0 +1,44 @@
+[
+  {
+    "arm": "C",
+    "method": "ridge",
+    "auc_mean_refit": 0.678949065119278,
+    "auc_mean_script36": 0.6789490651192779,
+    "abs_diff": 1.1102230246251565e-16
+  },
+  {
+    "arm": "C",
+    "method": "simple",
+    "auc_mean_refit": 0.6673114119922631,
+    "auc_mean_script36": 0.667311411992263,
+    "abs_diff": 1.1102230246251565e-16
+  },
+  {
+    "arm": "C",
+    "method": "proposed",
+    "auc_mean_refit": 0.6533204384268215,
+    "auc_mean_script36": 0.6533204384268214,
+    "abs_diff": 1.1102230246251565e-16
+  },
+  {
+    "arm": "CD",
+    "method": "ridge",
+    "auc_mean_refit": 0.6256931012250162,
+    "auc_mean_script36": 0.6256931012250162,
+    "abs_diff": 0.0
+  },
+  {
+    "arm": "CD",
+    "method": "simple",
+    "auc_mean_refit": 0.6200515796260477,
+    "auc_mean_script36": 0.6200515796260477,
+    "abs_diff": 0.0
+  },
+  {
+    "arm": "CD",
+    "method": "proposed",
+    "auc_mean_refit": 0.6062217923920051,
+    "auc_mean_script36": 0.6062217923920051,
+    "abs_diff": 0.0
+  }
+]

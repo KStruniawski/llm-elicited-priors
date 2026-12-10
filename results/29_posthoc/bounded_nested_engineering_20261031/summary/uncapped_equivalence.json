@@ -1,0 +1,8 @@
+{
+  "comparisons": 12,
+  "max_probability_difference": 0.0,
+  "parameter_mismatches": 0,
+  "tolerance": 1e-10,
+  "pilot_acceptance_passed": true,
+  "note": "Equivalence is to saved mask-only replay, not original archived predictions."
+}

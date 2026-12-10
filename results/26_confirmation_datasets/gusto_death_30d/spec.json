@@ -1,0 +1,10 @@
+{
+  "id": "gusto_death_30d",
+  "title": "GUSTO-I: death within 30 days of a myocardial infarction",
+  "population": "Adults with an acute myocardial infarction with ST-segment elevation, seen within 6 hours of the onset of chest pain; the variables were recorded on admission.",
+  "outcome": "death within 30 days",
+  "n_pool": 32664,
+  "n_reference": 8166,
+  "events_pool": 2281,
+  "n_predictors": 17
+}

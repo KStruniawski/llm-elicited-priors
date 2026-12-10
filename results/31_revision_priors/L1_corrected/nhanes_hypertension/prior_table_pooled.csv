@@ -1,0 +1,20 @@
+variable,n_models,log_or_mean,log_or_sd,or_pooled,share_higher,share_lower,p_nonnull,between_model_sd_of_log_or,label,type,domain,scale
+age,2,0.4110237562375698,0.19743739519944864,1.5083611891191828,1.0,0.0,0.9739749999999998,0.09443442286349721,"Age, years",continuous or ordinal (per +1 SD),nhanes_hypertension,per +1 SD
+bmi,2,0.33349854971858806,0.1806882966824476,1.395843022174863,1.0,0.0,0.950475,0.08092450981115115,"Body mass index, kg/m2",continuous or ordinal (per +1 SD),nhanes_hypertension,per +1 SD
+coronary_disease,2,0.5770764007720218,0.418321002269267,1.7808243957610113,0.975,0.0,0.89775,0.14938031473057814,Ever told of coronary heart disease,binary (yes = 1),nhanes_hypertension,yes vs no
+current_smoker,2,0.20290999239995366,0.1252827490111137,1.224962207376982,0.975,0.0,0.8185,0.03452730273418285,Current smoker,binary (yes = 1),nhanes_hypertension,yes vs no
+diabetes_told,2,0.5426019481239062,0.22032651116887447,1.720477636860108,1.0,0.0,0.9554749999999999,0.07717587514054053,Ever told by a doctor of having diabetes,binary (yes = 1),nhanes_hypertension,yes vs no
+education_level,2,-0.09738253328785546,0.07257702025794954,0.9072089021439813,0.0,1.0,0.75925,0.0019052302305858776,"Education level (1 = less than 9th grade, 5 = college graduate or above)",continuous or ordinal (per +1 SD),nhanes_hypertension,per +1 SD
+ever_smoked,2,0.13179755241884572,0.10490356752562699,1.1408773280307618,0.9,0.0,0.70175,0.019679787947210245,Has smoked at least 100 cigarettes in lifetime,binary (yes = 1),nhanes_hypertension,yes vs no
+hba1c,2,0.23058486403003026,0.12708501800722888,1.2593363351075475,1.0,0.0,0.8909999999999999,0.014773621358570174,"Glycated haemoglobin (HbA1c), %",continuous or ordinal (per +1 SD),nhanes_hypertension,per +1 SD
+hdl_cholesterol,2,-0.08642885002040493,0.07627536397075832,0.9172008052817593,0.0,0.975,0.6749999999999999,0.013547199103072893,"HDL cholesterol, mg/dL",continuous or ordinal (per +1 SD),nhanes_hypertension,per +1 SD
+heart_attack,2,0.5989963278481578,0.4609161790426971,1.8202909079490242,0.975,0.0,0.8887499999999999,0.17499948808532817,Ever told of a heart attack,binary (yes = 1),nhanes_hypertension,yes vs no
+heart_failure,2,0.7104556034790617,0.44419282934291215,2.0349181632750244,0.975,0.0,0.9099999999999999,0.07488637698218253,Ever told of congestive heart failure,binary (yes = 1),nhanes_hypertension,yes vs no
+income_poverty_ratio,2,-0.09905908042756825,0.07679620070531316,0.9056891979378066,0.0,1.0,0.7604999999999998,0.009379595467933995,Family income to poverty ratio (0-5; higher = higher income),continuous or ordinal (per +1 SD),nhanes_hypertension,per +1 SD
+potassium_intake,2,-0.08225398425814123,0.07434857135370614,0.9210379998335646,0.0,1.0,0.723,0.006271450001775536,"Dietary potassium intake on the recall day, mg",continuous or ordinal (per +1 SD),nhanes_hypertension,per +1 SD
+recreational_activity,2,-0.1768490162049844,0.10823726438468842,0.8379062852437876,0.0,1.0,0.86175,0.0019107002743101037,Any vigorous or moderate recreational physical activity,binary (yes = 1),nhanes_hypertension,yes vs no
+sex_male,2,0.22666183583805075,0.12242964872425119,1.2544056011895466,0.975,0.0,0.8799749999999998,0.00014766188584450224,Male sex,binary (yes = 1),nhanes_hypertension,yes vs no
+sodium_intake,2,0.14804426276291227,0.1014803889485401,1.1595642207432704,1.0,0.0,0.8494999999999999,0.0170238412071944,"Dietary sodium intake on the recall day, mg",continuous or ordinal (per +1 SD),nhanes_hypertension,per +1 SD
+stroke,2,0.6508198008980819,0.44792818253875744,1.9171118349738967,0.975,0.0,0.8924999999999998,0.16339043753765362,Ever told of a stroke,binary (yes = 1),nhanes_hypertension,yes vs no
+total_cholesterol,2,0.08063890955565522,0.07564883992029424,1.0839794112829357,0.875,0.0,0.6367499999999999,0.01598862864744615,"Total cholesterol, mg/dL",continuous or ordinal (per +1 SD),nhanes_hypertension,per +1 SD
+waist,2,0.3072368029820988,0.16417749863261197,1.3596629021828837,1.0,0.0,0.9374749999999998,0.06800759021786307,"Waist circumference, cm",continuous or ordinal (per +1 SD),nhanes_hypertension,per +1 SD

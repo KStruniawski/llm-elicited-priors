@@ -1,0 +1,15 @@
+{
+  "dataset": "ist_death_14d",
+  "n": 40,
+  "arm": "enriched",
+  "prior_source": "L3_blinded",
+  "R": 30,
+  "test_n": 3882,
+  "test_prevalence": 0.10484286450283359,
+  "pool_n": 11646,
+  "pool_prevalence": 0.10475699811093937,
+  "test_idx_sha256": "fa1cc1f6c5773c4a765df2c6888af581fa4222378951caa236a82e47d3cda0e6",
+  "train_idx_sha256": "c1899331e2cfe5ac64759465e80d1a3e91fcf2ec3a2e58c807396abc30d7a911",
+  "seconds": 81.0,
+  "tabpfn": {}
+}

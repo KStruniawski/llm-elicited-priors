@@ -1,0 +1,12 @@
+2026-10-20 07:44:36,717 | INFO | {'dataset': 'BRFSS diabetes (UCI 891)', 'n': 253680, 'events': 35346, 'prevalence': 0.139, 'predictor_columns': 21, 'auc_full_data_ridge': 0.82, 'auc_n80_ridge_mean': 0.756, 'auc_n80_sd_over_draws': 0.055}
+2026-10-20 07:44:38,278 | INFO | {'dataset': 'Hospital readmission < 30 d (UCI 296)', 'n': 101766, 'events': 11357, 'prevalence': 0.112, 'predictor_columns': 78, 'auc_full_data_ridge': 0.66, 'auc_n80_ridge_mean': 0.537, 'auc_n80_sd_over_draws': 0.029}
+2026-10-20 07:44:39,260 | INFO | {'dataset': 'SUPPORT2 hospital death (UCI 880)', 'n': 9105, 'events': 2360, 'prevalence': 0.259, 'predictor_columns': 37, 'auc_full_data_ridge': 0.803, 'auc_n80_ridge_mean': 0.702, 'auc_n80_sd_over_draws': 0.039}
+2026-10-20 07:44:40,250 | INFO | {'dataset': 'IST death within 6 months', 'n': 19279, 'events': 4369, 'prevalence': 0.227, 'predictor_columns': 32, 'auc_full_data_ridge': 0.797, 'auc_n80_ridge_mean': 0.73, 'auc_n80_sd_over_draws': 0.028}
+2026-10-20 07:44:41,246 | INFO | {'dataset': 'IST death within 14 days', 'n': 19410, 'events': 2034, 'prevalence': 0.105, 'predictor_columns': 32, 'auc_full_data_ridge': 0.808, 'auc_n80_ridge_mean': 0.693, 'auc_n80_sd_over_draws': 0.073}
+2026-10-20 07:44:41,249 | INFO | 
+                              dataset      n  events  prevalence  predictor_columns  auc_full_data_ridge  auc_n80_ridge_mean  auc_n80_sd_over_draws
+             BRFSS diabetes (UCI 891) 253680   35346       0.139                 21                0.820               0.756                  0.055
+Hospital readmission < 30 d (UCI 296) 101766   11357       0.112                 78                0.660               0.537                  0.029
+    SUPPORT2 hospital death (UCI 880)   9105    2360       0.259                 37                0.803               0.702                  0.039
+            IST death within 6 months  19279    4369       0.227                 32                0.797               0.730                  0.028
+             IST death within 14 days  19410    2034       0.105                 32                0.808               0.693                  0.073

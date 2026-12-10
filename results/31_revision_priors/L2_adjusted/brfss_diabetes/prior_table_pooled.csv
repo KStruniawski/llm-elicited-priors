@@ -1,0 +1,22 @@
+variable,n_models,log_or_mean,log_or_sd,or_pooled,share_higher,share_lower,p_nonnull,between_model_sd_of_log_or,label,type,domain,scale
+Age,2,0.379497215249806,0.23710842972089988,1.4615495598385333,1.0,0.0,0.9709499999999998,0.04457443897055818,"Age category (1 = 18-24 years, increasing in 5-year steps, 13 = 80 or older)",continuous or ordinal (per +1 SD),brfss_diabetes,per +1 SD
+AnyHealthcare,2,-0.13075107430291144,0.21471064331610162,0.8774361636172499,0.075,0.825,0.74,0.003325632210383331,Has any health care coverage,binary (yes = 1),brfss_diabetes,yes vs no
+BMI,2,0.610511206754216,0.29768478828554096,1.8413724802664768,1.0,0.0,0.9791499999999997,0.14238863495381676,"Body mass index, kg/m2",continuous or ordinal (per +1 SD),brfss_diabetes,per +1 SD
+CholCheck,2,0.04959458149959418,0.22217033488525917,1.0508449780085827,0.425,0.3,0.60375,0.056988283430454166,Had a cholesterol check in the past 5 years,binary (yes = 1),brfss_diabetes,yes vs no
+DiffWalk,2,0.32704236042479085,0.1739942765012199,1.3868602239242358,1.0,0.0,0.8362499999999999,0.009421493911572626,Serious difficulty walking or climbing stairs,binary (yes = 1),brfss_diabetes,yes vs no
+Education,2,-0.11588045665767152,0.10036892356697034,0.8905816800448972,0.025,0.975,0.7585,0.0025464838870586926,"Education level (1 = never attended school, 6 = college graduate)",continuous or ordinal (per +1 SD),brfss_diabetes,per +1 SD
+Fruits,2,-0.09519408320029855,0.10917864725066634,0.909196457584998,0.0,0.925,0.558,0.0467423860250034,Eats fruit one or more times per day,binary (yes = 1),brfss_diabetes,yes vs no
+GenHlth,2,0.28209230129591895,0.16007960911326377,1.3259010967284275,1.0,0.0,0.8877499999999998,0.060707807614462025,"Self-rated general health (1 = excellent, 5 = poor)",continuous or ordinal (per +1 SD),brfss_diabetes,per +1 SD
+HeartDiseaseorAttack,2,0.5073203975728172,0.2232273516664487,1.660834849900922,1.0,0.0,0.9292499999999999,0.03463752076912621,Ever told of coronary heart disease or myocardial infarction,binary (yes = 1),brfss_diabetes,yes vs no
+HighBP,2,0.4553242831014713,0.23689478038186168,1.576684592310883,1.0,0.0,0.936725,0.08953495050967919,Told by a doctor that blood pressure is high,binary (yes = 1),brfss_diabetes,yes vs no
+HighChol,2,0.3413270922575862,0.18190973299114457,1.4068133233592957,1.0,0.0,0.8924999999999998,0.03800260136839334,Told by a doctor that cholesterol is high,binary (yes = 1),brfss_diabetes,yes vs no
+HvyAlcoholConsump,2,0.12653655117294715,0.14985466710187792,1.1348909320127123,0.75,0.1,0.6287499999999999,0.06366452152450579,"Heavy drinker (more than 14 drinks per week for men, more than 7 for women)",binary (yes = 1),brfss_diabetes,yes vs no
+Income,2,-0.11622295108239347,0.11742685759429665,0.8902767130124576,0.025,0.975,0.7830000000000001,0.002989052329306567,"Household income category (1 = lowest, 8 = highest)",continuous or ordinal (per +1 SD),brfss_diabetes,per +1 SD
+MentHlth,2,0.10373102803919856,0.09540140762376581,1.1093020436394498,1.0,0.0,0.6715,0.016688321707202365,Days of poor mental health in the past 30 days (0-30),continuous or ordinal (per +1 SD),brfss_diabetes,per +1 SD
+NoDocbcCost,2,0.19868421974691847,0.21477896075359984,1.219796717360017,0.85,0.125,0.7855000000000001,0.03288002429928881,Needed to see a doctor in the past year but could not because of cost,binary (yes = 1),brfss_diabetes,yes vs no
+PhysActivity,2,-0.1893054384665365,0.13345691758294453,0.8275337074627794,0.0,0.975,0.85175,0.028498103644112427,Physical activity in the past 30 days outside of work,binary (yes = 1),brfss_diabetes,yes vs no
+PhysHlth,2,0.18239518248740189,0.14289808409820515,1.200088354084662,1.0,0.0,0.8062499999999999,0.06403197115704191,Days of poor physical health in the past 30 days (0-30),continuous or ordinal (per +1 SD),brfss_diabetes,per +1 SD
+Smoker,2,0.2166164660242227,0.1574428773674051,1.2418677123266664,0.975,0.025,0.83275,0.002584342914180471,Has smoked at least 100 cigarettes in lifetime,binary (yes = 1),brfss_diabetes,yes vs no
+Stroke,2,0.489246588912295,0.2540397229681323,1.631086877974714,1.0,0.0,0.9064999999999999,0.030586958005900722,Ever told by a doctor of having had a stroke,binary (yes = 1),brfss_diabetes,yes vs no
+Veggies,2,-0.11100055697857263,0.11542401337689971,0.8949382504674629,0.0,0.975,0.59975,0.04842983187898968,Eats vegetables one or more times per day,binary (yes = 1),brfss_diabetes,yes vs no
+sex_male,2,0.1180920373222388,0.1587494321136937,1.1253476805882614,0.825,0.05,0.6455,0.06856132093888734,Male sex,binary (yes = 1),brfss_diabetes,yes vs no

@@ -1,0 +1,28 @@
+\footnotesize
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{4.1cm}CCCC}
+\toprule
+\textbf{Contrast} & \textbf{n = 40} & \textbf{n = 80} & \textbf{n = 160} & \textbf{n = 320}\\
+\midrule
+\multicolumn{5}{l}{\emph{Prior means}}\\
+Simple anchoring $-$ ridge & 0.033 (0.025, 0.040) & 0.017 (0.008, 0.025) & 0.007 (0.002, 0.012) & 0.003 (\ensuremath{-}0.000, 0.006)\\
+\multicolumn{5}{l}{\emph{Confidence and precision}}\\
+Proposed model $-$ simple anchoring & 0.004 (0.001, 0.008) & 0.005 (0.003, 0.007) & 0.004 (0.002, 0.006) & 0.003 (0.002, 0.005)\\
+Confidence only $-$ simple anchoring & 0.004 (0.002, 0.007) & 0.004 (0.002, 0.006) & 0.003 (0.001, 0.004) & 0.002 (0.001, 0.003)\\
+Precision only $-$ simple anchoring & \ensuremath{-}0.000 (\ensuremath{-}0.004, 0.004) & 0.001 (\ensuremath{-}0.001, 0.004) & 0.002 (\ensuremath{-}0.001, 0.004) & 0.002 (0.000, 0.003)\\
+Precision weights only $-$ ridge & 0.013 (0.003, 0.023) & 0.009 (0.002, 0.016) & 0.006 (0.000, 0.012) & 0.004 (0.000, 0.008)\\
+\multicolumn{5}{l}{\emph{Assignment to predictors}}\\
+Simple anchoring $-$ shuffled & 0.044 (0.035, 0.052) & 0.026 (0.018, 0.035) & 0.010 (0.004, 0.015) & 0.004 (0.000, 0.007)\\
+Proposed model $-$ shuffled & 0.051 (0.041, 0.060) & 0.034 (0.025, 0.042) & 0.015 (0.010, 0.020) & 0.008 (0.004, 0.013)\\
+Proposed model, shuffled $-$ ridge & \ensuremath{-}0.013 (\ensuremath{-}0.023, \ensuremath{-}0.003) & \ensuremath{-}0.011 (\ensuremath{-}0.017, \ensuremath{-}0.005) & \ensuremath{-}0.003 (\ensuremath{-}0.005, \ensuremath{-}0.001) & \ensuremath{-}0.001 (\ensuremath{-}0.002, \ensuremath{-}0.000)\\
+Anchored elastic net $-$ shuffled & 0.053 (0.040, 0.065) & 0.033 (0.023, 0.042) & 0.012 (0.008, 0.016) & 0.004 (0.001, 0.006)\\
+\multicolumn{5}{l}{\emph{Strength of the prior}}\\
+Proposed model $-$ ridge & 0.038 (0.032, 0.044) & 0.022 (0.014, 0.030) & 0.012 (0.007, 0.018) & 0.007 (0.003, 0.011)\\
+Fixed Gaussian prior $-$ ridge & 0.052 (0.044, 0.061) & 0.027 (0.018, 0.035) & 0.015 (0.008, 0.022) & 0.008 (0.005, 0.012)\\
+\multicolumn{5}{l}{\emph{Other comparators}}\\
+Anchored elastic net $-$ ridge & 0.028 (0.020, 0.035) & 0.013 (0.004, 0.023) & 0.005 (\ensuremath{-}0.001, 0.011) & 0.002 (\ensuremath{-}0.002, 0.006)\\
+Reference-informed $-$ ridge & 0.056 (0.040, 0.071) & 0.037 (0.023, 0.051) & 0.021 (0.012, 0.030) & 0.013 (0.007, 0.018)\\
+LLM-Lasso-type $-$ ridge & \ensuremath{-}0.013 (\ensuremath{-}0.025, \ensuremath{-}0.000) & \ensuremath{-}0.009 (\ensuremath{-}0.019, 0.001) & \ensuremath{-}0.003 (\ensuremath{-}0.009, 0.003) & 0.001 (\ensuremath{-}0.003, 0.004)\\
+TabPFN 2.5 $-$ ridge & --- & 0.003 (\ensuremath{-}0.007, 0.014) & --- & 0.008 (0.003, 0.013)\\
+Original ridge pipeline $-$ ridge & 0.001 (\ensuremath{-}0.003, 0.004) & \ensuremath{-}0.001 (\ensuremath{-}0.003, 0.000) & \ensuremath{-}0.001 (\ensuremath{-}0.002, 0.000) & 0.000 (\ensuremath{-}0.000, 0.001)\\
+\bottomrule
+\end{tabularx}

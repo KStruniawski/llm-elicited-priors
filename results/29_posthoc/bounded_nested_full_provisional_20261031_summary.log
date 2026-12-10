@@ -1,0 +1,2 @@
+Uncapped versus saved mask-only acceptance: {"comparisons": 180, "max_probability_difference": 3.943650961346634e-12, "parameter_mismatches": 0, "tolerance": 1e-10, "pilot_acceptance_passed": true, "note": "Equivalence is to saved mask-only replay, not original archived predictions."}
+Validated 60 tasks and 2400 model configurations; saved results/29_posthoc/bounded_nested_full_provisional_20261031/summary

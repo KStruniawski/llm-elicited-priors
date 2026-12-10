@@ -1,0 +1,24 @@
+variable,n_models,log_or_mean,log_or_sd,or_pooled,share_higher,share_lower,p_nonnull,between_model_sd_of_log_or,label,type,domain,scale
+age,2,0.4590579416505811,0.2676571461094404,1.5825823975623297,1.0,0.0,0.9666749999999998,0.12184765417438667,"Age, years",continuous or ordinal (per +1 SD),nhanes_ckd,per +1 SD
+bmi,2,0.17652276093038105,0.11269865603401044,1.1930615816421615,1.0,0.0,0.844,0.01851507273895596,"Body mass index, kg/m2",continuous or ordinal (per +1 SD),nhanes_ckd,per +1 SD
+bp_medication,2,0.2590023960065279,0.2879526884136401,1.2956369091788216,0.875,0.1,0.8094999999999999,0.03905695626729794,Currently taking medication for high blood pressure,binary (yes = 1),nhanes_ckd,yes vs no
+coronary_disease,2,0.4550885879036568,0.23292018086393618,1.5763130191147363,1.0,0.0,0.8902499999999998,0.08885819875690859,Ever told of coronary heart disease,binary (yes = 1),nhanes_ckd,yes vs no
+current_smoker,2,0.23598455673987048,0.14605238598282738,1.2661547564586255,0.975,0.025,0.8115,0.026400879614718903,Current smoker,binary (yes = 1),nhanes_ckd,yes vs no
+diabetes_told,2,0.9973757990907888,0.4383055948083848,2.7111578622608223,1.0,0.0,0.9739,0.3119695707535299,Ever told by a doctor of having diabetes,binary (yes = 1),nhanes_ckd,yes vs no
+diastolic_bp,2,0.18306009636390544,0.11900377949926097,1.2008865748289397,1.0,0.0,0.8312499999999999,0.04688730821268364,"Diastolic blood pressure (mean of readings), mmHg",continuous or ordinal (per +1 SD),nhanes_ckd,per +1 SD
+education_level,2,-0.09852288572747801,0.0999491158061252,0.906174953903919,0.025,0.975,0.6757499999999999,0.002326125568812884,"Education level (1 = less than 9th grade, 5 = college graduate or above)",continuous or ordinal (per +1 SD),nhanes_ckd,per +1 SD
+ever_smoked,2,0.14672081267825182,0.12123703614208953,1.1580306104293543,0.975,0.025,0.7097499999999999,0.031381335439263684,Has smoked at least 100 cigarettes in lifetime,binary (yes = 1),nhanes_ckd,yes vs no
+hba1c,2,0.3639871120659416,0.19042206689707009,1.4390556675839827,1.0,0.0,0.9247499999999998,0.05757786887824182,"Glycated haemoglobin (HbA1c), %",continuous or ordinal (per +1 SD),nhanes_ckd,per +1 SD
+hdl_cholesterol,2,-0.09604267395000177,0.10250717982561691,0.9084252491478807,0.0,1.0,0.6537499999999999,0.021092158940313875,"HDL cholesterol, mg/dL",continuous or ordinal (per +1 SD),nhanes_ckd,per +1 SD
+heart_attack,2,0.43435040389203894,0.22839029904640842,1.5439597828587022,1.0,0.0,0.862,0.09044379184617643,Ever told of a heart attack,binary (yes = 1),nhanes_ckd,yes vs no
+heart_failure,2,0.6708276464927732,0.3249117780033571,1.955855407810132,1.0,0.0,0.9227499999999997,0.1307331937035553,Ever told of congestive heart failure,binary (yes = 1),nhanes_ckd,yes vs no
+income_poverty_ratio,2,-0.10307049338271355,0.109696092960034,0.9020633817409434,0.025,0.975,0.7170000000000001,0.004051942905209174,Family income to poverty ratio (0-5; higher = higher income),continuous or ordinal (per +1 SD),nhanes_ckd,per +1 SD
+potassium_intake,2,-0.06777821112276122,0.0802446901316773,0.9344677051386749,0.0,1.0,0.5255,0.006275604237228265,"Dietary potassium intake on the recall day, mg",continuous or ordinal (per +1 SD),nhanes_ckd,per +1 SD
+recreational_activity,2,-0.14420115189970062,0.10702982630381337,0.8657135906103934,0.0,1.0,0.7045000000000001,0.016165227140932575,Any vigorous or moderate recreational physical activity,binary (yes = 1),nhanes_ckd,yes vs no
+sex_male,2,0.19274806493384755,0.11452203904826568,1.2125772643006771,1.0,0.0,0.7914999999999999,0.019810496402815778,Male sex,binary (yes = 1),nhanes_ckd,yes vs no
+sodium_intake,2,0.08995666446669193,0.08055191853256531,1.0941268681064915,1.0,0.0,0.6519999999999999,0.001523006463620219,"Dietary sodium intake on the recall day, mg",continuous or ordinal (per +1 SD),nhanes_ckd,per +1 SD
+stroke,2,0.4615094365754871,0.25613214525419836,1.586466849690131,1.0,0.0,0.8739999999999999,0.06432649731186818,Ever told of a stroke,binary (yes = 1),nhanes_ckd,yes vs no
+systolic_bp,2,0.2758574789117296,0.1767772846399982,1.317660056299146,1.0,0.0,0.9089999999999998,0.06948090130400333,"Systolic blood pressure (mean of readings), mmHg",continuous or ordinal (per +1 SD),nhanes_ckd,per +1 SD
+told_high_bp,2,0.44958637855769323,0.2464568295746201,1.567663632079064,1.0,0.0,0.9199999999999999,0.09459820277440001,Ever told by a doctor of having high blood pressure,binary (yes = 1),nhanes_ckd,yes vs no
+total_cholesterol,2,0.06915903110577325,0.07570206401626116,1.07160661438296,0.975,0.0,0.5705,0.011944501461611485,"Total cholesterol, mg/dL",continuous or ordinal (per +1 SD),nhanes_ckd,per +1 SD
+waist,2,0.19530044926156032,0.11927690087549103,1.2156761806365965,1.0,0.0,0.8622499999999998,0.0028296625029317485,"Waist circumference, cm",continuous or ordinal (per +1 SD),nhanes_ckd,per +1 SD

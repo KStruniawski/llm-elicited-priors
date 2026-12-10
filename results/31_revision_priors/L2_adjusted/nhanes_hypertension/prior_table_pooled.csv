@@ -1,0 +1,20 @@
+variable,n_models,log_or_mean,log_or_sd,or_pooled,share_higher,share_lower,p_nonnull,between_model_sd_of_log_or,label,type,domain,scale
+age,2,0.34782727782419465,0.17151321568629851,1.4159876561483795,1.0,0.0,0.974475,0.04322513292478869,"Age, years",continuous or ordinal (per +1 SD),nhanes_hypertension,per +1 SD
+bmi,2,0.2832653429795242,0.152657708768852,1.3274573465777462,1.0,0.0,0.941475,0.01434302721702832,"Body mass index, kg/m2",continuous or ordinal (per +1 SD),nhanes_hypertension,per +1 SD
+coronary_disease,2,0.41783630989697373,0.35913498479810757,1.51867206246877,0.9,0.025,0.8329749999999999,0.00855267461802034,Ever told of coronary heart disease,binary (yes = 1),nhanes_hypertension,yes vs no
+current_smoker,2,0.17858044266023643,0.12269738726013588,1.195519050138224,0.975,0.0,0.79,0.052762634111333875,Current smoker,binary (yes = 1),nhanes_hypertension,yes vs no
+diabetes_told,2,0.473122141223648,0.20327567302852748,1.6049974073519724,1.0,0.0,0.9529749999999999,0.012425015531245476,Ever told by a doctor of having diabetes,binary (yes = 1),nhanes_hypertension,yes vs no
+education_level,2,-0.09719684241959217,0.08119679082820652,0.9073773781944646,0.0,1.0,0.72125,0.0016661040993272425,"Education level (1 = less than 9th grade, 5 = college graduate or above)",continuous or ordinal (per +1 SD),nhanes_hypertension,per +1 SD
+ever_smoked,2,0.09488016405339852,0.11430276763193138,1.099527084361855,0.75,0.0,0.5782499999999999,0.05414589084531688,Has smoked at least 100 cigarettes in lifetime,binary (yes = 1),nhanes_hypertension,yes vs no
+hba1c,2,0.1837897991375698,0.11161376241400085,1.2017631848869468,1.0,0.0,0.854725,0.030333931893696764,"Glycated haemoglobin (HbA1c), %",continuous or ordinal (per +1 SD),nhanes_hypertension,per +1 SD
+hdl_cholesterol,2,-0.10015104205325422,0.08575148439824055,0.9047007598553041,0.0,1.0,0.6734749999999999,0.02286770729091009,"HDL cholesterol, mg/dL",continuous or ordinal (per +1 SD),nhanes_hypertension,per +1 SD
+heart_attack,2,0.41329867961248484,0.3965195178679029,1.511796501300558,0.875,0.025,0.809225,0.0053854124338183484,Ever told of a heart attack,binary (yes = 1),nhanes_hypertension,yes vs no
+heart_failure,2,0.49283406330080115,0.40335064176136026,1.6369488689591674,0.9,0.0,0.802975,0.07329649513177713,Ever told of congestive heart failure,binary (yes = 1),nhanes_hypertension,yes vs no
+income_poverty_ratio,2,-0.09539471209589073,0.0832632715069193,0.9090140648010796,0.0,1.0,0.7150000000000001,0.0006227358319015122,Family income to poverty ratio (0-5; higher = higher income),continuous or ordinal (per +1 SD),nhanes_hypertension,per +1 SD
+potassium_intake,2,-0.07937028184576016,0.06807339340513838,0.9236978325754203,0.0,1.0,0.6985,0.002633516603124983,"Dietary potassium intake on the recall day, mg",continuous or ordinal (per +1 SD),nhanes_hypertension,per +1 SD
+recreational_activity,2,-0.1815081666229208,0.1060425834355562,0.834011434218773,0.0,1.0,0.8509749999999998,0.005615207732334093,Any vigorous or moderate recreational physical activity,binary (yes = 1),nhanes_hypertension,yes vs no
+sex_male,2,0.2119303584777535,0.12871333700639334,1.236061800855618,1.0,0.0,0.8577249999999998,0.006048304955235909,Male sex,binary (yes = 1),nhanes_hypertension,yes vs no
+sodium_intake,2,0.13210678426853983,0.09669183537682871,1.1412301781906249,1.0,0.0,0.8267499999999999,0.0003562920317318474,"Dietary sodium intake on the recall day, mg",continuous or ordinal (per +1 SD),nhanes_hypertension,per +1 SD
+stroke,2,0.4724807146692164,0.42208014717553155,1.6039682494949774,0.9,0.0,0.808225,0.0254249642754516,Ever told of a stroke,binary (yes = 1),nhanes_hypertension,yes vs no
+total_cholesterol,2,0.06770355928166669,0.07158396662164573,1.0700480556435024,0.9,0.0,0.57475,0.03169595878708643,"Total cholesterol, mg/dL",continuous or ordinal (per +1 SD),nhanes_hypertension,per +1 SD
+waist,2,0.25465460395632095,0.13210760815166628,1.29001597750068,1.0,0.0,0.9322249999999999,0.005381591447042658,"Waist circumference, cm",continuous or ordinal (per +1 SD),nhanes_hypertension,per +1 SD

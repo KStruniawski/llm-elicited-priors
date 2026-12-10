@@ -1,0 +1,15 @@
+{
+  "dataset": "nhanes_ckd",
+  "n": 80,
+  "arm": "enriched",
+  "prior_source": "L2_adjusted",
+  "R": 30,
+  "test_n": 1980,
+  "test_prevalence": 0.1787878787878788,
+  "pool_n": 5940,
+  "pool_prevalence": 0.17895622895622895,
+  "test_idx_sha256": "82700a2b9e153dd969df9ed1a498a13b9b0f6df63c70a75c70c3ea30cee6daa9",
+  "train_idx_sha256": "3425eecb829dcb0d1107189481ad512f8ce066aaeb5c1966a6231a2783ba0f30",
+  "seconds": 185.2,
+  "tabpfn": {}
+}

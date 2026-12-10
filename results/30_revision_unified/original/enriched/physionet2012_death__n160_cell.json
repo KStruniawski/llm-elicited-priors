@@ -1,0 +1,15 @@
+{
+  "dataset": "physionet2012_death",
+  "n": 160,
+  "arm": "enriched",
+  "prior_source": "original",
+  "R": 14,
+  "test_n": 1599,
+  "test_prevalence": 0.14008755472170106,
+  "pool_n": 4800,
+  "pool_prevalence": 0.14041666666666666,
+  "test_idx_sha256": "e60153accac18441fe4e4e90f8b2b75004755f3ab1ba9ebd9f5ff8bd9d6bd122",
+  "train_idx_sha256": "e65bf1ccccf8ec02bb1d7c365f7f9ea6e4c88a525be0dbd31e944fd33104a37b",
+  "seconds": 78.4,
+  "tabpfn": {}
+}

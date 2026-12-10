@@ -1,0 +1,12 @@
+{
+  "C": {
+    "spearman_logcount_confidence": 0.7642792171888713,
+    "spearman_logcount_abs_prior": -0.050404077406004416,
+    "spearman_logcount_agreement_stable": 0.3541981090524065
+  },
+  "CD": {
+    "spearman_logcount_confidence": 0.7798761559021934,
+    "spearman_logcount_abs_prior": 0.20673616099488426,
+    "spearman_logcount_agreement_stable": 0.08115343414514944
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "argv": [
+    "30_revision_unified.py",
+    "--prior-source",
+    "llm_restricted_grace",
+    "--datasets",
+    "gusto_death_30d",
+    "--no-tabpfn",
+    "--jobs",
+    "8"
+  ],
+  "plan_sha256": "c2d87da7d6acad3222766598d13ce389fec32693f5efe85a270ae93c4f3bdcde",
+  "python": "3.14.2",
+  "numpy": "2.5.4",
+  "pandas": "3.0.6",
+  "scipy": "1.18.1",
+  "sklearn": "1.9.1",
+  "started": "2026-11-27 00:26:46",
+  "tabpfn": "9.2.0"
+}

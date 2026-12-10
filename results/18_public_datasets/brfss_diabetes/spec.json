@@ -1,0 +1,10 @@
+{
+  "id": "brfss_diabetes",
+  "title": "BRFSS: diabetes or prediabetes",
+  "population": "Adults in a national telephone health survey in the United States; all variables are self-reported.",
+  "outcome": "a doctor's diagnosis of diabetes or prediabetes",
+  "n_pool": 202944,
+  "n_reference": 50736,
+  "events_pool": 28277,
+  "n_predictors": 21
+}

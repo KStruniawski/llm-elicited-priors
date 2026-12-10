@@ -1,0 +1,18 @@
+variable_neutral,variable,n_models,log_or_mean,log_or_sd,or_pooled,share_higher,share_lower,p_nonnull,between_model_sd_of_log_or,label,type,domain,scale
+v01,heart_rate,2,0.1598255771729939,0.1469656472484002,1.1733062017581817,1.0,0.0,0.7204999999999999,0.0548261198376413,Pulse rate (beats per minute),continuous or ordinal (per +1 SD),gusto_death_30d,per +1 SD
+v02,killip_iv,2,1.959335060211608,0.6928742278215361,7.094608009238099,1.0,0.0,0.9866499999999998,0.3391658025691725,"Killip class IV (cardiogenic shock), compared with class I",binary (yes = 1),gusto_death_30d,yes vs no
+v03,age,2,0.3434405004768112,0.1900447441212141,1.4097896381760893,1.0,0.0,0.9215,0.01982009323093,Age in years,continuous or ordinal (per +1 SD),gusto_death_30d,per +1 SD
+v04,sex_male,2,0.0883343568582371,0.1948322270135393,1.0923532967918523,0.7,0.175,0.5945,0.0620132047160012,Sex: male,binary (yes = 1),gusto_death_30d,yes vs no
+v05,height,2,-0.012422549273588,0.0676551575125708,0.987654292074044,0.025,0.225,0.2364999999999999,0.0062830844689569,Body height (cm),continuous or ordinal (per +1 SD),gusto_death_30d,per +1 SD
+v06,mi_anterior,2,0.3771717699027647,0.2067748165011653,1.4581547549615783,1.0,0.0,0.85625,0.0636767719384263,"Anterior infarct, compared with inferior",binary (yes = 1),gusto_death_30d,yes vs no
+v07,systolic_bp,2,-0.0868046264291855,0.1440200978402995,0.9168562076069132,0.35,0.6,0.6287499999999999,0.0345806241053793,Systolic blood pressure (mmHg),continuous or ordinal (per +1 SD),gusto_death_30d,per +1 SD
+v08,st_elevation_leads,2,0.2177352164476575,0.1722952445808607,1.2432578298079529,1.0,0.0,0.77,0.0430524513893403,Count of ECG leads showing ST elevation,continuous or ordinal (per +1 SD),gusto_death_30d,per +1 SD
+v09,mi_other_location,2,0.2030429026555613,0.1903931028401721,1.2251250282371156,0.875,0.025,0.6135000000000002,0.0552792772288543,"Infarct in another location, compared with inferior",binary (yes = 1),gusto_death_30d,yes vs no
+v10,smoker_former,2,0.079086852386427,0.1540413353698528,1.0822983181801222,0.6,0.025,0.4244999999999999,0.0390094150099074,Ex-smoker (compared with never smoked),binary (yes = 1),gusto_death_30d,yes vs no
+v11,weight,2,0.0028118377606514,0.0977144491867591,1.0028157946843208,0.425,0.25,0.3414999999999999,0.005460690895158,Body weight (kg),continuous or ordinal (per +1 SD),gusto_death_30d,per +1 SD
+v12,smoker_current,2,0.2024245613216826,0.2015958424067955,1.224367716955551,0.775,0.025,0.59325,0.1131699609916182,Smokes at present (compared with never smoked),binary (yes = 1),gusto_death_30d,yes vs no
+v13,killip_ii,2,0.6175324939126845,0.2676709370139834,1.854346780057331,1.0,0.0,0.9147499999999996,0.0197482407171132,"Killip class II, compared with class I",binary (yes = 1),gusto_death_30d,yes vs no
+v14,chest_pain_relief_over_1h,2,0.2871148434120378,0.1911477416407503,1.3325772424056472,0.95,0.025,0.72075,0.0769848975928884,Chest pain persisting beyond 1 hour,binary (yes = 1),gusto_death_30d,yes vs no
+v15,diabetes,2,0.3930432540140914,0.1865786704552602,1.4814824680069716,1.0,0.0,0.884,0.0630643682184026,Diabetes mellitus,binary (yes = 1),gusto_death_30d,yes vs no
+v16,killip_iii,2,1.2022825483479092,0.4171078603730372,3.32770390566705,1.0,0.0,0.96545,0.1515406636799879,"Killip class III, compared with class I",binary (yes = 1),gusto_death_30d,yes vs no
+v17,previous_mi,2,0.3566491250502964,0.1850937144899851,1.428534544921241,1.0,0.0,0.80525,0.0173131299000824,Prior myocardial infarction,binary (yes = 1),gusto_death_30d,yes vs no

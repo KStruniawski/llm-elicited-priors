@@ -1,0 +1,15 @@
+{
+  "dataset": "support2_hospital_death",
+  "n": 160,
+  "arm": "natural",
+  "prior_source": "original",
+  "R": 30,
+  "test_n": 1821,
+  "test_prevalence": 0.2591982427237781,
+  "pool_n": 5463,
+  "pool_prevalence": 0.2591982427237781,
+  "test_idx_sha256": "1f04a6f90e2f37a35439d3431257b06080f5e610d322be107cbb0d4194735abf",
+  "train_idx_sha256": "8d788af15456e0abfb1dc04a8b191776c1b805c7d4970fa4a9921ebed2602478",
+  "seconds": 100.1,
+  "tabpfn": {}
+}

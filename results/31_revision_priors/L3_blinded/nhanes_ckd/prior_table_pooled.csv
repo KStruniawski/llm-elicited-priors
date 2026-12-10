@@ -1,0 +1,24 @@
+variable_neutral,variable,n_models,log_or_mean,log_or_sd,or_pooled,share_higher,share_lower,p_nonnull,between_model_sd_of_log_or,label,type,domain,scale
+v01,current_smoker,2,0.2563099031503137,0.1413644653148287,1.292153108215869,1.0,0.0,0.8164999999999999,0.0293737588222213,Smokes at present,binary (yes = 1),nhanes_ckd,yes vs no
+v02,diabetes_told,2,0.9200676336113236,0.4721274607875562,2.5094601080464884,1.0,0.0,0.9559475,0.3668803685690504,Previously diagnosed with diabetes by a physician,binary (yes = 1),nhanes_ckd,yes vs no
+v03,coronary_disease,2,0.5095235036584165,0.2785055126825771,1.664497878804953,1.0,0.0,0.883,0.1297952557365317,History of coronary heart disease,binary (yes = 1),nhanes_ckd,yes vs no
+v04,recreational_activity,2,-0.1437663200721758,0.1077819659369333,0.8660901122889837,0.025,0.975,0.714,0.0118135526621839,Takes part in moderate or vigorous leisure-time exercise,binary (yes = 1),nhanes_ckd,yes vs no
+v05,income_poverty_ratio,2,-0.095391117099532,0.1064937910554946,0.9090173327092068,0.125,0.875,0.65925,0.0008999286879878,Ratio of family income to the poverty threshold (0-5),continuous or ordinal (per +1 SD),nhanes_ckd,per +1 SD
+v06,systolic_bp,2,0.337311671041572,0.182147720054968,1.4011757015816524,1.0,0.0,0.906486842105263,0.0773478704248441,Average measured systolic blood pressure (mmHg),continuous or ordinal (per +1 SD),nhanes_ckd,per +1 SD
+v07,diastolic_bp,2,0.2443289247934806,0.1523612662026296,1.2767642208371583,1.0,0.0,0.8142249999999999,0.0679241910984012,Average measured diastolic blood pressure (mmHg),continuous or ordinal (per +1 SD),nhanes_ckd,per +1 SD
+v08,sex_male,2,0.176870874366354,0.1542477950133423,1.1934769747064329,0.875,0.05,0.7295,0.0360584495319289,Sex: male,binary (yes = 1),nhanes_ckd,yes vs no
+v09,sodium_intake,2,0.1133750017969894,0.1030208409490258,1.1200518756701248,0.975,0.0,0.652,0.0194986047473118,Sodium intake from a 24-hour dietary recall (mg),continuous or ordinal (per +1 SD),nhanes_ckd,per +1 SD
+v10,hdl_cholesterol,2,-0.1088837280313901,0.0953715023239787,0.896834688170951,0.05,0.95,0.6555,0.009782473336519,Serum HDL cholesterol (mg/dL),continuous or ordinal (per +1 SD),nhanes_ckd,per +1 SD
+v11,told_high_bp,2,0.6466429429325324,0.3385255688326791,1.9091210309791835,1.0,0.0,0.930675,0.2283706661456939,Previously diagnosed with hypertension by a physician,binary (yes = 1),nhanes_ckd,yes vs no
+v12,age,2,0.3929573257394715,0.2434532916422279,1.4813551722438472,1.0,0.0,0.927175,0.1068622152425677,Age in years,continuous or ordinal (per +1 SD),nhanes_ckd,per +1 SD
+v13,total_cholesterol,2,0.0687859139535989,0.0932520716569075,1.071206854158086,0.925,0.025,0.56325,0.0369472462414085,Serum total cholesterol (mg/dL),continuous or ordinal (per +1 SD),nhanes_ckd,per +1 SD
+v14,heart_failure,2,0.6238127419735239,0.3118688531042639,1.8660291836254703,1.0,0.0,0.90575,0.1260032745087045,History of heart failure,binary (yes = 1),nhanes_ckd,yes vs no
+v15,waist,2,0.2280016360578611,0.127673614213823,1.256087380462296,1.0,0.0,0.825,0.0158543561141601,Waist circumference (cm),continuous or ordinal (per +1 SD),nhanes_ckd,per +1 SD
+v16,hba1c,2,0.4131465049762046,0.2179240635945016,1.5115664617213815,1.0,0.0,0.911725,0.0758963551917302,"Glycated haemoglobin, % (HbA1c)",continuous or ordinal (per +1 SD),nhanes_ckd,per +1 SD
+v17,heart_attack,2,0.515653202200053,0.2763350891736132,1.674732083275027,1.0,0.0,0.881,0.1153794700555684,History of myocardial infarction,binary (yes = 1),nhanes_ckd,yes vs no
+v18,bmi,2,0.2270071871521976,0.1280707391912219,1.2548388866259317,1.0,0.0,0.8397249999999999,0.031185109973182,Body mass index (kg/m2),continuous or ordinal (per +1 SD),nhanes_ckd,per +1 SD
+v19,potassium_intake,2,-0.0515235300624264,0.0760197798398417,0.949781301285957,0.025,0.825,0.43125,0.0117477138228076,Potassium intake from a 24-hour dietary recall (mg),continuous or ordinal (per +1 SD),nhanes_ckd,per +1 SD
+v20,stroke,2,0.54368573611234,0.2638832184792061,1.7223432806558594,1.0,0.0,0.8927499999999999,0.0968091481547182,History of stroke,binary (yes = 1),nhanes_ckd,yes vs no
+v21,ever_smoked,2,0.2048722319306467,0.1373162130626627,1.2273682364745946,1.0,0.0,0.7112499999999999,0.0469760581997177,Lifetime consumption of at least 100 cigarettes,binary (yes = 1),nhanes_ckd,yes vs no
+v22,education_level,2,-0.0959295527440265,0.1018047000816793,0.9085280171201116,0.075,0.925,0.6655,0.0033215977574534,"Educational attainment (5 ordered levels, lowest to highest)",continuous or ordinal (per +1 SD),nhanes_ckd,per +1 SD
+v23,bp_medication,2,0.3294590394628851,0.2668516801000331,1.3902158730864782,0.8999999999999999,0.05,0.78025,0.0725932457324173,Currently using antihypertensive drugs,binary (yes = 1),nhanes_ckd,yes vs no

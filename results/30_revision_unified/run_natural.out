@@ -1,0 +1,40 @@
+2026-11-26 21:43:19,619 | INFO | brfss_diabetes n=160 natural: test 6000 (prev 0.139), pool 196944, R = 30 disjoint draws, TabPFN False
+2026-11-26 21:45:33,386 | INFO | done brfss_diabetes n=160 natural in 134 s
+2026-11-26 21:45:33,626 | INFO | brfss_diabetes n=320 natural: test 6000 (prev 0.139), pool 196944, R = 30 disjoint draws, TabPFN True
+2026-11-26 21:59:32,896 | INFO | done brfss_diabetes n=320 natural in 839 s
+2026-11-26 21:59:33,171 | INFO | ist_death_14d n=160 natural: test 3882 (prev 0.105), pool 11646, R = 30 disjoint draws, TabPFN False
+2026-11-26 22:01:28,142 | INFO | done ist_death_14d n=160 natural in 115 s
+2026-11-26 22:01:28,168 | INFO | ist_death_14d n=320 natural: test 3882 (prev 0.105), pool 11646, R = 30 disjoint draws, TabPFN True
+2026-11-26 22:12:26,302 | INFO | done ist_death_14d n=320 natural in 658 s
+2026-11-26 22:12:26,375 | INFO | ist_death_6mo n=160 natural: test 3855 (prev 0.227), pool 11568, R = 30 disjoint draws, TabPFN False
+2026-11-26 22:14:29,814 | INFO | done ist_death_6mo n=160 natural in 123 s
+2026-11-26 22:14:29,840 | INFO | ist_death_6mo n=320 natural: test 3855 (prev 0.227), pool 11568, R = 30 disjoint draws, TabPFN True
+2026-11-26 22:26:54,620 | INFO | done ist_death_6mo n=320 natural in 745 s
+2026-11-26 22:26:54,765 | INFO | nhanes_ckd n=160 natural: test 1980 (prev 0.179), pool 5940, R = 30 disjoint draws, TabPFN False
+2026-11-26 22:29:10,352 | INFO | done nhanes_ckd n=160 natural in 136 s
+2026-11-26 22:29:10,381 | INFO | nhanes_ckd n=320 natural: test 1980 (prev 0.179), pool 5940, R = 18 disjoint draws, TabPFN True
+2026-11-26 22:33:35,149 | INFO | done nhanes_ckd n=320 natural in 265 s
+2026-11-26 22:33:35,245 | INFO | nhanes_hypertension n=160 natural: test 2062 (prev 0.396), pool 6189, R = 30 disjoint draws, TabPFN False
+2026-11-26 22:35:44,409 | INFO | done nhanes_hypertension n=160 natural in 129 s
+2026-11-26 22:35:44,436 | INFO | nhanes_hypertension n=320 natural: test 2062 (prev 0.396), pool 6189, R = 19 disjoint draws, TabPFN True
+2026-11-26 22:40:09,993 | INFO | done nhanes_hypertension n=320 natural in 266 s
+2026-11-26 22:40:10,167 | INFO | readmission_30d n=160 natural: test 6000 (prev 0.090), pool 49989, R = 30 disjoint draws, TabPFN False
+2026-11-26 22:42:23,784 | INFO | done readmission_30d n=160 natural in 134 s
+2026-11-26 22:42:23,938 | INFO | readmission_30d n=320 natural: test 6000 (prev 0.090), pool 49989, R = 30 disjoint draws, TabPFN True
+2026-11-26 23:30:45,381 | INFO | done readmission_30d n=320 natural in 2901 s
+2026-11-26 23:30:45,510 | INFO | support2_hospital_death n=160 natural: test 1821 (prev 0.259), pool 5463, R = 30 disjoint draws, TabPFN False
+2026-11-26 23:32:25,571 | INFO | done support2_hospital_death n=160 natural in 100 s
+2026-11-26 23:32:25,592 | INFO | support2_hospital_death n=320 natural: test 1821 (prev 0.259), pool 5463, R = 17 disjoint draws, TabPFN True
+2026-11-26 23:35:25,564 | INFO | done support2_hospital_death n=320 natural in 180 s
+2026-11-26 23:35:25,698 | INFO | gusto_death_30d n=160 natural: test 6000 (prev 0.070), pool 26664, R = 30 disjoint draws, TabPFN False
+2026-11-26 23:37:02,827 | INFO | done gusto_death_30d n=160 natural in 97 s
+2026-11-26 23:37:02,861 | INFO | gusto_death_30d n=320 natural: test 6000 (prev 0.070), pool 26664, R = 30 disjoint draws, TabPFN True
+2026-11-26 23:49:56,092 | INFO | done gusto_death_30d n=320 natural in 773 s
+2026-11-26 23:49:56,245 | INFO | nhanes_diabetes_2011_14 n=160 natural: test 2103 (prev 0.166), pool 6309, R = 30 disjoint draws, TabPFN False
+2026-11-26 23:51:37,086 | INFO | done nhanes_diabetes_2011_14 n=160 natural in 101 s
+2026-11-26 23:51:37,107 | INFO | nhanes_diabetes_2011_14 n=320 natural: test 2103 (prev 0.166), pool 6309, R = 19 disjoint draws, TabPFN True
+2026-11-27 00:15:20,085 | INFO | done nhanes_diabetes_2011_14 n=320 natural in 1423 s
+2026-11-27 00:15:20,233 | INFO | physionet2012_death n=160 natural: test 1599 (prev 0.140), pool 4800, R = 29 disjoint draws, TabPFN False
+2026-11-27 00:17:19,449 | INFO | done physionet2012_death n=160 natural in 119 s
+2026-11-27 00:17:19,474 | INFO | physionet2012_death n=320 natural: test 1599 (prev 0.140), pool 4800, R = 14 disjoint draws, TabPFN True
+2026-11-27 00:20:52,473 | INFO | done physionet2012_death n=320 natural in 213 s

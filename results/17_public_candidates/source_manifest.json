@@ -1,0 +1,10 @@
+{
+  "sources": {
+    "uci_891": "https://archive.ics.uci.edu/static/public/891/data.csv",
+    "uci_296": "https://archive.ics.uci.edu/static/public/296/data.csv",
+    "uci_880": "https://archive.ics.uci.edu/static/public/880/data.csv",
+    "ist": "https://datashare.ed.ac.uk/bitstream/handle/10283/124/IST_corrected.csv"
+  },
+  "accessed": "2026-10-19/20",
+  "note": "check each dataset's licence page before publication; UCI datasets are normally CC BY 4.0"
+}

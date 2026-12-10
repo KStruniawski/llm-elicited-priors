@@ -1,0 +1,164 @@
+2026-11-27 19:51:58,526 | INFO | brfss_diabetes n=40 enriched: test 6000 (prev 0.139), pool 196944, R = 30 disjoint draws, TabPFN False
+2026-11-27 19:54:54,355 | INFO | done brfss_diabetes n=40 enriched in 176 s
+2026-11-27 19:54:54,621 | INFO | brfss_diabetes n=80 enriched: test 6000 (prev 0.139), pool 196944, R = 30 disjoint draws, TabPFN False
+2026-11-27 19:57:16,205 | INFO | done brfss_diabetes n=80 enriched in 142 s
+2026-11-27 19:57:16,610 | INFO | brfss_diabetes n=160 enriched: test 6000 (prev 0.139), pool 196944, R = 30 disjoint draws, TabPFN False
+2026-11-27 20:09:37,454 | INFO | done brfss_diabetes n=160 enriched in 741 s
+2026-11-27 20:09:37,879 | INFO | brfss_diabetes n=320 enriched: test 6000 (prev 0.139), pool 196944, R = 30 disjoint draws, TabPFN False
+2026-11-27 21:07:14,965 | INFO | done brfss_diabetes n=320 enriched in 3457 s
+2026-11-27 21:07:15,042 | INFO | ist_death_14d n=40 enriched: test 3882 (prev 0.105), pool 11646, R = 30 disjoint draws, TabPFN False
+2026-11-27 21:08:48,607 | INFO | done ist_death_14d n=40 enriched in 94 s
+2026-11-27 21:08:48,644 | INFO | ist_death_14d n=80 enriched: test 3882 (prev 0.105), pool 11646, R = 30 disjoint draws, TabPFN False
+2026-11-27 21:10:57,129 | INFO | done ist_death_14d n=80 enriched in 128 s
+2026-11-27 21:10:57,180 | INFO | ist_death_14d n=160 enriched: test 3882 (prev 0.105), pool 11646, R = 25 disjoint draws, TabPFN False
+2026-11-27 21:13:00,690 | INFO | done ist_death_14d n=160 enriched in 124 s
+2026-11-27 21:13:00,735 | INFO | ist_death_14d n=320 enriched: test 3882 (prev 0.105), pool 11646, R = 12 disjoint draws, TabPFN False
+2026-11-27 21:13:58,883 | INFO | done ist_death_14d n=320 enriched in 58 s
+2026-11-27 21:13:59,019 | INFO | ist_death_6mo n=40 enriched: test 3855 (prev 0.227), pool 11568, R = 30 disjoint draws, TabPFN False
+2026-11-27 21:15:53,605 | INFO | done ist_death_6mo n=40 enriched in 115 s
+2026-11-27 21:15:53,640 | INFO | ist_death_6mo n=80 enriched: test 3855 (prev 0.227), pool 11568, R = 30 disjoint draws, TabPFN False
+2026-11-27 21:18:06,197 | INFO | done ist_death_6mo n=80 enriched in 133 s
+2026-11-27 21:18:06,238 | INFO | ist_death_6mo n=160 enriched: test 3855 (prev 0.227), pool 11568, R = 30 disjoint draws, TabPFN False
+2026-11-27 21:20:18,816 | INFO | done ist_death_6mo n=160 enriched in 133 s
+2026-11-27 21:20:18,867 | INFO | ist_death_6mo n=320 enriched: test 3855 (prev 0.227), pool 11568, R = 27 disjoint draws, TabPFN False
+2026-11-27 21:22:05,433 | INFO | done ist_death_6mo n=320 enriched in 107 s
+2026-11-27 21:22:05,459 | INFO | nhanes_ckd n=40 enriched: test 1980 (prev 0.179), pool 5940, R = 30 disjoint draws, TabPFN False
+2026-11-27 21:23:56,455 | INFO | done nhanes_ckd n=40 enriched in 111 s
+2026-11-27 21:23:56,485 | INFO | nhanes_ckd n=80 enriched: test 1980 (prev 0.179), pool 5940, R = 30 disjoint draws, TabPFN False
+2026-11-27 21:27:01,669 | INFO | done nhanes_ckd n=80 enriched in 185 s
+2026-11-27 21:27:01,709 | INFO | nhanes_ckd n=160 enriched: test 1980 (prev 0.179), pool 5940, R = 22 disjoint draws, TabPFN False
+2026-11-27 21:28:32,946 | INFO | done nhanes_ckd n=160 enriched in 91 s
+2026-11-27 21:28:32,974 | INFO | nhanes_ckd n=320 enriched: test 1980 (prev 0.179), pool 5940, R = 11 disjoint draws, TabPFN False
+2026-11-27 21:29:19,215 | INFO | done nhanes_ckd n=320 enriched in 46 s
+2026-11-27 21:29:19,237 | INFO | nhanes_hypertension n=40 enriched: test 2062 (prev 0.396), pool 6189, R = 30 disjoint draws, TabPFN False
+2026-11-27 21:31:05,579 | INFO | done nhanes_hypertension n=40 enriched in 106 s
+2026-11-27 21:31:05,609 | INFO | nhanes_hypertension n=80 enriched: test 2062 (prev 0.396), pool 6189, R = 30 disjoint draws, TabPFN False
+2026-11-27 21:32:42,800 | INFO | done nhanes_hypertension n=80 enriched in 97 s
+2026-11-27 21:32:42,817 | INFO | nhanes_hypertension n=160 enriched: test 2062 (prev 0.396), pool 6189, R = 30 disjoint draws, TabPFN False
+2026-11-27 21:34:05,337 | INFO | done nhanes_hypertension n=160 enriched in 83 s
+2026-11-27 21:34:05,352 | INFO | nhanes_hypertension n=320 enriched: test 2062 (prev 0.396), pool 6189, R = 19 disjoint draws, TabPFN False
+2026-11-27 21:35:06,417 | INFO | done nhanes_hypertension n=320 enriched in 61 s
+2026-11-27 21:35:06,493 | INFO | readmission_30d n=40 enriched: test 6000 (prev 0.090), pool 49989, R = 30 disjoint draws, TabPFN False
+2026-11-27 21:36:43,403 | INFO | done readmission_30d n=40 enriched in 97 s
+2026-11-27 21:36:43,481 | INFO | readmission_30d n=80 enriched: test 6000 (prev 0.090), pool 49989, R = 30 disjoint draws, TabPFN False
+2026-11-27 21:39:17,766 | INFO | done readmission_30d n=80 enriched in 154 s
+2026-11-27 21:39:17,884 | INFO | readmission_30d n=160 enriched: test 6000 (prev 0.090), pool 49989, R = 30 disjoint draws, TabPFN False
+2026-11-27 21:42:23,454 | INFO | done readmission_30d n=160 enriched in 186 s
+2026-11-27 21:42:23,574 | INFO | readmission_30d n=320 enriched: test 6000 (prev 0.090), pool 49989, R = 30 disjoint draws, TabPFN False
+2026-11-27 21:44:47,939 | INFO | done readmission_30d n=320 enriched in 144 s
+2026-11-27 21:44:47,966 | INFO | support2_hospital_death n=40 enriched: test 1821 (prev 0.259), pool 5463, R = 30 disjoint draws, TabPFN False
+2026-11-27 21:47:21,592 | INFO | done support2_hospital_death n=40 enriched in 154 s
+2026-11-27 21:47:21,615 | INFO | support2_hospital_death n=80 enriched: test 1821 (prev 0.259), pool 5463, R = 30 disjoint draws, TabPFN False
+.venv_ml/lib/python3.14/site-packages/joblib/externals/loky/backend/resource_tracker.py:444: UserWarning: resource_tracker: There appear to be 1 leaked file objects to clean up at shutdown: {'/var/folders/mk/29j0p0jx075gv3v3bml6mtcr0000gn/T/joblib_memmapping_folder_9509_5e743fcb142043f6a2351b25c9a73eeb_d815b5657a294f448ee91e748cbf65d1/9509-4883185152-681b87b08c444675986e2144185c3c58.pkl': 7}
+  warnings.warn(
+.venv_ml/lib/python3.14/site-packages/joblib/externals/loky/backend/resource_tracker.py:444: UserWarning: resource_tracker: There appear to be 14 leaked semlock objects to clean up at shutdown: {'/loky-9509-12tftayh': 1, '/loky-9509-i8j5tk51': 1, '/loky-9509-jhwyk1c4': 1, '/loky-9509-reutfw87': 1, '/loky-9509-9dl9wj2q': 1, '/loky-9509-htgrkg6c': 1, '/loky-9509-4psfqrmn': 1, '/loky-9509-9_pooyne': 1, '/loky-9509-skmjsty1': 1, '/loky-9509-0k2eij67': 1, '/loky-9509-m2yyt4l9': 1, '/loky-9509-kec43eah': 1, '/loky-9509-ub335rmd': 1, '/loky-9509-qjx9w581': 1}
+  warnings.warn(
+.venv_ml/lib/python3.14/site-packages/joblib/externals/loky/backend/resource_tracker.py:444: UserWarning: resource_tracker: There appear to be 27 leaked folder objects to clean up at shutdown: {'/var/folders/mk/29j0p0jx075gv3v3bml6mtcr0000gn/T/joblib_memmapping_folder_9509_5e743fcb142043f6a2351b25c9a73eeb_34b518c3a809428a899228dbf58c8dcc': 1, '/var/folders/mk/29j0p0jx075gv3v3bml6mtcr0000gn/T/joblib_memmapping_folder_9509_c4e39186c91448d2852ab5ff779dd85f_8504ae4ec8e84e84b1e8189287d95bc2': 1, '/var/folders/mk/29j0p0jx075gv3v3bml6mtcr0000gn/T/joblib_memmapping_folder_9509_f20941efc77748ee8c7a686b82661f08_bd2015dd5d6e47ddb91a0dc4136fc9ff': 1, '/var/folders/mk/29j0p0jx075gv3v3bml6mtcr0000gn/T/joblib_memmapping_folder_9509_ac85fc84463f4eb3956d0ef937a73d2a_6efc220b9b8543fca884a7747729b592': 1, '/var/folders/mk/29j0p0jx075gv3v3bml6mtcr0000gn/T/joblib_memmapping_folder_9509_9f48481525954e4caf33bcd690d9032e_5d8f9e1604ab4b09a0748f7e9f91792b': 1, '/var/folders/mk/29j0p0jx075gv3v3bml6mtcr0000gn/T/joblib_memmapping_folder_9509_050e9b7789a840e58c0bd09056fb5899_64c906b9e0424402a046a3ab2565d577': 1, '/var/folders/mk/29j0p0jx075gv3v3bml6mtcr0000gn/T/joblib_memmapping_folder_9509_97bb9721aa7d408f9e606af6dc8343ed_6d4a0082783942cfafec46d0302ca898': 1, '/var/folders/mk/29j0p0jx075gv3v3bml6mtcr0000gn/T/joblib_memmapping_folder_9509_1357d1c4182c4848a73fc892f3bb3f5c_f71f699f209947cf9229bab3ef7024e1': 1, '/var/folders/mk/29j0p0jx075gv3v3bml6mtcr0000gn/T/joblib_memmapping_folder_9509_683c50499c804b8c97c95dbd881bc9b7_923d5ebb3e67451fab38310c93bec848': 1, '/var/folders/mk/29j0p0jx075gv3v3bml6mtcr0000gn/T/joblib_memmapping_folder_9509_87cd7394787d4f14bd96591204861a48_e04d32ed6f594df5a50d426b73f6321a': 1, '/var/folders/mk/29j0p0jx075gv3v3bml6mtcr0000gn/T/joblib_memmapping_folder_9509_45c968c2617b4689ac301944992c8a48_203a7583b1fc41d8b0ae36661c2a174e': 1, '/var/folders/mk/29j0p0jx075gv3v3bml6mtcr0000gn/T/joblib_memmapping_folder_9509_4dc61b23a94a44c181d1eb1d7a3aac83_f3ddfd75c63a4f18a06d720d6fdfe826': 1, '/var/folders/mk/29j0p0jx075gv3v3bml6mtcr0000gn/T/joblib_memmapping_folder_9509_62cb3b58035e49b8b9b1df126ee062b5_4159e49a744048e18d26791889926234': 1, '/var/folders/mk/29j0p0jx075gv3v3bml6mtcr0000gn/T/joblib_memmapping_folder_9509_6da7f1caced3424d9d7a3c21529b7061_4870a312e82743c1b93b1c9f2ab3eb10': 1, '/var/folders/mk/29j0p0jx075gv3v3bml6mtcr0000gn/T/joblib_memmapping_folder_9509_5533ac3ddefa44f88647f0ff2819b7ae_43b71e634c974ae5aceda9a153075a2d': 1, '/var/folders/mk/29j0p0jx075gv3v3bml6mtcr0000gn/T/joblib_memmapping_folder_9509_6a908b7b7d7b4aba8f77c972a32d8ada_9b201004c8374e5fb01d283bf01adbd6': 1, '/var/folders/mk/29j0p0jx075gv3v3bml6mtcr0000gn/T/joblib_memmapping_folder_9509_3163cb9634904f32a33f0c94a3f827fe_328f4fe0d0c5404ab7cf233e374f4b62': 1, '/var/folders/mk/29j0p0jx075gv3v3bml6mtcr0000gn/T/joblib_memmapping_folder_9509_25665e62737346cf9f5e353c68b07768_7a4afbda0bc54ac08150f282c34e1992': 1, '/var/folders/mk/29j0p0jx075gv3v3bml6mtcr0000gn/T/joblib_memmapping_folder_9509_d2749f57136749cc906859a1da855f32_7b9f5933ce9a4222837237ae3153df70': 1, '/var/folders/mk/29j0p0jx075gv3v3bml6mtcr0000gn/T/joblib_memmapping_folder_9509_ae1fdd7fe3174b9883b6a1e67df70bf0_ea135cc04c8247d7a2be459e1ca2202d': 1, '/var/folders/mk/29j0p0jx075gv3v3bml6mtcr0000gn/T/joblib_memmapping_folder_9509_ddff8a6ff7fd4aea87e187780826f537_fbe507d7a6b94bb39d03be338dd0dd22': 1, '/var/folders/mk/29j0p0jx075gv3v3bml6mtcr0000gn/T/joblib_memmapping_folder_9509_48e49264eab148b88afcb3fbbb9711bc_feb18c1e05284d29a36d380822a05962': 1, '/var/folders/mk/29j0p0jx075gv3v3bml6mtcr0000gn/T/joblib_memmapping_folder_9509_c27d1fdd8c82401ea1098b05819f2776_85add23c48a645e3906dff9e70208dd2': 1, '/var/folders/mk/29j0p0jx075gv3v3bml6mtcr0000gn/T/joblib_memmapping_folder_9509_c6ef360ddca7461eab8d90bd86d524f3_e7779a9f880f4649a1756ad07eb213a6': 1, '/var/folders/mk/29j0p0jx075gv3v3bml6mtcr0000gn/T/joblib_memmapping_folder_9509_af5d6ca910624870b4b8a42be99b6932_039ecae621754b9a958abe6c80f21b11': 1, '/var/folders/mk/29j0p0jx075gv3v3bml6mtcr0000gn/T/joblib_memmapping_folder_9509_85f7a64c7a6249ef99da47e3f574bd38_99f451b90e7a4088bde9b676f39cb583': 1, '/var/folders/mk/29j0p0jx075gv3v3bml6mtcr0000gn/T/joblib_memmapping_folder_9509_5e743fcb142043f6a2351b25c9a73eeb_d815b5657a294f448ee91e748cbf65d1': 1}
+  warnings.warn(
+.venv_ml/lib/python3.14/site-packages/joblib/externals/loky/backend/resource_tracker.py:468: UserWarning: resource_tracker: /var/folders/mk/29j0p0jx075gv3v3bml6mtcr0000gn/T/joblib_memmapping_folder_9509_5e743fcb142043f6a2351b25c9a73eeb_34b518c3a809428a899228dbf58c8dcc: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn('resource_tracker: %s: %r' % (name, e))
+.venv_ml/lib/python3.14/site-packages/joblib/externals/loky/backend/resource_tracker.py:468: UserWarning: resource_tracker: /var/folders/mk/29j0p0jx075gv3v3bml6mtcr0000gn/T/joblib_memmapping_folder_9509_c4e39186c91448d2852ab5ff779dd85f_8504ae4ec8e84e84b1e8189287d95bc2: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn('resource_tracker: %s: %r' % (name, e))
+.venv_ml/lib/python3.14/site-packages/joblib/externals/loky/backend/resource_tracker.py:468: UserWarning: resource_tracker: /var/folders/mk/29j0p0jx075gv3v3bml6mtcr0000gn/T/joblib_memmapping_folder_9509_f20941efc77748ee8c7a686b82661f08_bd2015dd5d6e47ddb91a0dc4136fc9ff: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn('resource_tracker: %s: %r' % (name, e))
+.venv_ml/lib/python3.14/site-packages/joblib/externals/loky/backend/resource_tracker.py:468: UserWarning: resource_tracker: /var/folders/mk/29j0p0jx075gv3v3bml6mtcr0000gn/T/joblib_memmapping_folder_9509_ac85fc84463f4eb3956d0ef937a73d2a_6efc220b9b8543fca884a7747729b592: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn('resource_tracker: %s: %r' % (name, e))
+.venv_ml/lib/python3.14/site-packages/joblib/externals/loky/backend/resource_tracker.py:468: UserWarning: resource_tracker: /var/folders/mk/29j0p0jx075gv3v3bml6mtcr0000gn/T/joblib_memmapping_folder_9509_9f48481525954e4caf33bcd690d9032e_5d8f9e1604ab4b09a0748f7e9f91792b: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn('resource_tracker: %s: %r' % (name, e))
+.venv_ml/lib/python3.14/site-packages/joblib/externals/loky/backend/resource_tracker.py:468: UserWarning: resource_tracker: /var/folders/mk/29j0p0jx075gv3v3bml6mtcr0000gn/T/joblib_memmapping_folder_9509_050e9b7789a840e58c0bd09056fb5899_64c906b9e0424402a046a3ab2565d577: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn('resource_tracker: %s: %r' % (name, e))
+.venv_ml/lib/python3.14/site-packages/joblib/externals/loky/backend/resource_tracker.py:468: UserWarning: resource_tracker: /var/folders/mk/29j0p0jx075gv3v3bml6mtcr0000gn/T/joblib_memmapping_folder_9509_97bb9721aa7d408f9e606af6dc8343ed_6d4a0082783942cfafec46d0302ca898: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn('resource_tracker: %s: %r' % (name, e))
+.venv_ml/lib/python3.14/site-packages/joblib/externals/loky/backend/resource_tracker.py:468: UserWarning: resource_tracker: /var/folders/mk/29j0p0jx075gv3v3bml6mtcr0000gn/T/joblib_memmapping_folder_9509_1357d1c4182c4848a73fc892f3bb3f5c_f71f699f209947cf9229bab3ef7024e1: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn('resource_tracker: %s: %r' % (name, e))
+.venv_ml/lib/python3.14/site-packages/joblib/externals/loky/backend/resource_tracker.py:468: UserWarning: resource_tracker: /var/folders/mk/29j0p0jx075gv3v3bml6mtcr0000gn/T/joblib_memmapping_folder_9509_683c50499c804b8c97c95dbd881bc9b7_923d5ebb3e67451fab38310c93bec848: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn('resource_tracker: %s: %r' % (name, e))
+.venv_ml/lib/python3.14/site-packages/joblib/externals/loky/backend/resource_tracker.py:468: UserWarning: resource_tracker: /var/folders/mk/29j0p0jx075gv3v3bml6mtcr0000gn/T/joblib_memmapping_folder_9509_87cd7394787d4f14bd96591204861a48_e04d32ed6f594df5a50d426b73f6321a: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn('resource_tracker: %s: %r' % (name, e))
+.venv_ml/lib/python3.14/site-packages/joblib/externals/loky/backend/resource_tracker.py:468: UserWarning: resource_tracker: /var/folders/mk/29j0p0jx075gv3v3bml6mtcr0000gn/T/joblib_memmapping_folder_9509_45c968c2617b4689ac301944992c8a48_203a7583b1fc41d8b0ae36661c2a174e: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn('resource_tracker: %s: %r' % (name, e))
+.venv_ml/lib/python3.14/site-packages/joblib/externals/loky/backend/resource_tracker.py:468: UserWarning: resource_tracker: /var/folders/mk/29j0p0jx075gv3v3bml6mtcr0000gn/T/joblib_memmapping_folder_9509_4dc61b23a94a44c181d1eb1d7a3aac83_f3ddfd75c63a4f18a06d720d6fdfe826: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn('resource_tracker: %s: %r' % (name, e))
+.venv_ml/lib/python3.14/site-packages/joblib/externals/loky/backend/resource_tracker.py:468: UserWarning: resource_tracker: /var/folders/mk/29j0p0jx075gv3v3bml6mtcr0000gn/T/joblib_memmapping_folder_9509_62cb3b58035e49b8b9b1df126ee062b5_4159e49a744048e18d26791889926234: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn('resource_tracker: %s: %r' % (name, e))
+.venv_ml/lib/python3.14/site-packages/joblib/externals/loky/backend/resource_tracker.py:468: UserWarning: resource_tracker: /var/folders/mk/29j0p0jx075gv3v3bml6mtcr0000gn/T/joblib_memmapping_folder_9509_6da7f1caced3424d9d7a3c21529b7061_4870a312e82743c1b93b1c9f2ab3eb10: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn('resource_tracker: %s: %r' % (name, e))
+.venv_ml/lib/python3.14/site-packages/joblib/externals/loky/backend/resource_tracker.py:468: UserWarning: resource_tracker: /var/folders/mk/29j0p0jx075gv3v3bml6mtcr0000gn/T/joblib_memmapping_folder_9509_5533ac3ddefa44f88647f0ff2819b7ae_43b71e634c974ae5aceda9a153075a2d: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn('resource_tracker: %s: %r' % (name, e))
+.venv_ml/lib/python3.14/site-packages/joblib/externals/loky/backend/resource_tracker.py:468: UserWarning: resource_tracker: /var/folders/mk/29j0p0jx075gv3v3bml6mtcr0000gn/T/joblib_memmapping_folder_9509_6a908b7b7d7b4aba8f77c972a32d8ada_9b201004c8374e5fb01d283bf01adbd6: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn('resource_tracker: %s: %r' % (name, e))
+.venv_ml/lib/python3.14/site-packages/joblib/externals/loky/backend/resource_tracker.py:468: UserWarning: resource_tracker: /var/folders/mk/29j0p0jx075gv3v3bml6mtcr0000gn/T/joblib_memmapping_folder_9509_3163cb9634904f32a33f0c94a3f827fe_328f4fe0d0c5404ab7cf233e374f4b62: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn('resource_tracker: %s: %r' % (name, e))
+.venv_ml/lib/python3.14/site-packages/joblib/externals/loky/backend/resource_tracker.py:468: UserWarning: resource_tracker: /var/folders/mk/29j0p0jx075gv3v3bml6mtcr0000gn/T/joblib_memmapping_folder_9509_25665e62737346cf9f5e353c68b07768_7a4afbda0bc54ac08150f282c34e1992: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn('resource_tracker: %s: %r' % (name, e))
+.venv_ml/lib/python3.14/site-packages/joblib/externals/loky/backend/resource_tracker.py:468: UserWarning: resource_tracker: /var/folders/mk/29j0p0jx075gv3v3bml6mtcr0000gn/T/joblib_memmapping_folder_9509_d2749f57136749cc906859a1da855f32_7b9f5933ce9a4222837237ae3153df70: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn('resource_tracker: %s: %r' % (name, e))
+.venv_ml/lib/python3.14/site-packages/joblib/externals/loky/backend/resource_tracker.py:468: UserWarning: resource_tracker: /var/folders/mk/29j0p0jx075gv3v3bml6mtcr0000gn/T/joblib_memmapping_folder_9509_ae1fdd7fe3174b9883b6a1e67df70bf0_ea135cc04c8247d7a2be459e1ca2202d: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn('resource_tracker: %s: %r' % (name, e))
+.venv_ml/lib/python3.14/site-packages/joblib/externals/loky/backend/resource_tracker.py:468: UserWarning: resource_tracker: /var/folders/mk/29j0p0jx075gv3v3bml6mtcr0000gn/T/joblib_memmapping_folder_9509_ddff8a6ff7fd4aea87e187780826f537_fbe507d7a6b94bb39d03be338dd0dd22: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn('resource_tracker: %s: %r' % (name, e))
+.venv_ml/lib/python3.14/site-packages/joblib/externals/loky/backend/resource_tracker.py:468: UserWarning: resource_tracker: /var/folders/mk/29j0p0jx075gv3v3bml6mtcr0000gn/T/joblib_memmapping_folder_9509_48e49264eab148b88afcb3fbbb9711bc_feb18c1e05284d29a36d380822a05962: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn('resource_tracker: %s: %r' % (name, e))
+.venv_ml/lib/python3.14/site-packages/joblib/externals/loky/backend/resource_tracker.py:468: UserWarning: resource_tracker: /var/folders/mk/29j0p0jx075gv3v3bml6mtcr0000gn/T/joblib_memmapping_folder_9509_c27d1fdd8c82401ea1098b05819f2776_85add23c48a645e3906dff9e70208dd2: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn('resource_tracker: %s: %r' % (name, e))
+.venv_ml/lib/python3.14/site-packages/joblib/externals/loky/backend/resource_tracker.py:468: UserWarning: resource_tracker: /var/folders/mk/29j0p0jx075gv3v3bml6mtcr0000gn/T/joblib_memmapping_folder_9509_c6ef360ddca7461eab8d90bd86d524f3_e7779a9f880f4649a1756ad07eb213a6: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn('resource_tracker: %s: %r' % (name, e))
+.venv_ml/lib/python3.14/site-packages/joblib/externals/loky/backend/resource_tracker.py:468: UserWarning: resource_tracker: /var/folders/mk/29j0p0jx075gv3v3bml6mtcr0000gn/T/joblib_memmapping_folder_9509_af5d6ca910624870b4b8a42be99b6932_039ecae621754b9a958abe6c80f21b11: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn('resource_tracker: %s: %r' % (name, e))
+.venv_ml/lib/python3.14/site-packages/joblib/externals/loky/backend/resource_tracker.py:468: UserWarning: resource_tracker: /var/folders/mk/29j0p0jx075gv3v3bml6mtcr0000gn/T/joblib_memmapping_folder_9509_85f7a64c7a6249ef99da47e3f574bd38_99f451b90e7a4088bde9b676f39cb583: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn('resource_tracker: %s: %r' % (name, e))
+2026-11-28 06:21:57,296 | INFO | skip brfss_diabetes n=40 enriched (exists)
+2026-11-28 06:21:57,297 | INFO | skip brfss_diabetes n=80 enriched (exists)
+2026-11-28 06:21:57,297 | INFO | skip brfss_diabetes n=160 enriched (exists)
+2026-11-28 06:21:57,297 | INFO | skip brfss_diabetes n=320 enriched (exists)
+2026-11-28 06:21:57,297 | INFO | skip ist_death_14d n=40 enriched (exists)
+2026-11-28 06:21:57,297 | INFO | skip ist_death_14d n=80 enriched (exists)
+2026-11-28 06:21:57,297 | INFO | skip ist_death_14d n=160 enriched (exists)
+2026-11-28 06:21:57,297 | INFO | skip ist_death_14d n=320 enriched (exists)
+2026-11-28 06:21:57,297 | INFO | skip ist_death_6mo n=40 enriched (exists)
+2026-11-28 06:21:57,297 | INFO | skip ist_death_6mo n=80 enriched (exists)
+2026-11-28 06:21:57,297 | INFO | skip ist_death_6mo n=160 enriched (exists)
+2026-11-28 06:21:57,297 | INFO | skip ist_death_6mo n=320 enriched (exists)
+2026-11-28 06:21:57,297 | INFO | skip nhanes_ckd n=40 enriched (exists)
+2026-11-28 06:21:57,297 | INFO | skip nhanes_ckd n=80 enriched (exists)
+2026-11-28 06:21:57,297 | INFO | skip nhanes_ckd n=160 enriched (exists)
+2026-11-28 06:21:57,297 | INFO | skip nhanes_ckd n=320 enriched (exists)
+2026-11-28 06:21:57,297 | INFO | skip nhanes_hypertension n=40 enriched (exists)
+2026-11-28 06:21:57,297 | INFO | skip nhanes_hypertension n=80 enriched (exists)
+2026-11-28 06:21:57,297 | INFO | skip nhanes_hypertension n=160 enriched (exists)
+2026-11-28 06:21:57,298 | INFO | skip nhanes_hypertension n=320 enriched (exists)
+2026-11-28 06:21:57,298 | INFO | skip readmission_30d n=40 enriched (exists)
+2026-11-28 06:21:57,298 | INFO | skip readmission_30d n=80 enriched (exists)
+2026-11-28 06:21:57,298 | INFO | skip readmission_30d n=160 enriched (exists)
+2026-11-28 06:21:57,298 | INFO | skip readmission_30d n=320 enriched (exists)
+2026-11-28 06:21:57,298 | INFO | skip support2_hospital_death n=40 enriched (exists)
+2026-11-28 06:21:57,328 | INFO | support2_hospital_death n=80 enriched: test 1821 (prev 0.259), pool 5463, R = 30 disjoint draws, TabPFN False
+2026-11-28 06:23:04,147 | INFO | done support2_hospital_death n=80 enriched in 67 s
+2026-11-28 06:23:04,173 | INFO | support2_hospital_death n=160 enriched: test 1821 (prev 0.259), pool 5463, R = 29 disjoint draws, TabPFN False
+2026-11-28 06:24:01,935 | INFO | done support2_hospital_death n=160 enriched in 58 s
+2026-11-28 06:24:01,954 | INFO | support2_hospital_death n=320 enriched: test 1821 (prev 0.259), pool 5463, R = 14 disjoint draws, TabPFN False
+2026-11-28 06:24:30,962 | INFO | done support2_hospital_death n=320 enriched in 29 s
+2026-11-28 06:24:30,999 | INFO | gusto_death_30d n=40 enriched: test 6000 (prev 0.070), pool 26664, R = 30 disjoint draws, TabPFN False
+2026-11-28 06:25:29,275 | INFO | done gusto_death_30d n=40 enriched in 58 s
+2026-11-28 06:25:29,316 | INFO | gusto_death_30d n=80 enriched: test 6000 (prev 0.070), pool 26664, R = 30 disjoint draws, TabPFN False
+2026-11-28 06:26:22,760 | INFO | done gusto_death_30d n=80 enriched in 53 s
+2026-11-28 06:26:22,802 | INFO | gusto_death_30d n=160 enriched: test 6000 (prev 0.070), pool 26664, R = 30 disjoint draws, TabPFN False
+2026-11-28 06:27:36,508 | INFO | done gusto_death_30d n=160 enriched in 74 s
+2026-11-28 06:27:36,557 | INFO | gusto_death_30d n=320 enriched: test 6000 (prev 0.070), pool 26664, R = 19 disjoint draws, TabPFN False
+2026-11-28 06:28:16,600 | INFO | done gusto_death_30d n=320 enriched in 40 s
+2026-11-28 06:28:16,620 | INFO | nhanes_diabetes_2011_14 n=40 enriched: test 2103 (prev 0.166), pool 6309, R = 30 disjoint draws, TabPFN False
+2026-11-28 06:29:19,269 | INFO | done nhanes_diabetes_2011_14 n=40 enriched in 63 s
+2026-11-28 06:29:19,292 | INFO | nhanes_diabetes_2011_14 n=80 enriched: test 2103 (prev 0.166), pool 6309, R = 30 disjoint draws, TabPFN False
+2026-11-28 06:30:16,807 | INFO | done nhanes_diabetes_2011_14 n=80 enriched in 58 s
+2026-11-28 06:30:16,825 | INFO | nhanes_diabetes_2011_14 n=160 enriched: test 2103 (prev 0.166), pool 6309, R = 21 disjoint draws, TabPFN False
+2026-11-28 06:30:57,278 | INFO | done nhanes_diabetes_2011_14 n=160 enriched in 40 s
+2026-11-28 06:30:57,299 | INFO | nhanes_diabetes_2011_14 n=320 enriched: test 2103 (prev 0.166), pool 6309, R = 10 disjoint draws, TabPFN False
+2026-11-28 06:31:24,116 | INFO | done nhanes_diabetes_2011_14 n=320 enriched in 27 s
+2026-11-28 06:31:24,147 | INFO | physionet2012_death n=40 enriched: test 1599 (prev 0.140), pool 4800, R = 30 disjoint draws, TabPFN False
+2026-11-28 06:32:54,591 | INFO | done physionet2012_death n=40 enriched in 90 s
+2026-11-28 06:32:54,631 | INFO | physionet2012_death n=80 enriched: test 1599 (prev 0.140), pool 4800, R = 28 disjoint draws, TabPFN False
+2026-11-28 06:34:21,019 | INFO | done physionet2012_death n=80 enriched in 86 s
+2026-11-28 06:34:21,073 | INFO | physionet2012_death n=160 enriched: test 1599 (prev 0.140), pool 4800, R = 14 disjoint draws, TabPFN False
+2026-11-28 06:35:03,907 | INFO | done physionet2012_death n=160 enriched in 43 s
+2026-11-28 06:35:03,935 | INFO | physionet2012_death n=320 enriched: test 1599 (prev 0.140), pool 4800, R = 7 disjoint draws, TabPFN False
+2026-11-28 06:35:27,260 | INFO | done physionet2012_death n=320 enriched in 23 s

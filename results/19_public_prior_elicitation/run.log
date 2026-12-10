@@ -1,0 +1,1054 @@
+2026-10-20 08:19:13,986 | INFO | brfss_diabetes: 20 prompts, 21 variables, first prompt 3113 characters
+2026-10-20 08:19:14,002 | INFO | ist_death_14d: 20 prompts, 24 variables, first prompt 3005 characters
+2026-10-20 08:19:14,018 | INFO | ist_death_6mo: 20 prompts, 24 variables, first prompt 3007 characters
+2026-10-20 08:19:14,034 | INFO | nhanes_ckd: 20 prompts, 23 variables, first prompt 3291 characters
+2026-10-20 08:19:14,048 | INFO | nhanes_hypertension: 20 prompts, 19 variables, first prompt 2877 characters
+2026-10-20 08:19:14,065 | INFO | readmission_30d: 20 prompts, 25 variables, first prompt 3402 characters
+2026-10-20 08:19:14,083 | INFO | support2_hospital_death: 20 prompts, 26 variables, first prompt 3583 characters
+2026-10-20 08:19:14,105 | INFO | Answers parsed per model:
+model
+mock_a    6
+mock_b    6
+2026-10-20 08:19:14,107 | INFO | Pooled prior table:
+            variable  or_pooled  log_or_sd  share_higher  share_lower  p_nonnull  between_model_sd_of_log_or
+                 Age      0.977      0.408         0.500        0.500        0.5                       0.037
+       AnyHealthcare      1.040      0.477         0.500        0.500        0.5                       0.166
+                 BMI      1.010      0.322         0.500        0.500        0.5                       0.043
+           CholCheck      1.068      0.351         0.667        0.333        0.5                       0.127
+            DiffWalk      1.162      0.431         0.750        0.250        0.5                       0.182
+           Education      1.049      0.401         0.667        0.333        0.5                       0.140
+              Fruits      1.006      0.352         0.417        0.583        0.5                       0.045
+             GenHlth      1.132      0.403         0.667        0.333        0.5                       0.008
+HeartDiseaseorAttack      0.942      0.418         0.333        0.667        0.5                       0.025
+              HighBP      1.132      0.406         0.667        0.333        0.5                       0.095
+            HighChol      0.850      0.394         0.333        0.667        0.5                       0.131
+   HvyAlcoholConsump      0.887      0.362         0.333        0.667        0.5                       0.051
+              Income      1.001      0.359         0.417        0.583        0.5                       0.006
+            MentHlth      0.954      0.354         0.333        0.667        0.5                       0.011
+         NoDocbcCost      1.017      0.342         0.500        0.500        0.5                       0.006
+        PhysActivity      0.902      0.350         0.250        0.750        0.5                       0.034
+            PhysHlth      0.769      0.414         0.167        0.833        0.5                       0.079
+              Smoker      1.183      0.421         0.667        0.333        0.5                       0.160
+              Stroke      0.988      0.435         0.583        0.417        0.5                       0.030
+             Veggies      1.095      0.444         0.500        0.500        0.5                       0.062
+            sex_male      1.010      0.368         0.500        0.500        0.5                       0.056
+2026-10-20 08:19:14,126 | INFO | Answers parsed per model:
+model
+mock_a    6
+mock_b    6
+2026-10-20 08:19:14,128 | INFO | Pooled prior table:
+                  variable  or_pooled  log_or_sd  share_higher  share_lower  p_nonnull  between_model_sd_of_log_or
+                       age      1.045      0.379         0.333        0.667        0.5                       0.089
+     aspirin_within_3_days      1.075      0.363         0.500        0.500        0.5                       0.002
+       atrial_fibrillation      1.044      0.396         0.500        0.500        0.5                       0.146
+brainstem_cerebellar_signs      0.993      0.380         0.417        0.583        0.5                       0.032
+   ct_before_randomisation      1.172      0.382         0.667        0.333        0.5                       0.014
+          deficit_arm_hand      1.158      0.439         0.583        0.417        0.5                       0.071
+              deficit_face      0.910      0.479         0.417        0.583        0.5                       0.124
+          deficit_leg_foot      0.921      0.402         0.250        0.750        0.5                       0.044
+               delay_hours      1.111      0.398         0.667        0.333        0.5                       0.060
+                    drowsy      1.050      0.422         0.583        0.417        0.5                       0.103
+                 dysphasia      0.958      0.389         0.417        0.583        0.5                       0.045
+                hemianopia      0.975      0.401         0.500        0.500        0.5                       0.087
+        heparin_within_24h      1.081      0.310         0.750        0.250        0.5                       0.073
+     infarct_visible_on_ct      1.052      0.524         0.750        0.250        0.5                       0.101
+             other_deficit      0.970      0.348         0.417        0.583        0.5                       0.000
+                  sex_male      0.912      0.419         0.417        0.583        0.5                       0.008
+              subtype_lacs      0.969      0.372         0.500        0.500        0.5                       0.151
+              subtype_pacs      1.132      0.389         0.583        0.417        0.5                       0.037
+              subtype_pocs      1.031      0.472         0.500        0.500        0.5                       0.197
+              subtype_tacs      0.945      0.410         0.667        0.333        0.5                       0.198
+        symptoms_on_waking      0.963      0.385         0.417        0.583        0.5                       0.110
+               systolic_bp      0.980      0.346         0.500        0.500        0.5                       0.078
+               unconscious      1.065      0.314         0.583        0.417        0.5                       0.009
+     visuospatial_disorder      0.967      0.371         0.333        0.667        0.5                       0.101
+2026-10-20 08:19:14,147 | INFO | Answers parsed per model:
+model
+mock_a    6
+mock_b    6
+2026-10-20 08:19:14,149 | INFO | Pooled prior table:
+                  variable  or_pooled  log_or_sd  share_higher  share_lower  p_nonnull  between_model_sd_of_log_or
+                       age      1.045      0.379         0.333        0.667        0.5                       0.089
+     aspirin_within_3_days      1.075      0.363         0.500        0.500        0.5                       0.002
+       atrial_fibrillation      1.044      0.396         0.500        0.500        0.5                       0.146
+brainstem_cerebellar_signs      0.993      0.380         0.417        0.583        0.5                       0.032
+   ct_before_randomisation      1.172      0.382         0.667        0.333        0.5                       0.014
+          deficit_arm_hand      1.158      0.439         0.583        0.417        0.5                       0.071
+              deficit_face      0.910      0.479         0.417        0.583        0.5                       0.124
+          deficit_leg_foot      0.921      0.402         0.250        0.750        0.5                       0.044
+               delay_hours      1.111      0.398         0.667        0.333        0.5                       0.060
+                    drowsy      1.050      0.422         0.583        0.417        0.5                       0.103
+                 dysphasia      0.958      0.389         0.417        0.583        0.5                       0.045
+                hemianopia      0.975      0.401         0.500        0.500        0.5                       0.087
+        heparin_within_24h      1.081      0.310         0.750        0.250        0.5                       0.073
+     infarct_visible_on_ct      1.052      0.524         0.750        0.250        0.5                       0.101
+             other_deficit      0.970      0.348         0.417        0.583        0.5                       0.000
+                  sex_male      0.912      0.419         0.417        0.583        0.5                       0.008
+              subtype_lacs      0.969      0.372         0.500        0.500        0.5                       0.151
+              subtype_pacs      1.132      0.389         0.583        0.417        0.5                       0.037
+              subtype_pocs      1.031      0.472         0.500        0.500        0.5                       0.197
+              subtype_tacs      0.945      0.410         0.667        0.333        0.5                       0.198
+        symptoms_on_waking      0.963      0.385         0.417        0.583        0.5                       0.110
+               systolic_bp      0.980      0.346         0.500        0.500        0.5                       0.078
+               unconscious      1.065      0.314         0.583        0.417        0.5                       0.009
+     visuospatial_disorder      0.967      0.371         0.333        0.667        0.5                       0.101
+2026-10-20 08:19:14,170 | INFO | Answers parsed per model:
+model
+mock_a    6
+mock_b    6
+2026-10-20 08:19:14,171 | INFO | Pooled prior table:
+             variable  or_pooled  log_or_sd  share_higher  share_lower  p_nonnull  between_model_sd_of_log_or
+                  age      1.081      0.360         0.583        0.417        0.5                       0.082
+                  bmi      0.971      0.425         0.250        0.750        0.5                       0.142
+        bp_medication      0.954      0.430         0.333        0.667        0.5                       0.105
+     coronary_disease      0.992      0.369         0.500        0.500        0.5                       0.013
+       current_smoker      0.999      0.430         0.583        0.417        0.5                       0.027
+        diabetes_told      1.113      0.458         0.500        0.500        0.5                       0.163
+         diastolic_bp      0.957      0.457         0.500        0.500        0.5                       0.115
+      education_level      1.020      0.354         0.583        0.417        0.5                       0.004
+          ever_smoked      1.010      0.346         0.500        0.500        0.5                       0.066
+                hba1c      0.884      0.318         0.250        0.750        0.5                       0.070
+      hdl_cholesterol      1.028      0.348         0.583        0.417        0.5                       0.029
+         heart_attack      0.951      0.363         0.500        0.500        0.5                       0.099
+        heart_failure      1.043      0.487         0.750        0.250        0.5                       0.060
+ income_poverty_ratio      1.142      0.393         0.667        0.333        0.5                       0.037
+     potassium_intake      0.972      0.457         0.417        0.583        0.5                       0.004
+recreational_activity      1.109      0.328         0.750        0.250        0.5                       0.044
+             sex_male      0.893      0.438         0.417        0.583        0.5                       0.055
+        sodium_intake      1.172      0.405         0.667        0.333        0.5                       0.041
+               stroke      1.006      0.395         0.500        0.500        0.5                       0.188
+          systolic_bp      1.107      0.365         0.583        0.417        0.5                       0.039
+         told_high_bp      1.026      0.344         0.417        0.583        0.5                       0.048
+    total_cholesterol      0.952      0.381         0.417        0.583        0.5                       0.027
+                waist      0.985      0.433         0.417        0.583        0.5                       0.024
+2026-10-20 08:19:14,190 | INFO | Answers parsed per model:
+model
+mock_a    6
+mock_b    6
+2026-10-20 08:19:14,192 | INFO | Pooled prior table:
+             variable  or_pooled  log_or_sd  share_higher  share_lower  p_nonnull  between_model_sd_of_log_or
+                  age      0.959      0.472         0.417        0.583        0.5                       0.055
+                  bmi      0.971      0.347         0.333        0.667        0.5                       0.057
+     coronary_disease      1.049      0.479         0.583        0.417        0.5                       0.025
+       current_smoker      0.882      0.395         0.250        0.750        0.5                       0.034
+        diabetes_told      1.180      0.459         0.583        0.417        0.5                       0.010
+      education_level      1.005      0.399         0.583        0.417        0.5                       0.174
+          ever_smoked      1.197      0.390         0.667        0.333        0.5                       0.084
+                hba1c      1.106      0.373         0.667        0.333        0.5                       0.075
+      hdl_cholesterol      0.970      0.406         0.250        0.750        0.5                       0.056
+         heart_attack      1.190      0.343         0.750        0.250        0.5                       0.021
+        heart_failure      0.942      0.386         0.500        0.500        0.5                       0.021
+ income_poverty_ratio      1.002      0.408         0.583        0.417        0.5                       0.098
+     potassium_intake      1.046      0.364         0.500        0.500        0.5                       0.067
+recreational_activity      1.013      0.335         0.417        0.583        0.5                       0.019
+             sex_male      0.975      0.446         0.500        0.500        0.5                       0.152
+        sodium_intake      0.887      0.414         0.500        0.500        0.5                       0.128
+               stroke      0.976      0.418         0.583        0.417        0.5                       0.097
+    total_cholesterol      0.971      0.368         0.667        0.333        0.5                       0.047
+                waist      0.887      0.327         0.167        0.833        0.5                       0.020
+2026-10-20 08:19:14,213 | INFO | Answers parsed per model:
+model
+mock_a    6
+mock_b    6
+2026-10-20 08:19:14,215 | INFO | Pooled prior table:
+                    variable  or_pooled  log_or_sd  share_higher  share_lower  p_nonnull  between_model_sd_of_log_or
+          admission_elective      0.931      0.373         0.333        0.667        0.5                       0.117
+         admission_emergency      1.241      0.394         0.667        0.333        0.5                       0.001
+            admission_urgent      0.909      0.382         0.417        0.583        0.5                       0.051
+ admitted_via_emergency_room      0.853      0.382         0.333        0.667        0.5                       0.020
+       admitted_via_referral      1.054      0.375         0.417        0.583        0.5                       0.043
+                         age      1.018      0.411         0.417        0.583        0.5                       0.023
+            days_in_hospital      1.156      0.358         0.667        0.333        0.5                       0.114
+         diabetes_medication      0.967      0.424         0.500        0.500        0.5                       0.022
+           diagnoses_entered      1.298      0.422         0.833        0.167        0.5                       0.154
+             discharged_home      1.240      0.368         0.917        0.083        0.5                       0.018
+      discharged_home_health      1.027      0.398         0.667        0.333        0.5                       0.011
+      discharged_to_facility      1.187      0.351         0.833        0.167        0.5                       0.007
+ emergency_visits_prior_year      0.908      0.406         0.333        0.667        0.5                       0.060
+               hba1c_above_7      1.007      0.382         0.583        0.417        0.5                       0.032
+               hba1c_above_8      0.919      0.429         0.333        0.667        0.5                       0.052
+  inpatient_stays_prior_year      1.044      0.359         0.500        0.500        0.5                       0.005
+           insulin_decreased      0.884      0.418         0.333        0.667        0.5                       0.253
+           insulin_increased      0.994      0.355         0.417        0.583        0.5                       0.038
+              insulin_steady      0.942      0.367         0.417        0.583        0.5                       0.116
+                   lab_tests      0.947      0.369         0.250        0.750        0.5                       0.153
+          medication_changed      0.956      0.370         0.417        0.583        0.5                       0.056
+                 medications      1.071      0.359         0.583        0.417        0.5                       0.004
+outpatient_visits_prior_year      0.932      0.462         0.417        0.583        0.5                       0.056
+                  procedures      0.996      0.419         0.417        0.583        0.5                       0.068
+                    sex_male      1.051      0.423         0.667        0.333        0.5                       0.004
+2026-10-20 08:19:14,235 | INFO | Answers parsed per model:
+model
+mock_a    6
+mock_b    6
+2026-10-20 08:19:14,238 | INFO | Pooled prior table:
+                         variable  or_pooled  log_or_sd  share_higher  share_lower  p_nonnull  between_model_sd_of_log_or
+                              age      1.149      0.396         0.583        0.417        0.5                       0.099
+                          albumin      0.845      0.441         0.333        0.667        0.5                       0.019
+                        bilirubin      0.996      0.351         0.500        0.500        0.5                       0.053
+                              bun      0.920      0.420         0.500        0.500        0.5                       0.201
+                       coma_score      1.031      0.339         0.583        0.417        0.5                       0.024
+                       creatinine      0.807      0.484         0.167        0.833        0.5                       0.030
+                     dx_cirrhosis      1.120      0.344         0.750        0.250        0.5                       0.052
+                  dx_colon_cancer      0.936      0.362         0.500        0.500        0.5                       0.150
+                          dx_coma      0.994      0.438         0.583        0.417        0.5                       0.070
+                          dx_copd      1.136      0.379         0.667        0.333        0.5                       0.181
+                 dx_heart_failure      0.964      0.338         0.333        0.667        0.5                       0.087
+                   dx_lung_cancer      1.149      0.421         0.500        0.500        0.5                       0.035
+ dx_multiorgan_failure_malignancy      1.079      0.359         0.583        0.417        0.5                       0.013
+dx_resp_failure_multiorgan_sepsis      1.192      0.371         0.750        0.250        0.5                       0.065
+                          glucose      1.036      0.387         0.583        0.417        0.5                       0.057
+                       heart_rate      1.097      0.399         0.500        0.500        0.5                       0.038
+                          mean_bp      1.008      0.383         0.583        0.417        0.5                       0.061
+                num_comorbidities      0.999      0.333         0.333        0.667        0.5                       0.068
+                             pafi      1.154      0.429         0.583        0.417        0.5                       0.033
+                               ph      1.018      0.337         0.667        0.333        0.5                       0.016
+                        resp_rate      1.077      0.361         0.583        0.417        0.5                       0.012
+                         sex_male      0.855      0.405         0.333        0.667        0.5                       0.089
+                           sodium      0.979      0.424         0.333        0.667        0.5                       0.111
+                      temperature      0.968      0.436         0.500        0.500        0.5                       0.206
+                     urine_output      0.933      0.410         0.417        0.583        0.5                       0.122
+                              wbc      1.007      0.444         0.417        0.583        0.5                       0.060
+2026-10-20 08:19:47,267 | INFO | brfss_diabetes: 20 prompts, 21 variables, first prompt 3082 characters
+2026-10-20 08:19:47,284 | INFO | ist_death_14d: 20 prompts, 24 variables, first prompt 2991 characters
+2026-10-20 08:19:47,300 | INFO | ist_death_6mo: 20 prompts, 24 variables, first prompt 2993 characters
+2026-10-20 08:19:47,316 | INFO | nhanes_ckd: 20 prompts, 23 variables, first prompt 3283 characters
+2026-10-20 08:19:47,330 | INFO | nhanes_hypertension: 20 prompts, 19 variables, first prompt 2869 characters
+2026-10-20 08:19:47,348 | INFO | readmission_30d: 20 prompts, 25 variables, first prompt 3394 characters
+2026-10-20 08:19:47,366 | INFO | support2_hospital_death: 20 prompts, 26 variables, first prompt 3553 characters
+2026-10-20 10:57:43,384 | INFO | brfss_diabetes / openai/gpt-oss-120b: 0 of 20 prompts already answered
+2026-10-20 10:57:46,299 | INFO | brfss_diabetes / openai/gpt-oss-120b prompt 0 attempt 0: ok, 2115 tokens, stop
+2026-10-20 10:58:50,082 | INFO | brfss_diabetes / openai/gpt-oss-120b prompt 1 attempt 0: ok, 2109 tokens, stop
+2026-10-20 10:59:53,963 | INFO | brfss_diabetes / openai/gpt-oss-120b prompt 2 attempt 0: ok, 2140 tokens, stop
+2026-10-20 11:00:57,728 | INFO | brfss_diabetes / openai/gpt-oss-120b prompt 3 attempt 0: ok, 2094 tokens, stop
+2026-10-20 11:02:01,770 | INFO | brfss_diabetes / openai/gpt-oss-120b prompt 4 attempt 0: ok, 2089 tokens, stop
+2026-10-20 11:03:05,706 | INFO | brfss_diabetes / openai/gpt-oss-120b prompt 5 attempt 0: ok, 2118 tokens, stop
+2026-10-20 11:04:09,730 | INFO | brfss_diabetes / openai/gpt-oss-120b prompt 6 attempt 0: ok, 2089 tokens, stop
+2026-10-20 11:05:13,566 | INFO | brfss_diabetes / openai/gpt-oss-120b prompt 7 attempt 0: ok, 2133 tokens, stop
+2026-10-20 11:06:17,309 | INFO | brfss_diabetes / openai/gpt-oss-120b prompt 8 attempt 0: ok, 2060 tokens, stop
+2026-10-20 11:07:22,896 | INFO | brfss_diabetes / openai/gpt-oss-120b prompt 9 attempt 0: ok, 2935 tokens, stop
+2026-10-20 11:08:26,668 | INFO | brfss_diabetes / openai/gpt-oss-120b prompt 10 attempt 0: ok, 2098 tokens, stop
+2026-10-20 11:09:30,801 | INFO | brfss_diabetes / openai/gpt-oss-120b prompt 11 attempt 0: ok, 2160 tokens, stop
+2026-10-20 11:10:34,557 | INFO | brfss_diabetes / openai/gpt-oss-120b prompt 12 attempt 0: ok, 2088 tokens, stop
+2026-10-20 11:11:38,190 | INFO | brfss_diabetes / openai/gpt-oss-120b prompt 13 attempt 0: ok, 2085 tokens, stop
+2026-10-20 11:12:42,008 | INFO | brfss_diabetes / openai/gpt-oss-120b prompt 14 attempt 0: ok, 2141 tokens, stop
+2026-10-20 11:13:46,946 | INFO | brfss_diabetes / openai/gpt-oss-120b prompt 15 attempt 0: ok, 2145 tokens, stop
+2026-10-20 11:14:50,845 | INFO | brfss_diabetes / openai/gpt-oss-120b prompt 16 attempt 0: ok, 2100 tokens, stop
+2026-10-20 11:15:54,741 | INFO | brfss_diabetes / openai/gpt-oss-120b prompt 17 attempt 0: ok, 2174 tokens, stop
+2026-10-20 11:16:58,846 | INFO | brfss_diabetes / openai/gpt-oss-120b prompt 18 attempt 0: ok, 2095 tokens, stop
+2026-10-20 11:18:03,031 | INFO | brfss_diabetes / openai/gpt-oss-120b prompt 19 attempt 0: ok, 2290 tokens, stop
+2026-10-20 11:18:03,033 | INFO | brfss_diabetes / qwen/qwen3.8-27b: 0 of 20 prompts already answered
+2026-10-20 11:18:08,377 | INFO | brfss_diabetes / qwen/qwen3.8-27b prompt 0 attempt 0: ok, 3009 tokens, stop
+2026-10-20 11:19:09,454 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-20 11:19:34,837 | INFO | brfss_diabetes / qwen/qwen3.8-27b prompt 1 attempt 0: ok, 2933 tokens, stop
+2026-10-20 11:20:35,906 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-20 11:20:56,981 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-20 11:21:42,372 | INFO | brfss_diabetes / qwen/qwen3.8-27b prompt 2 attempt 0: ok, 2933 tokens, stop
+2026-10-20 11:22:43,440 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-20 11:23:04,508 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-20 11:23:45,585 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-10-20 11:24:51,319 | INFO | brfss_diabetes / qwen/qwen3.8-27b prompt 3 attempt 0: ok, 2982 tokens, stop
+2026-10-20 11:25:52,403 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-20 11:26:13,475 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-20 11:26:59,123 | INFO | brfss_diabetes / qwen/qwen3.8-27b prompt 4 attempt 0: ok, 2950 tokens, stop
+2026-10-20 11:28:00,199 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-20 11:28:25,855 | INFO | brfss_diabetes / qwen/qwen3.8-27b prompt 5 attempt 0: ok, 2966 tokens, stop
+2026-10-20 11:29:26,939 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-20 11:29:48,075 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-20 11:30:29,154 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-10-20 11:31:30,229 | INFO | rate limited (qwen/qwen3.8-27b); waiting 80 s
+2026-10-20 11:32:51,303 | INFO | rate limited (qwen/qwen3.8-27b); waiting 100 s
+2026-10-20 11:34:39,367 | INFO | brfss_diabetes / qwen/qwen3.8-27b prompt 6 attempt 0: ok, 2947 tokens, stop
+2026-10-20 11:35:44,980 | INFO | brfss_diabetes / qwen/qwen3.8-27b prompt 7 attempt 0: ok, 2961 tokens, stop
+2026-10-20 11:36:46,056 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-20 11:37:12,275 | INFO | brfss_diabetes / qwen/qwen3.8-27b prompt 8 attempt 0: ok, 2917 tokens, stop
+2026-10-20 11:38:13,354 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-20 11:38:34,427 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-20 11:39:15,510 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-10-20 11:40:21,229 | INFO | brfss_diabetes / qwen/qwen3.8-27b prompt 9 attempt 0: ok, 3003 tokens, stop
+2026-10-20 11:41:22,309 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-20 11:41:43,384 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-20 11:42:24,456 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-10-20 11:43:25,547 | INFO | rate limited (qwen/qwen3.8-27b); waiting 80 s
+2026-10-20 11:44:51,055 | INFO | brfss_diabetes / qwen/qwen3.8-27b prompt 10 attempt 0: ok, 2928 tokens, stop
+2026-10-20 11:45:52,130 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-20 11:46:18,048 | INFO | brfss_diabetes / qwen/qwen3.8-27b prompt 11 attempt 0: ok, 2971 tokens, stop
+2026-10-20 11:47:19,126 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-20 11:47:40,202 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-20 11:48:21,270 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-10-20 11:49:22,360 | INFO | rate limited (qwen/qwen3.8-27b); waiting 80 s
+2026-10-20 11:50:47,774 | INFO | brfss_diabetes / qwen/qwen3.8-27b prompt 12 attempt 0: ok, 2949 tokens, stop
+2026-10-20 11:51:48,859 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-20 11:52:14,386 | INFO | brfss_diabetes / qwen/qwen3.8-27b prompt 13 attempt 0: ok, 2932 tokens, stop
+2026-10-20 11:53:20,011 | INFO | brfss_diabetes / qwen/qwen3.8-27b prompt 14 attempt 0: ok, 2961 tokens, stop
+2026-10-20 11:54:21,078 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-20 11:54:42,143 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-20 11:55:23,222 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-10-20 11:56:24,300 | INFO | rate limited (qwen/qwen3.8-27b); waiting 80 s
+2026-10-20 11:57:45,387 | INFO | rate limited (qwen/qwen3.8-27b); waiting 100 s
+2026-10-20 11:59:30,502 | INFO | brfss_diabetes / qwen/qwen3.8-27b prompt 15 attempt 0: ok, 2900 tokens, stop
+2026-10-20 12:00:31,579 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-20 12:00:57,405 | INFO | brfss_diabetes / qwen/qwen3.8-27b prompt 16 attempt 0: ok, 3006 tokens, stop
+2026-10-20 12:01:58,484 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-20 12:02:19,561 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-20 12:03:05,268 | INFO | brfss_diabetes / qwen/qwen3.8-27b prompt 17 attempt 0: ok, 2916 tokens, stop
+2026-10-20 12:04:06,345 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-20 12:04:27,413 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-20 12:05:08,486 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-10-20 12:06:13,925 | INFO | brfss_diabetes / qwen/qwen3.8-27b prompt 18 attempt 0: ok, 2889 tokens, stop
+2026-10-20 12:07:15,468 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-20 12:07:36,529 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-20 12:08:22,362 | INFO | brfss_diabetes / qwen/qwen3.8-27b prompt 19 attempt 0: ok, 2931 tokens, stop
+2026-10-20 12:08:22,418 | INFO | ist_death_14d / openai/gpt-oss-120b: 0 of 20 prompts already answered
+2026-10-20 12:08:25,486 | INFO | ist_death_14d / openai/gpt-oss-120b prompt 0 attempt 0: ok, 2297 tokens, stop
+2026-10-20 12:09:30,306 | INFO | ist_death_14d / openai/gpt-oss-120b prompt 1 attempt 0: ok, 2298 tokens, stop
+2026-10-20 12:10:34,533 | INFO | ist_death_14d / openai/gpt-oss-120b prompt 2 attempt 0: ok, 2285 tokens, stop
+2026-10-20 12:11:38,739 | INFO | ist_death_14d / openai/gpt-oss-120b prompt 3 attempt 0: ok, 2282 tokens, stop
+2026-10-20 12:12:43,051 | INFO | ist_death_14d / openai/gpt-oss-120b prompt 4 attempt 0: ok, 2295 tokens, stop
+2026-10-20 12:13:47,247 | INFO | ist_death_14d / openai/gpt-oss-120b prompt 5 attempt 0: ok, 2284 tokens, stop
+2026-10-20 12:14:51,427 | INFO | ist_death_14d / openai/gpt-oss-120b prompt 6 attempt 0: ok, 2252 tokens, stop
+2026-10-20 12:15:55,553 | INFO | ist_death_14d / openai/gpt-oss-120b prompt 7 attempt 0: ok, 2244 tokens, stop
+2026-10-20 12:17:00,101 | INFO | ist_death_14d / openai/gpt-oss-120b prompt 8 attempt 0: ok, 2241 tokens, stop
+2026-10-20 12:18:04,274 | INFO | ist_death_14d / openai/gpt-oss-120b prompt 9 attempt 0: ok, 2251 tokens, stop
+2026-10-20 12:19:08,608 | INFO | ist_death_14d / openai/gpt-oss-120b prompt 10 attempt 0: ok, 2323 tokens, stop
+2026-10-20 12:20:13,240 | INFO | ist_death_14d / openai/gpt-oss-120b prompt 11 attempt 0: ok, 2278 tokens, stop
+2026-10-20 12:21:17,499 | INFO | ist_death_14d / openai/gpt-oss-120b prompt 12 attempt 0: ok, 2300 tokens, stop
+2026-10-20 12:22:21,712 | INFO | ist_death_14d / openai/gpt-oss-120b prompt 13 attempt 0: ok, 2301 tokens, stop
+2026-10-20 12:23:25,933 | INFO | ist_death_14d / openai/gpt-oss-120b prompt 14 attempt 0: ok, 2291 tokens, stop
+2026-10-20 12:24:30,236 | INFO | ist_death_14d / openai/gpt-oss-120b prompt 15 attempt 0: ok, 2333 tokens, stop
+2026-10-20 12:25:34,628 | INFO | ist_death_14d / openai/gpt-oss-120b prompt 16 attempt 0: ok, 2305 tokens, stop
+2026-10-20 12:26:38,747 | INFO | ist_death_14d / openai/gpt-oss-120b prompt 17 attempt 0: ok, 2252 tokens, stop
+2026-10-20 12:27:43,060 | INFO | ist_death_14d / openai/gpt-oss-120b prompt 18 attempt 0: ok, 2288 tokens, stop
+2026-10-20 12:28:47,432 | INFO | ist_death_14d / openai/gpt-oss-120b prompt 19 attempt 0: ok, 2362 tokens, stop
+2026-10-20 12:28:47,434 | INFO | ist_death_14d / qwen/qwen3.8-27b: 0 of 20 prompts already answered
+2026-10-20 12:28:52,470 | INFO | ist_death_14d / qwen/qwen3.8-27b prompt 0 attempt 0: ok, 3202 tokens, stop
+2026-10-20 12:29:58,485 | INFO | ist_death_14d / qwen/qwen3.8-27b prompt 1 attempt 0: ok, 3194 tokens, stop
+2026-10-20 12:30:59,559 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-20 12:31:25,641 | INFO | ist_death_14d / qwen/qwen3.8-27b prompt 2 attempt 0: ok, 3180 tokens, stop
+2026-10-20 12:32:26,709 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-20 12:32:47,776 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-20 12:33:28,869 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-10-20 12:34:29,942 | INFO | rate limited (qwen/qwen3.8-27b); waiting 80 s
+2026-10-20 12:35:51,025 | INFO | rate limited (qwen/qwen3.8-27b); waiting 100 s
+2026-10-20 12:37:38,623 | INFO | ist_death_14d / qwen/qwen3.8-27b prompt 3 attempt 0: ok, 3227 tokens, stop
+2026-10-20 12:38:45,490 | INFO | ist_death_14d / qwen/qwen3.8-27b prompt 4 attempt 0: ok, 3137 tokens, stop
+2026-10-20 12:39:46,569 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-20 12:40:07,653 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-20 12:40:48,733 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-10-20 12:41:49,822 | INFO | rate limited (qwen/qwen3.8-27b); waiting 80 s
+2026-10-20 12:43:10,899 | INFO | rate limited (qwen/qwen3.8-27b); waiting 100 s
+2026-10-20 12:44:57,326 | INFO | ist_death_14d / qwen/qwen3.8-27b prompt 5 attempt 0: ok, 3310 tokens, stop
+2026-10-20 12:46:03,552 | INFO | ist_death_14d / qwen/qwen3.8-27b prompt 6 attempt 0: ok, 3198 tokens, stop
+2026-10-20 12:47:04,625 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-20 12:47:25,692 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-20 12:48:06,775 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-10-20 12:49:07,860 | INFO | rate limited (qwen/qwen3.8-27b); waiting 80 s
+2026-10-20 12:50:28,941 | INFO | rate limited (qwen/qwen3.8-27b); waiting 100 s
+2026-10-20 12:52:15,058 | INFO | ist_death_14d / qwen/qwen3.8-27b prompt 7 attempt 0: ok, 3189 tokens, stop
+2026-10-20 12:53:16,135 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-20 12:53:37,211 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-20 12:54:24,083 | INFO | ist_death_14d / qwen/qwen3.8-27b prompt 8 attempt 0: ok, 3222 tokens, stop
+2026-10-20 12:55:25,157 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-20 12:55:46,241 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-20 12:56:27,320 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-10-20 12:57:28,398 | INFO | rate limited (qwen/qwen3.8-27b); waiting 80 s
+2026-10-20 12:58:54,524 | INFO | ist_death_14d / qwen/qwen3.8-27b prompt 9 attempt 0: ok, 3193 tokens, stop
+2026-10-20 12:59:55,589 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-20 13:00:16,662 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-20 13:01:03,241 | INFO | ist_death_14d / qwen/qwen3.8-27b prompt 10 attempt 0: ok, 3288 tokens, stop
+2026-10-20 13:02:09,381 | INFO | ist_death_14d / qwen/qwen3.8-27b prompt 11 attempt 0: ok, 3169 tokens, stop
+2026-10-20 13:03:10,466 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-20 13:03:31,533 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-20 13:04:12,603 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-10-20 13:05:19,036 | INFO | ist_death_14d / qwen/qwen3.8-27b prompt 12 attempt 0: ok, 3250 tokens, stop
+2026-10-20 13:06:20,115 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-20 13:06:41,190 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-20 13:07:22,264 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-10-20 13:08:23,345 | INFO | rate limited (qwen/qwen3.8-27b); waiting 80 s
+2026-10-20 13:09:44,423 | WARNING | daily limit reached for qwen/qwen3.8-27b ({"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01jegjdaxz); rerun later to resume
+2026-10-20 13:09:44,486 | INFO | ist_death_6mo / openai/gpt-oss-120b: 0 of 20 prompts already answered
+2026-10-20 13:09:47,489 | INFO | ist_death_6mo / openai/gpt-oss-120b prompt 0 attempt 0: ok, 2264 tokens, stop
+2026-10-20 13:10:51,719 | INFO | ist_death_6mo / openai/gpt-oss-120b prompt 1 attempt 0: ok, 2312 tokens, stop
+2026-10-20 13:11:56,143 | INFO | ist_death_6mo / openai/gpt-oss-120b prompt 2 attempt 0: ok, 2315 tokens, stop
+2026-10-20 13:13:00,460 | INFO | ist_death_6mo / openai/gpt-oss-120b prompt 3 attempt 0: ok, 2287 tokens, stop
+2026-10-20 13:14:04,857 | INFO | ist_death_6mo / openai/gpt-oss-120b prompt 4 attempt 0: ok, 2249 tokens, stop
+2026-10-20 13:15:08,882 | INFO | ist_death_6mo / openai/gpt-oss-120b prompt 5 attempt 0: ok, 2271 tokens, stop
+2026-10-20 13:16:12,970 | INFO | ist_death_6mo / openai/gpt-oss-120b prompt 6 attempt 0: ok, 2316 tokens, stop
+2026-10-20 13:17:17,579 | INFO | ist_death_6mo / openai/gpt-oss-120b prompt 7 attempt 0: ok, 2279 tokens, stop
+2026-10-20 13:18:21,771 | INFO | ist_death_6mo / openai/gpt-oss-120b prompt 8 attempt 0: ok, 2235 tokens, stop
+2026-10-20 13:19:25,712 | INFO | ist_death_6mo / openai/gpt-oss-120b prompt 9 attempt 0: ok, 2245 tokens, stop
+2026-10-20 13:20:29,992 | INFO | ist_death_6mo / openai/gpt-oss-120b prompt 10 attempt 0: ok, 2347 tokens, stop
+2026-10-20 13:21:34,202 | INFO | ist_death_6mo / openai/gpt-oss-120b prompt 11 attempt 0: ok, 2278 tokens, stop
+2026-10-20 13:22:38,374 | INFO | ist_death_6mo / openai/gpt-oss-120b prompt 12 attempt 0: ok, 2274 tokens, stop
+2026-10-20 13:23:42,725 | INFO | ist_death_6mo / openai/gpt-oss-120b prompt 13 attempt 0: ok, 2311 tokens, stop
+2026-10-20 13:24:47,010 | INFO | ist_death_6mo / openai/gpt-oss-120b prompt 14 attempt 0: ok, 2342 tokens, stop
+2026-10-20 13:25:51,147 | INFO | ist_death_6mo / openai/gpt-oss-120b prompt 15 attempt 0: ok, 2254 tokens, stop
+2026-10-20 13:26:55,456 | INFO | ist_death_6mo / openai/gpt-oss-120b prompt 16 attempt 0: ok, 2263 tokens, stop
+2026-10-20 13:28:01,365 | INFO | ist_death_6mo / openai/gpt-oss-120b prompt 17 attempt 0: ok, 2290 tokens, stop
+2026-10-20 13:29:05,932 | INFO | ist_death_6mo / openai/gpt-oss-120b prompt 18 attempt 0: ok, 2321 tokens, stop
+2026-10-20 13:30:10,447 | INFO | ist_death_6mo / openai/gpt-oss-120b prompt 19 attempt 0: ok, 2306 tokens, stop
+2026-10-20 13:30:10,451 | INFO | ist_death_6mo / qwen/qwen3.8-27b: 0 of 20 prompts already answered
+2026-10-20 13:30:15,872 | INFO | ist_death_6mo / qwen/qwen3.8-27b prompt 0 attempt 0: ok, 3223 tokens, stop
+2026-10-20 13:31:16,944 | WARNING | daily limit reached for qwen/qwen3.8-27b ({"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01jegjdaxz); rerun later to resume
+2026-10-20 13:31:17,011 | INFO | nhanes_ckd / openai/gpt-oss-120b: 0 of 20 prompts already answered
+2026-10-20 13:31:20,210 | INFO | nhanes_ckd / openai/gpt-oss-120b prompt 0 attempt 0: ok, 2250 tokens, stop
+2026-10-20 13:32:24,237 | INFO | nhanes_ckd / openai/gpt-oss-120b prompt 1 attempt 0: ok, 2255 tokens, stop
+2026-10-20 13:33:25,307 | WARNING | daily limit reached for openai/gpt-oss-120b ({"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01jegjd); rerun later to resume
+2026-10-20 13:33:25,343 | INFO | nhanes_hypertension / openai/gpt-oss-120b: 0 of 20 prompts already answered
+2026-10-20 13:33:25,403 | WARNING | daily limit reached for openai/gpt-oss-120b ({"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01jegjd); rerun later to resume
+2026-10-20 13:33:25,421 | INFO | readmission_30d / openai/gpt-oss-120b: 0 of 20 prompts already answered
+2026-10-20 13:33:25,477 | WARNING | daily limit reached for openai/gpt-oss-120b ({"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01jegjd); rerun later to resume
+2026-10-20 13:33:25,510 | INFO | support2_hospital_death / openai/gpt-oss-120b: 0 of 20 prompts already answered
+2026-10-20 13:33:25,563 | WARNING | daily limit reached for openai/gpt-oss-120b ({"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01jegjd); rerun later to resume
+2026-10-20 14:04:00,155 | INFO | brfss_diabetes / openai/gpt-oss-120b: 20 of 20 prompts already answered
+2026-10-20 14:04:00,175 | INFO | ist_death_14d / openai/gpt-oss-120b: 20 of 20 prompts already answered
+2026-10-20 14:04:00,193 | INFO | ist_death_6mo / openai/gpt-oss-120b: 20 of 20 prompts already answered
+2026-10-20 14:04:00,210 | INFO | nhanes_ckd / openai/gpt-oss-120b: 2 of 20 prompts already answered
+2026-10-20 14:04:03,750 | INFO | nhanes_ckd / openai/gpt-oss-120b prompt 2 attempt 0: ok, 2265 tokens, stop
+2026-10-20 14:05:07,846 | INFO | nhanes_ckd / openai/gpt-oss-120b prompt 3 attempt 0: ok, 2235 tokens, stop
+2026-10-20 14:06:08,921 | WARNING | daily limit reached for openai/gpt-oss-120b ({"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01jegjd); rerun later to resume
+2026-10-20 14:06:08,964 | INFO | brfss_diabetes / qwen/qwen3.8-27b: 20 of 20 prompts already answered
+2026-10-20 14:06:08,990 | INFO | ist_death_14d / qwen/qwen3.8-27b: 13 of 20 prompts already answered
+2026-10-20 14:06:14,347 | INFO | ist_death_14d / qwen/qwen3.8-27b prompt 13 attempt 0: ok, 3247 tokens, stop
+2026-10-20 14:07:20,447 | INFO | ist_death_14d / qwen/qwen3.8-27b prompt 14 attempt 0: ok, 3165 tokens, stop
+2026-10-20 14:08:21,521 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-20 14:08:42,591 | WARNING | daily limit reached for qwen/qwen3.8-27b ({"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01jegjdaxz); rerun later to resume
+2026-10-20 23:03:13,281 | INFO | brfss_diabetes / openai/gpt-oss-120b: 20 of 20 prompts already answered
+2026-10-20 23:03:13,299 | INFO | ist_death_14d / openai/gpt-oss-120b: 20 of 20 prompts already answered
+2026-10-20 23:03:13,319 | INFO | ist_death_6mo / openai/gpt-oss-120b: 20 of 20 prompts already answered
+2026-10-20 23:03:13,336 | INFO | nhanes_ckd / openai/gpt-oss-120b: 4 of 20 prompts already answered
+2026-10-20 23:03:16,317 | INFO | nhanes_ckd / openai/gpt-oss-120b prompt 4 attempt 0: ok, 2240 tokens, stop
+2026-10-20 23:04:20,218 | INFO | nhanes_ckd / openai/gpt-oss-120b prompt 5 attempt 0: ok, 2252 tokens, stop
+2026-10-20 23:05:24,162 | INFO | nhanes_ckd / openai/gpt-oss-120b prompt 6 attempt 0: ok, 2266 tokens, stop
+2026-10-20 23:06:28,630 | INFO | nhanes_ckd / openai/gpt-oss-120b prompt 7 attempt 0: ok, 2303 tokens, stop
+2026-10-20 23:07:32,665 | INFO | nhanes_ckd / openai/gpt-oss-120b prompt 8 attempt 0: ok, 2221 tokens, stop
+2026-10-20 23:08:36,460 | INFO | nhanes_ckd / openai/gpt-oss-120b prompt 9 attempt 0: ok, 2214 tokens, stop
+2026-10-20 23:09:40,478 | INFO | nhanes_ckd / openai/gpt-oss-120b prompt 10 attempt 0: ok, 2341 tokens, stop
+2026-10-20 23:10:46,199 | INFO | nhanes_ckd / openai/gpt-oss-120b prompt 11 attempt 0: ok, 2995 tokens, stop
+2026-10-20 23:11:50,973 | INFO | nhanes_ckd / openai/gpt-oss-120b prompt 12 attempt 0: ok, 2580 tokens, stop
+2026-10-20 23:12:55,199 | INFO | nhanes_ckd / openai/gpt-oss-120b prompt 13 attempt 0: ok, 2296 tokens, stop
+2026-10-20 23:14:00,019 | INFO | nhanes_ckd / openai/gpt-oss-120b prompt 14 attempt 0: ok, 2684 tokens, stop
+2026-10-20 23:15:04,114 | INFO | nhanes_ckd / openai/gpt-oss-120b prompt 15 attempt 0: ok, 2262 tokens, stop
+2026-10-20 23:16:08,244 | INFO | nhanes_ckd / openai/gpt-oss-120b prompt 16 attempt 0: ok, 2227 tokens, stop
+2026-10-20 23:17:12,332 | INFO | nhanes_ckd / openai/gpt-oss-120b prompt 17 attempt 0: ok, 2248 tokens, stop
+2026-10-20 23:18:16,401 | INFO | nhanes_ckd / openai/gpt-oss-120b prompt 18 attempt 0: ok, 2250 tokens, stop
+2026-10-20 23:19:20,562 | INFO | nhanes_ckd / openai/gpt-oss-120b prompt 19 attempt 0: ok, 2286 tokens, stop
+2026-10-20 23:19:20,604 | INFO | nhanes_hypertension / openai/gpt-oss-120b: 0 of 20 prompts already answered
+2026-10-20 23:19:22,928 | INFO | nhanes_hypertension / openai/gpt-oss-120b prompt 0 attempt 0: ok, 1898 tokens, stop
+2026-10-20 23:20:26,457 | INFO | nhanes_hypertension / openai/gpt-oss-120b prompt 1 attempt 0: ok, 1915 tokens, stop
+2026-10-20 23:21:30,194 | INFO | nhanes_hypertension / openai/gpt-oss-120b prompt 2 attempt 0: ok, 1907 tokens, stop
+2026-10-20 23:22:35,187 | INFO | nhanes_hypertension / openai/gpt-oss-120b prompt 3 attempt 0: ok, 2493 tokens, stop
+2026-10-20 23:23:38,908 | INFO | nhanes_hypertension / openai/gpt-oss-120b prompt 4 attempt 0: ok, 1897 tokens, stop
+2026-10-20 23:24:42,703 | INFO | nhanes_hypertension / openai/gpt-oss-120b prompt 5 attempt 0: ok, 1901 tokens, stop
+2026-10-20 23:25:46,202 | INFO | nhanes_hypertension / openai/gpt-oss-120b prompt 6 attempt 0: ok, 1897 tokens, stop
+2026-10-20 23:26:49,860 | INFO | nhanes_hypertension / openai/gpt-oss-120b prompt 7 attempt 0: ok, 1908 tokens, stop
+2026-10-20 23:27:53,301 | INFO | nhanes_hypertension / openai/gpt-oss-120b prompt 8 attempt 0: ok, 1866 tokens, stop
+2026-10-20 23:28:56,922 | INFO | nhanes_hypertension / openai/gpt-oss-120b prompt 9 attempt 0: ok, 1884 tokens, stop
+2026-10-20 23:30:00,921 | INFO | nhanes_hypertension / openai/gpt-oss-120b prompt 10 attempt 0: ok, 1914 tokens, stop
+2026-10-20 23:31:04,417 | INFO | nhanes_hypertension / openai/gpt-oss-120b prompt 11 attempt 0: ok, 1935 tokens, stop
+2026-10-20 23:32:08,046 | INFO | nhanes_hypertension / openai/gpt-oss-120b prompt 12 attempt 0: ok, 1918 tokens, stop
+2026-10-20 23:33:11,703 | INFO | nhanes_hypertension / openai/gpt-oss-120b prompt 13 attempt 0: ok, 1940 tokens, stop
+2026-10-20 23:34:15,102 | INFO | nhanes_hypertension / openai/gpt-oss-120b prompt 14 attempt 0: ok, 1928 tokens, stop
+2026-10-20 23:35:18,646 | INFO | nhanes_hypertension / openai/gpt-oss-120b prompt 15 attempt 0: ok, 1911 tokens, stop
+2026-10-20 23:36:22,319 | INFO | nhanes_hypertension / openai/gpt-oss-120b prompt 16 attempt 0: ok, 1892 tokens, stop
+2026-10-20 23:37:25,633 | INFO | nhanes_hypertension / openai/gpt-oss-120b prompt 17 attempt 0: ok, 1881 tokens, stop
+2026-10-20 23:38:29,298 | INFO | nhanes_hypertension / openai/gpt-oss-120b prompt 18 attempt 0: ok, 1896 tokens, stop
+2026-10-20 23:39:32,685 | INFO | nhanes_hypertension / openai/gpt-oss-120b prompt 19 attempt 0: ok, 1887 tokens, stop
+2026-10-20 23:39:32,728 | INFO | readmission_30d / openai/gpt-oss-120b: 0 of 20 prompts already answered
+2026-10-20 23:39:36,014 | INFO | readmission_30d / openai/gpt-oss-120b prompt 0 attempt 0: ok, 2380 tokens, stop
+2026-10-20 23:40:37,098 | WARNING | daily limit reached for openai/gpt-oss-120b ({"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01jegjd); rerun later to resume
+2026-10-20 23:40:37,148 | INFO | brfss_diabetes / qwen/qwen3.8-27b: 20 of 20 prompts already answered
+2026-10-20 23:40:37,167 | INFO | ist_death_14d / qwen/qwen3.8-27b: 15 of 20 prompts already answered
+2026-10-20 23:40:41,914 | INFO | ist_death_14d / qwen/qwen3.8-27b prompt 15 attempt 0: ok, 3188 tokens, stop
+2026-10-20 23:41:47,960 | INFO | ist_death_14d / qwen/qwen3.8-27b prompt 16 attempt 0: ok, 3197 tokens, stop
+2026-10-20 23:42:49,042 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-20 23:43:10,112 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-20 23:43:56,372 | INFO | ist_death_14d / qwen/qwen3.8-27b prompt 17 attempt 0: ok, 3320 tokens, stop
+2026-10-20 23:44:57,441 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-20 23:45:18,513 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-20 23:45:59,585 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-10-20 23:47:05,741 | WARNING | HTTP 400 from qwen/qwen3.8-27b: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_error","code":"json_validate_failed","failed_generation":"{\n  \"variables\": [\n    {\n      \"name\": \"symptoms_on_waking\",\n      \"direction\": \"higher\"
+2026-10-20 23:47:25,808 | INFO | rate limited (qwen/qwen3.8-27b); waiting 100 s
+2026-10-20 23:49:12,172 | INFO | ist_death_14d / qwen/qwen3.8-27b prompt 18 attempt 0: ok, 3150 tokens, stop
+2026-10-20 23:50:18,436 | INFO | ist_death_14d / qwen/qwen3.8-27b prompt 19 attempt 0: ok, 3226 tokens, stop
+2026-10-20 23:50:18,494 | INFO | ist_death_6mo / qwen/qwen3.8-27b: 1 of 20 prompts already answered
+2026-10-20 23:50:18,554 | INFO | rate limited (qwen/qwen3.8-27b); waiting 8 s
+2026-10-20 23:50:27,619 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-20 23:51:08,693 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-10-20 23:52:09,770 | INFO | rate limited (qwen/qwen3.8-27b); waiting 80 s
+2026-10-20 23:53:36,379 | INFO | ist_death_6mo / qwen/qwen3.8-27b prompt 1 attempt 0: ok, 3354 tokens, stop
+2026-10-20 23:54:42,378 | INFO | ist_death_6mo / qwen/qwen3.8-27b prompt 2 attempt 0: ok, 3247 tokens, stop
+2026-10-20 23:55:43,444 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-20 23:56:04,517 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-20 23:56:45,592 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-10-20 23:57:46,664 | INFO | rate limited (qwen/qwen3.8-27b); waiting 80 s
+2026-10-20 23:59:07,747 | INFO | rate limited (qwen/qwen3.8-27b); waiting 100 s
+2026-10-21 00:00:54,074 | INFO | ist_death_6mo / qwen/qwen3.8-27b prompt 3 attempt 0: ok, 3270 tokens, stop
+2026-10-21 00:02:00,294 | INFO | ist_death_6mo / qwen/qwen3.8-27b prompt 4 attempt 0: ok, 3230 tokens, stop
+2026-10-21 00:03:06,315 | INFO | ist_death_6mo / qwen/qwen3.8-27b prompt 5 attempt 0: ok, 3169 tokens, stop
+2026-10-21 00:04:07,383 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-21 00:04:28,456 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-21 00:05:09,534 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-10-21 00:06:10,629 | INFO | rate limited (qwen/qwen3.8-27b); waiting 80 s
+2026-10-21 00:07:36,996 | INFO | ist_death_6mo / qwen/qwen3.8-27b prompt 6 attempt 0: ok, 3278 tokens, stop
+2026-10-21 00:08:38,074 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-21 00:09:03,984 | INFO | ist_death_6mo / qwen/qwen3.8-27b prompt 7 attempt 0: ok, 3211 tokens, stop
+2026-10-21 00:10:10,383 | INFO | ist_death_6mo / qwen/qwen3.8-27b prompt 8 attempt 0: ok, 3293 tokens, stop
+2026-10-21 00:11:11,465 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-21 00:11:32,544 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-21 00:12:13,620 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-10-21 00:13:14,685 | INFO | rate limited (qwen/qwen3.8-27b); waiting 80 s
+2026-10-21 00:14:35,768 | INFO | rate limited (qwen/qwen3.8-27b); waiting 100 s
+2026-10-21 00:16:21,825 | INFO | ist_death_6mo / qwen/qwen3.8-27b prompt 9 attempt 0: ok, 3242 tokens, stop
+2026-10-21 00:17:22,900 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-21 00:17:49,253 | INFO | ist_death_6mo / qwen/qwen3.8-27b prompt 10 attempt 0: ok, 3206 tokens, stop
+2026-10-21 00:18:55,218 | INFO | ist_death_6mo / qwen/qwen3.8-27b prompt 11 attempt 0: ok, 3180 tokens, stop
+2026-10-21 00:19:56,302 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-21 00:20:17,372 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-21 00:20:58,443 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-10-21 00:22:04,340 | INFO | ist_death_6mo / qwen/qwen3.8-27b prompt 12 attempt 0: ok, 3150 tokens, stop
+2026-10-21 00:40:10,821 | WARNING | network error from qwen/qwen3.8-27b (ConnectionError); retrying
+2026-10-21 00:57:34,106 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-21 01:00:46,117 | INFO | ist_death_6mo / qwen/qwen3.8-27b prompt 13 attempt 0: ok, 3205 tokens, stop
+2026-10-21 02:06:05,185 | WARNING | network error from qwen/qwen3.8-27b (ConnectionError); retrying
+2026-10-21 02:06:25,760 | INFO | ist_death_6mo / qwen/qwen3.8-27b prompt 14 attempt 0: ok, 3231 tokens, stop
+2026-10-21 02:24:38,703 | WARNING | network error from qwen/qwen3.8-27b (ConnectionError); retrying
+2026-10-21 02:58:13,507 | INFO | ist_death_6mo / qwen/qwen3.8-27b prompt 15 attempt 0: ok, 3169 tokens, stop
+2026-10-21 03:25:29,034 | WARNING | network error from qwen/qwen3.8-27b (ConnectionError); retrying
+2026-10-21 03:41:25,105 | INFO | ist_death_6mo / qwen/qwen3.8-27b prompt 16 attempt 0: ok, 3160 tokens, stop
+2026-10-21 04:15:09,757 | WARNING | network error from qwen/qwen3.8-27b (ConnectionError); retrying
+2026-10-21 04:15:30,077 | INFO | ist_death_6mo / qwen/qwen3.8-27b prompt 17 attempt 0: ok, 3189 tokens, stop
+2026-10-21 05:00:55,629 | WARNING | network error from qwen/qwen3.8-27b (ConnectionError); retrying
+2026-10-21 05:13:05,014 | INFO | ist_death_6mo / qwen/qwen3.8-27b prompt 18 attempt 0: ok, 3229 tokens, stop
+2026-10-21 05:14:10,780 | INFO | ist_death_6mo / qwen/qwen3.8-27b prompt 19 attempt 0: ok, 3127 tokens, stop
+2026-10-21 05:14:10,839 | INFO | nhanes_ckd / qwen/qwen3.8-27b: 0 of 20 prompts already answered
+2026-10-21 05:14:10,896 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-21 05:14:31,964 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-21 05:15:13,047 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-10-21 05:16:14,117 | INFO | rate limited (qwen/qwen3.8-27b); waiting 80 s
+2026-10-21 05:17:39,787 | INFO | nhanes_ckd / qwen/qwen3.8-27b prompt 0 attempt 0: ok, 3109 tokens, stop
+2026-10-21 05:18:45,368 | INFO | nhanes_ckd / qwen/qwen3.8-27b prompt 1 attempt 0: ok, 3141 tokens, stop
+2026-10-21 05:19:46,395 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-21 05:20:12,150 | INFO | nhanes_ckd / qwen/qwen3.8-27b prompt 2 attempt 0: ok, 3242 tokens, stop
+2026-10-21 05:21:13,224 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-21 05:21:34,289 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-21 05:22:15,356 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-10-21 05:23:16,425 | INFO | rate limited (qwen/qwen3.8-27b); waiting 80 s
+2026-10-21 05:24:37,494 | INFO | rate limited (qwen/qwen3.8-27b); waiting 100 s
+2026-10-21 05:26:23,154 | INFO | nhanes_ckd / qwen/qwen3.8-27b prompt 3 attempt 0: ok, 3191 tokens, stop
+2026-10-21 05:27:28,999 | INFO | nhanes_ckd / qwen/qwen3.8-27b prompt 4 attempt 0: ok, 3155 tokens, stop
+2026-10-21 05:28:30,073 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-21 05:28:51,139 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-21 05:29:37,124 | INFO | nhanes_ckd / qwen/qwen3.8-27b prompt 5 attempt 0: ok, 3236 tokens, stop
+2026-10-21 05:30:38,204 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-21 05:30:59,275 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-21 05:31:40,348 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-10-21 05:32:41,411 | INFO | rate limited (qwen/qwen3.8-27b); waiting 80 s
+2026-10-21 05:34:07,491 | INFO | nhanes_ckd / qwen/qwen3.8-27b prompt 6 attempt 0: ok, 3237 tokens, stop
+2026-10-21 05:35:13,178 | INFO | nhanes_ckd / qwen/qwen3.8-27b prompt 7 attempt 0: ok, 3144 tokens, stop
+2026-10-21 05:36:14,281 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-21 05:36:35,350 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-21 05:37:16,423 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-10-21 05:38:17,496 | INFO | rate limited (qwen/qwen3.8-27b); waiting 80 s
+2026-10-21 05:39:43,058 | INFO | nhanes_ckd / qwen/qwen3.8-27b prompt 8 attempt 0: ok, 3146 tokens, stop
+2026-10-21 05:40:44,132 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-21 05:41:05,200 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-21 05:41:51,001 | INFO | nhanes_ckd / qwen/qwen3.8-27b prompt 9 attempt 0: ok, 3167 tokens, stop
+2026-10-21 05:42:52,067 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-21 05:43:17,552 | INFO | nhanes_ckd / qwen/qwen3.8-27b prompt 10 attempt 0: ok, 3124 tokens, stop
+2026-10-21 05:44:18,625 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-21 05:44:39,696 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-21 05:45:20,767 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-10-21 05:46:26,601 | INFO | nhanes_ckd / qwen/qwen3.8-27b prompt 11 attempt 0: ok, 3138 tokens, stop
+2026-10-21 05:47:27,670 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-21 05:47:48,739 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-21 05:48:34,674 | INFO | nhanes_ckd / qwen/qwen3.8-27b prompt 12 attempt 0: ok, 3185 tokens, stop
+2026-10-21 05:49:35,737 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-21 05:50:01,490 | INFO | nhanes_ckd / qwen/qwen3.8-27b prompt 13 attempt 0: ok, 3161 tokens, stop
+2026-10-21 05:51:02,553 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-21 05:51:23,619 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-21 05:52:04,690 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-10-21 05:53:05,786 | INFO | rate limited (qwen/qwen3.8-27b); waiting 80 s
+2026-10-21 05:54:31,677 | INFO | nhanes_ckd / qwen/qwen3.8-27b prompt 14 attempt 0: ok, 3191 tokens, stop
+2026-10-21 05:55:38,275 | INFO | nhanes_ckd / qwen/qwen3.8-27b prompt 15 attempt 0: ok, 3170 tokens, stop
+2026-10-21 05:56:39,338 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-21 05:57:00,409 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-21 05:57:41,485 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-10-21 05:58:47,312 | INFO | nhanes_ckd / qwen/qwen3.8-27b prompt 16 attempt 0: ok, 3213 tokens, stop
+2026-10-21 05:59:48,384 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-21 06:00:09,459 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-21 06:00:50,539 | WARNING | daily limit reached for qwen/qwen3.8-27b ({"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01jegjdaxz); rerun later to resume
+2026-10-21 20:50:58,736 | INFO | brfss_diabetes / openai/gpt-oss-120b: 20 of 20 prompts already answered
+2026-10-21 20:50:58,760 | INFO | ist_death_14d / openai/gpt-oss-120b: 20 of 20 prompts already answered
+2026-10-21 20:50:58,780 | INFO | ist_death_6mo / openai/gpt-oss-120b: 20 of 20 prompts already answered
+2026-10-21 20:50:58,797 | INFO | nhanes_ckd / openai/gpt-oss-120b: 20 of 20 prompts already answered
+2026-10-21 20:50:58,812 | INFO | nhanes_hypertension / openai/gpt-oss-120b: 20 of 20 prompts already answered
+2026-10-21 20:50:58,831 | INFO | readmission_30d / openai/gpt-oss-120b: 1 of 20 prompts already answered
+2026-10-21 20:51:02,063 | INFO | readmission_30d / openai/gpt-oss-120b prompt 1 attempt 0: ok, 2346 tokens, stop
+2026-10-21 20:52:06,304 | INFO | readmission_30d / openai/gpt-oss-120b prompt 2 attempt 0: ok, 2396 tokens, stop
+2026-10-21 20:53:10,723 | INFO | readmission_30d / openai/gpt-oss-120b prompt 3 attempt 0: ok, 2379 tokens, stop
+2026-10-21 20:54:15,133 | INFO | readmission_30d / openai/gpt-oss-120b prompt 4 attempt 0: ok, 2388 tokens, stop
+2026-10-21 20:55:19,339 | INFO | readmission_30d / openai/gpt-oss-120b prompt 5 attempt 0: ok, 2337 tokens, stop
+2026-10-21 20:56:23,683 | INFO | readmission_30d / openai/gpt-oss-120b prompt 6 attempt 0: ok, 2370 tokens, stop
+2026-10-21 20:57:28,063 | INFO | readmission_30d / openai/gpt-oss-120b prompt 7 attempt 0: ok, 2375 tokens, stop
+2026-10-21 20:58:32,341 | INFO | readmission_30d / openai/gpt-oss-120b prompt 8 attempt 0: ok, 2318 tokens, stop
+2026-10-21 20:59:36,666 | INFO | readmission_30d / openai/gpt-oss-120b prompt 9 attempt 0: ok, 2325 tokens, stop
+2026-10-21 21:00:41,297 | INFO | readmission_30d / openai/gpt-oss-120b prompt 10 attempt 0: ok, 2429 tokens, stop
+2026-10-21 21:01:45,414 | INFO | readmission_30d / openai/gpt-oss-120b prompt 11 attempt 0: ok, 2326 tokens, stop
+2026-10-21 21:02:49,722 | INFO | readmission_30d / openai/gpt-oss-120b prompt 12 attempt 0: ok, 2410 tokens, stop
+2026-10-21 21:03:53,789 | INFO | readmission_30d / openai/gpt-oss-120b prompt 13 attempt 0: ok, 2360 tokens, stop
+2026-10-21 21:04:58,018 | INFO | readmission_30d / openai/gpt-oss-120b prompt 14 attempt 0: ok, 2370 tokens, stop
+2026-10-21 21:06:02,220 | INFO | readmission_30d / openai/gpt-oss-120b prompt 15 attempt 0: ok, 2376 tokens, stop
+2026-10-21 21:07:06,551 | INFO | readmission_30d / openai/gpt-oss-120b prompt 16 attempt 0: ok, 2339 tokens, stop
+2026-10-21 21:08:10,916 | INFO | readmission_30d / openai/gpt-oss-120b prompt 17 attempt 0: ok, 2379 tokens, stop
+2026-10-21 21:09:15,367 | INFO | readmission_30d / openai/gpt-oss-120b prompt 18 attempt 0: ok, 2337 tokens, stop
+2026-10-21 21:10:19,475 | INFO | readmission_30d / openai/gpt-oss-120b prompt 19 attempt 0: ok, 2349 tokens, stop
+2026-10-21 21:10:19,526 | INFO | support2_hospital_death / openai/gpt-oss-120b: 0 of 20 prompts already answered
+2026-10-21 21:10:23,053 | INFO | support2_hospital_death / openai/gpt-oss-120b prompt 0 attempt 0: ok, 2558 tokens, stop
+2026-10-21 21:11:27,772 | INFO | support2_hospital_death / openai/gpt-oss-120b prompt 1 attempt 0: ok, 2546 tokens, stop
+2026-10-21 21:12:32,489 | INFO | support2_hospital_death / openai/gpt-oss-120b prompt 2 attempt 0: ok, 2556 tokens, stop
+2026-10-21 21:13:37,422 | INFO | support2_hospital_death / openai/gpt-oss-120b prompt 3 attempt 0: ok, 2652 tokens, stop
+2026-10-21 21:14:43,073 | INFO | support2_hospital_death / openai/gpt-oss-120b prompt 4 attempt 0: ok, 2496 tokens, stop
+2026-10-21 21:15:47,250 | INFO | support2_hospital_death / openai/gpt-oss-120b prompt 5 attempt 0: ok, 2497 tokens, stop
+2026-10-21 21:16:51,669 | INFO | support2_hospital_death / openai/gpt-oss-120b prompt 6 attempt 0: ok, 2570 tokens, stop
+2026-10-21 21:17:55,838 | INFO | support2_hospital_death / openai/gpt-oss-120b prompt 7 attempt 0: ok, 2495 tokens, stop
+2026-10-21 21:19:00,032 | INFO | support2_hospital_death / openai/gpt-oss-120b prompt 8 attempt 0: ok, 2452 tokens, stop
+2026-10-21 21:20:04,666 | INFO | support2_hospital_death / openai/gpt-oss-120b prompt 9 attempt 0: ok, 2549 tokens, stop
+2026-10-21 21:21:08,971 | INFO | support2_hospital_death / openai/gpt-oss-120b prompt 10 attempt 0: ok, 2516 tokens, stop
+2026-10-21 21:22:13,434 | INFO | support2_hospital_death / openai/gpt-oss-120b prompt 11 attempt 0: ok, 2499 tokens, stop
+2026-10-21 21:23:17,820 | INFO | support2_hospital_death / openai/gpt-oss-120b prompt 12 attempt 0: ok, 2501 tokens, stop
+2026-10-21 21:24:22,035 | INFO | support2_hospital_death / openai/gpt-oss-120b prompt 13 attempt 0: ok, 2506 tokens, stop
+2026-10-21 21:25:26,264 | INFO | support2_hospital_death / openai/gpt-oss-120b prompt 14 attempt 0: ok, 2519 tokens, stop
+2026-10-21 21:26:30,760 | INFO | support2_hospital_death / openai/gpt-oss-120b prompt 15 attempt 0: ok, 2529 tokens, stop
+2026-10-21 21:27:35,108 | INFO | support2_hospital_death / openai/gpt-oss-120b prompt 16 attempt 0: ok, 2439 tokens, stop
+2026-10-21 21:28:39,708 | INFO | support2_hospital_death / openai/gpt-oss-120b prompt 17 attempt 0: ok, 2492 tokens, stop
+2026-10-21 21:29:44,003 | INFO | support2_hospital_death / openai/gpt-oss-120b prompt 18 attempt 0: ok, 2559 tokens, stop
+2026-10-21 21:30:48,514 | INFO | support2_hospital_death / openai/gpt-oss-120b prompt 19 attempt 0: ok, 2483 tokens, stop
+2026-10-21 21:30:48,569 | INFO | brfss_diabetes / qwen/qwen3.8-27b: 20 of 20 prompts already answered
+2026-10-21 21:30:48,590 | INFO | ist_death_14d / qwen/qwen3.8-27b: 20 of 20 prompts already answered
+2026-10-21 21:30:48,608 | INFO | ist_death_6mo / qwen/qwen3.8-27b: 20 of 20 prompts already answered
+2026-10-21 21:30:48,625 | INFO | nhanes_ckd / qwen/qwen3.8-27b: 17 of 20 prompts already answered
+2026-10-21 21:30:53,548 | INFO | nhanes_ckd / qwen/qwen3.8-27b prompt 17 attempt 0: ok, 3165 tokens, stop
+2026-10-21 21:31:54,631 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-21 21:32:20,398 | INFO | nhanes_ckd / qwen/qwen3.8-27b prompt 18 attempt 0: ok, 3172 tokens, stop
+2026-10-21 21:33:21,468 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-21 21:33:42,538 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-21 21:34:23,612 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-10-21 21:35:29,939 | INFO | nhanes_ckd / qwen/qwen3.8-27b prompt 19 attempt 0: ok, 3198 tokens, stop
+2026-10-21 21:35:29,977 | INFO | nhanes_hypertension / qwen/qwen3.8-27b: 0 of 20 prompts already answered
+2026-10-21 21:35:30,039 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-21 21:35:51,108 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-21 21:36:36,296 | INFO | nhanes_hypertension / qwen/qwen3.8-27b prompt 0 attempt 0: ok, 2600 tokens, stop
+2026-10-21 21:37:37,377 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-21 21:37:58,444 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-21 21:38:39,514 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-10-21 21:39:40,604 | INFO | rate limited (qwen/qwen3.8-27b); waiting 80 s
+2026-10-21 21:41:07,099 | INFO | nhanes_hypertension / qwen/qwen3.8-27b prompt 1 attempt 0: ok, 2674 tokens, stop
+2026-10-21 21:42:08,176 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-21 21:42:33,265 | INFO | nhanes_hypertension / qwen/qwen3.8-27b prompt 2 attempt 0: ok, 2591 tokens, stop
+2026-10-21 21:43:34,343 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-21 21:43:55,421 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-21 21:44:40,440 | INFO | nhanes_hypertension / qwen/qwen3.8-27b prompt 3 attempt 0: ok, 2663 tokens, stop
+2026-10-21 21:45:41,513 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-21 21:46:02,583 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-21 21:46:43,654 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-10-21 21:47:44,723 | INFO | rate limited (qwen/qwen3.8-27b); waiting 80 s
+2026-10-21 21:49:10,114 | INFO | nhanes_hypertension / qwen/qwen3.8-27b prompt 4 attempt 0: ok, 2664 tokens, stop
+2026-10-21 21:50:11,185 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-21 21:50:36,360 | INFO | nhanes_hypertension / qwen/qwen3.8-27b prompt 5 attempt 0: ok, 2673 tokens, stop
+2026-10-21 21:51:37,442 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-21 21:51:58,513 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-21 21:52:39,588 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-10-21 21:53:40,672 | INFO | rate limited (qwen/qwen3.8-27b); waiting 80 s
+2026-10-21 21:55:01,759 | INFO | rate limited (qwen/qwen3.8-27b); waiting 100 s
+2026-10-21 21:56:47,207 | INFO | nhanes_hypertension / qwen/qwen3.8-27b prompt 6 attempt 0: ok, 2628 tokens, stop
+2026-10-21 21:57:52,363 | INFO | nhanes_hypertension / qwen/qwen3.8-27b prompt 7 attempt 0: ok, 2722 tokens, stop
+2026-10-21 21:58:57,353 | INFO | nhanes_hypertension / qwen/qwen3.8-27b prompt 8 attempt 0: ok, 2656 tokens, stop
+2026-10-21 21:59:58,438 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-21 22:00:19,520 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-21 22:01:00,596 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-10-21 22:02:01,736 | INFO | rate limited (qwen/qwen3.8-27b); waiting 80 s
+2026-10-21 22:03:26,969 | INFO | nhanes_hypertension / qwen/qwen3.8-27b prompt 9 attempt 0: ok, 2656 tokens, stop
+2026-10-21 22:04:28,047 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-21 22:04:53,219 | INFO | nhanes_hypertension / qwen/qwen3.8-27b prompt 10 attempt 0: ok, 2679 tokens, stop
+2026-10-21 22:05:54,291 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-21 22:06:15,362 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-21 22:06:56,478 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-10-21 22:07:57,560 | INFO | rate limited (qwen/qwen3.8-27b); waiting 80 s
+2026-10-21 22:09:18,641 | INFO | rate limited (qwen/qwen3.8-27b); waiting 100 s
+2026-10-21 22:11:03,550 | INFO | nhanes_hypertension / qwen/qwen3.8-27b prompt 11 attempt 0: ok, 2590 tokens, stop
+2026-10-21 22:12:04,629 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-21 22:12:29,473 | INFO | nhanes_hypertension / qwen/qwen3.8-27b prompt 12 attempt 0: ok, 2606 tokens, stop
+2026-10-21 22:13:30,544 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-21 22:13:51,616 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-21 22:14:32,695 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-10-21 22:15:33,784 | INFO | rate limited (qwen/qwen3.8-27b); waiting 80 s
+2026-10-21 22:16:58,814 | INFO | nhanes_hypertension / qwen/qwen3.8-27b prompt 13 attempt 0: ok, 2656 tokens, stop
+2026-10-21 22:17:59,883 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-21 22:18:20,954 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-21 22:19:05,977 | INFO | nhanes_hypertension / qwen/qwen3.8-27b prompt 14 attempt 0: ok, 2594 tokens, stop
+2026-10-21 22:20:07,057 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-21 22:20:28,128 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-21 22:21:09,200 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-10-21 22:22:10,276 | INFO | rate limited (qwen/qwen3.8-27b); waiting 80 s
+2026-10-21 22:23:35,464 | INFO | nhanes_hypertension / qwen/qwen3.8-27b prompt 15 attempt 0: ok, 2628 tokens, stop
+2026-10-21 22:24:40,695 | INFO | nhanes_hypertension / qwen/qwen3.8-27b prompt 16 attempt 0: ok, 2689 tokens, stop
+2026-10-21 22:25:41,767 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-21 22:26:02,836 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-21 22:26:43,909 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-10-21 22:27:44,976 | INFO | rate limited (qwen/qwen3.8-27b); waiting 80 s
+2026-10-21 22:29:10,424 | INFO | nhanes_hypertension / qwen/qwen3.8-27b prompt 17 attempt 0: ok, 2664 tokens, stop
+2026-10-21 22:30:11,499 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-21 22:30:32,579 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-21 22:31:13,667 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-10-21 22:32:18,994 | INFO | nhanes_hypertension / qwen/qwen3.8-27b prompt 18 attempt 0: ok, 2740 tokens, stop
+2026-10-21 22:33:23,953 | INFO | nhanes_hypertension / qwen/qwen3.8-27b prompt 19 attempt 0: ok, 2619 tokens, stop
+2026-10-21 22:33:24,011 | INFO | readmission_30d / qwen/qwen3.8-27b: 0 of 20 prompts already answered
+2026-10-21 22:33:24,068 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-21 22:33:45,139 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-21 22:34:26,215 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-10-21 22:35:27,293 | INFO | rate limited (qwen/qwen3.8-27b); waiting 80 s
+2026-10-21 22:36:48,372 | INFO | rate limited (qwen/qwen3.8-27b); waiting 100 s
+2026-10-21 22:38:34,923 | INFO | readmission_30d / qwen/qwen3.8-27b prompt 0 attempt 0: ok, 3356 tokens, stop
+2026-10-21 22:39:41,300 | INFO | readmission_30d / qwen/qwen3.8-27b prompt 1 attempt 0: ok, 3323 tokens, stop
+2026-10-21 22:40:47,651 | INFO | readmission_30d / qwen/qwen3.8-27b prompt 2 attempt 0: ok, 3368 tokens, stop
+2026-10-21 22:41:48,734 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-21 22:42:09,839 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-21 22:42:50,928 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-10-21 22:43:52,002 | INFO | rate limited (qwen/qwen3.8-27b); waiting 80 s
+2026-10-21 22:45:18,532 | INFO | readmission_30d / qwen/qwen3.8-27b prompt 3 attempt 0: ok, 3417 tokens, stop
+2026-10-21 22:46:25,560 | INFO | readmission_30d / qwen/qwen3.8-27b prompt 4 attempt 0: ok, 3381 tokens, stop
+2026-10-21 22:47:26,630 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-21 22:47:53,708 | INFO | readmission_30d / qwen/qwen3.8-27b prompt 5 attempt 0: ok, 3396 tokens, stop
+2026-10-21 22:48:54,782 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-21 22:49:15,856 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-21 22:49:56,931 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-10-21 22:51:03,286 | INFO | readmission_30d / qwen/qwen3.8-27b prompt 6 attempt 0: ok, 3443 tokens, stop
+2026-10-21 22:52:04,363 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-21 22:52:25,437 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-21 22:53:12,798 | INFO | readmission_30d / qwen/qwen3.8-27b prompt 7 attempt 0: ok, 3459 tokens, stop
+2026-10-21 22:54:19,034 | INFO | readmission_30d / qwen/qwen3.8-27b prompt 8 attempt 0: ok, 3352 tokens, stop
+2026-10-21 22:55:25,679 | INFO | readmission_30d / qwen/qwen3.8-27b prompt 9 attempt 0: ok, 3338 tokens, stop
+2026-10-21 22:56:31,932 | INFO | readmission_30d / qwen/qwen3.8-27b prompt 10 attempt 0: ok, 3331 tokens, stop
+2026-10-21 22:57:33,021 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-21 22:57:54,095 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-21 22:58:35,200 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-10-21 22:59:36,296 | INFO | rate limited (qwen/qwen3.8-27b); waiting 80 s
+2026-10-21 23:00:57,382 | INFO | rate limited (qwen/qwen3.8-27b); waiting 100 s
+2026-10-21 23:02:44,319 | INFO | readmission_30d / qwen/qwen3.8-27b prompt 11 attempt 0: ok, 3353 tokens, stop
+2026-10-21 23:03:50,379 | INFO | readmission_30d / qwen/qwen3.8-27b prompt 12 attempt 0: ok, 3367 tokens, stop
+2026-10-21 23:04:56,568 | INFO | readmission_30d / qwen/qwen3.8-27b prompt 13 attempt 0: ok, 3398 tokens, stop
+2026-10-21 23:05:57,642 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-21 23:06:18,714 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-21 23:06:59,806 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-10-21 23:08:00,887 | INFO | rate limited (qwen/qwen3.8-27b); waiting 80 s
+2026-10-21 23:09:21,976 | INFO | rate limited (qwen/qwen3.8-27b); waiting 100 s
+2026-10-21 23:11:08,101 | INFO | readmission_30d / qwen/qwen3.8-27b prompt 14 attempt 0: ok, 3276 tokens, stop
+2026-10-21 23:12:09,179 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-21 23:12:30,249 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-21 23:13:11,327 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-10-21 23:14:12,411 | INFO | rate limited (qwen/qwen3.8-27b); waiting 80 s
+2026-10-21 23:15:39,153 | INFO | readmission_30d / qwen/qwen3.8-27b prompt 15 attempt 0: ok, 3519 tokens, stop
+2026-10-21 23:16:40,224 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-21 23:17:01,300 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-21 23:17:47,975 | INFO | readmission_30d / qwen/qwen3.8-27b prompt 16 attempt 0: ok, 3324 tokens, stop
+2026-10-21 23:18:49,047 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-21 23:19:10,192 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-21 23:19:51,270 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-10-21 23:20:57,588 | INFO | readmission_30d / qwen/qwen3.8-27b prompt 17 attempt 0: ok, 3419 tokens, stop
+2026-10-21 23:22:03,739 | INFO | readmission_30d / qwen/qwen3.8-27b prompt 18 attempt 0: ok, 3393 tokens, stop
+2026-10-21 23:23:04,824 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-21 23:23:25,897 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-21 23:24:06,983 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-10-21 23:25:08,090 | INFO | rate limited (qwen/qwen3.8-27b); waiting 80 s
+2026-10-21 23:26:34,489 | INFO | readmission_30d / qwen/qwen3.8-27b prompt 19 attempt 0: ok, 3454 tokens, stop
+2026-10-21 23:26:34,595 | INFO | support2_hospital_death / qwen/qwen3.8-27b: 0 of 20 prompts already answered
+2026-10-21 23:26:34,656 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-21 23:27:01,419 | INFO | support2_hospital_death / qwen/qwen3.8-27b prompt 0 attempt 0: ok, 3622 tokens, stop
+2026-10-21 23:28:02,485 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-21 23:28:23,558 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-21 23:29:09,962 | INFO | support2_hospital_death / qwen/qwen3.8-27b prompt 1 attempt 0: ok, 3545 tokens, stop
+2026-10-21 23:30:10,997 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-21 23:30:32,075 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-21 23:31:13,153 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-10-21 23:32:14,234 | INFO | rate limited (qwen/qwen3.8-27b); waiting 80 s
+2026-10-21 23:33:35,323 | INFO | rate limited (qwen/qwen3.8-27b); waiting 100 s
+2026-10-21 23:35:22,023 | INFO | support2_hospital_death / qwen/qwen3.8-27b prompt 2 attempt 0: ok, 3536 tokens, stop
+2026-10-21 23:36:28,749 | INFO | support2_hospital_death / qwen/qwen3.8-27b prompt 3 attempt 0: ok, 3556 tokens, stop
+2026-10-21 23:37:29,844 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-21 23:37:50,929 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-21 23:38:32,001 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-10-21 23:39:33,074 | INFO | rate limited (qwen/qwen3.8-27b); waiting 80 s
+2026-10-21 23:40:59,738 | INFO | support2_hospital_death / qwen/qwen3.8-27b prompt 4 attempt 0: ok, 3566 tokens, stop
+2026-10-21 23:42:00,807 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-21 23:42:21,874 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-21 23:43:02,939 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-10-21 23:44:04,014 | INFO | rate limited (qwen/qwen3.8-27b); waiting 80 s
+2026-10-21 23:45:25,095 | INFO | rate limited (qwen/qwen3.8-27b); waiting 100 s
+2026-10-21 23:47:06,174 | WARNING | daily limit reached for qwen/qwen3.8-27b ({"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01jegjdaxz); rerun later to resume
+2026-10-22 07:37:07,566 | INFO | brfss_diabetes / openai/gpt-oss-120b: 20 of 20 prompts already answered
+2026-10-22 07:37:07,590 | INFO | ist_death_14d / openai/gpt-oss-120b: 20 of 20 prompts already answered
+2026-10-22 07:37:07,611 | INFO | ist_death_6mo / openai/gpt-oss-120b: 20 of 20 prompts already answered
+2026-10-22 07:37:07,629 | INFO | nhanes_ckd / openai/gpt-oss-120b: 20 of 20 prompts already answered
+2026-10-22 07:37:07,645 | INFO | nhanes_hypertension / openai/gpt-oss-120b: 20 of 20 prompts already answered
+2026-10-22 07:37:07,680 | INFO | readmission_30d / openai/gpt-oss-120b: 20 of 20 prompts already answered
+2026-10-22 07:37:07,700 | INFO | support2_hospital_death / openai/gpt-oss-120b: 20 of 20 prompts already answered
+2026-10-22 07:37:07,716 | INFO | brfss_diabetes / qwen/qwen3.8-27b: 20 of 20 prompts already answered
+2026-10-22 07:37:07,735 | INFO | ist_death_14d / qwen/qwen3.8-27b: 20 of 20 prompts already answered
+2026-10-22 07:37:07,753 | INFO | ist_death_6mo / qwen/qwen3.8-27b: 20 of 20 prompts already answered
+2026-10-22 07:37:07,771 | INFO | nhanes_ckd / qwen/qwen3.8-27b: 20 of 20 prompts already answered
+2026-10-22 07:37:07,786 | INFO | nhanes_hypertension / qwen/qwen3.8-27b: 20 of 20 prompts already answered
+2026-10-22 07:37:07,804 | INFO | readmission_30d / qwen/qwen3.8-27b: 20 of 20 prompts already answered
+2026-10-22 07:37:07,821 | INFO | support2_hospital_death / qwen/qwen3.8-27b: 5 of 20 prompts already answered
+2026-10-22 07:37:13,361 | INFO | support2_hospital_death / qwen/qwen3.8-27b prompt 5 attempt 0: ok, 3552 tokens, stop
+2026-10-22 07:38:14,436 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-22 07:38:35,515 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-22 07:39:21,946 | INFO | support2_hospital_death / qwen/qwen3.8-27b prompt 6 attempt 0: ok, 3580 tokens, stop
+2026-10-22 07:40:23,016 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-22 07:40:44,107 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-22 07:41:25,181 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-10-22 07:42:26,262 | INFO | rate limited (qwen/qwen3.8-27b); waiting 80 s
+2026-10-22 07:43:52,742 | INFO | support2_hospital_death / qwen/qwen3.8-27b prompt 7 attempt 0: ok, 3659 tokens, stop
+2026-10-22 07:44:59,236 | INFO | support2_hospital_death / qwen/qwen3.8-27b prompt 8 attempt 0: ok, 3633 tokens, stop
+2026-10-22 07:46:00,300 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-22 07:46:21,367 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-22 07:47:02,456 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-10-22 07:48:03,539 | INFO | rate limited (qwen/qwen3.8-27b); waiting 80 s
+2026-10-22 07:49:24,625 | INFO | rate limited (qwen/qwen3.8-27b); waiting 100 s
+2026-10-22 07:51:11,091 | INFO | support2_hospital_death / qwen/qwen3.8-27b prompt 9 attempt 0: ok, 3602 tokens, stop
+2026-10-22 07:52:17,575 | INFO | support2_hospital_death / qwen/qwen3.8-27b prompt 10 attempt 0: ok, 3607 tokens, stop
+2026-10-22 07:53:18,642 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-22 07:53:39,730 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-22 07:54:20,806 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-10-22 07:55:21,877 | INFO | rate limited (qwen/qwen3.8-27b); waiting 80 s
+2026-10-22 07:56:48,307 | INFO | support2_hospital_death / qwen/qwen3.8-27b prompt 11 attempt 0: ok, 3535 tokens, stop
+2026-10-22 07:57:49,437 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-22 07:58:15,925 | INFO | support2_hospital_death / qwen/qwen3.8-27b prompt 12 attempt 0: ok, 3607 tokens, stop
+2026-10-22 07:59:16,994 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-22 07:59:38,068 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-22 08:00:24,828 | INFO | support2_hospital_death / qwen/qwen3.8-27b prompt 13 attempt 0: ok, 3532 tokens, stop
+2026-10-22 08:01:25,909 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-22 08:01:46,995 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-22 08:02:33,582 | INFO | support2_hospital_death / qwen/qwen3.8-27b prompt 14 attempt 0: ok, 3576 tokens, stop
+2026-10-22 08:03:34,652 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-22 08:04:01,232 | INFO | support2_hospital_death / qwen/qwen3.8-27b prompt 15 attempt 0: ok, 3587 tokens, stop
+2026-10-22 08:05:02,302 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-22 08:05:23,388 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-22 08:06:04,436 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-10-22 08:07:05,501 | INFO | rate limited (qwen/qwen3.8-27b); waiting 80 s
+2026-10-22 08:08:32,048 | INFO | support2_hospital_death / qwen/qwen3.8-27b prompt 16 attempt 0: ok, 3584 tokens, stop
+2026-10-22 08:09:33,125 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-22 08:09:54,188 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-22 08:10:40,469 | INFO | support2_hospital_death / qwen/qwen3.8-27b prompt 17 attempt 0: ok, 3522 tokens, stop
+2026-10-22 08:11:46,819 | INFO | support2_hospital_death / qwen/qwen3.8-27b prompt 18 attempt 0: ok, 3522 tokens, stop
+2026-10-22 08:12:47,887 | INFO | rate limited (qwen/qwen3.8-27b); waiting 20 s
+2026-10-22 08:13:08,974 | INFO | rate limited (qwen/qwen3.8-27b); waiting 40 s
+2026-10-22 08:13:50,057 | INFO | rate limited (qwen/qwen3.8-27b); waiting 60 s
+2026-10-22 08:14:51,125 | INFO | rate limited (qwen/qwen3.8-27b); waiting 80 s
+2026-10-22 08:16:12,193 | INFO | rate limited (qwen/qwen3.8-27b); waiting 100 s
+2026-10-22 08:17:58,847 | INFO | support2_hospital_death / qwen/qwen3.8-27b prompt 19 attempt 0: ok, 3655 tokens, stop
+2026-10-22 14:15:41,838 | INFO | Answers parsed per model:
+model
+openai/gpt-oss-120b    20
+qwen/qwen3.8-27b       20
+2026-10-22 14:15:41,841 | INFO | Pooled prior table:
+            variable  or_pooled  log_or_sd  share_higher  share_lower  p_nonnull  between_model_sd_of_log_or
+                 Age      1.436      0.245         1.000        0.000      0.960                       0.099
+       AnyHealthcare      0.884      0.211         0.175        0.800      0.794                       0.006
+                 BMI      1.745      0.288         0.975        0.025      0.979                       0.158
+           CholCheck      0.964      0.194         0.225        0.600      0.675                       0.018
+            DiffWalk      1.409      0.190         1.000        0.000      0.856                       0.015
+           Education      0.882      0.093         0.000        1.000      0.761                       0.005
+              Fruits      0.906      0.098         0.025        0.925      0.593                       0.020
+             GenHlth      1.284      0.208         0.950        0.050      0.865                       0.052
+HeartDiseaseorAttack      1.720      0.271         1.000        0.000      0.941                       0.120
+              HighBP      1.617      0.252         1.000        0.000      0.940                       0.154
+            HighChol      1.446      0.247         1.000        0.000      0.880                       0.140
+   HvyAlcoholConsump      1.158      0.149         0.850        0.125      0.672                       0.044
+              Income      0.882      0.106         0.000        1.000      0.755                       0.022
+            MentHlth      1.117      0.095         0.975        0.025      0.698                       0.014
+         NoDocbcCost      1.289      0.197         0.900        0.100      0.810                       0.004
+        PhysActivity      0.803      0.130         0.025        0.975      0.887                       0.009
+            PhysHlth      1.193      0.165         0.975        0.025      0.801                       0.050
+              Smoker      1.250      0.138         0.950        0.025      0.819                       0.019
+              Stroke      1.621      0.272         1.000        0.000      0.919                       0.069
+             Veggies      0.900      0.095         0.025        0.975      0.613                       0.022
+            sex_male      1.181      0.133         0.950        0.025      0.745                       0.015
+2026-10-22 14:15:41,861 | INFO | Answers parsed per model:
+model
+openai/gpt-oss-120b    20
+qwen/qwen3.8-27b       20
+2026-10-22 14:15:41,863 | INFO | Pooled prior table:
+                  variable  or_pooled  log_or_sd  share_higher  share_lower  p_nonnull  between_model_sd_of_log_or
+                       age      1.381      0.211         1.000        0.000      0.917                       0.101
+     aspirin_within_3_days      0.888      0.194         0.025        0.775      0.432                       0.098
+       atrial_fibrillation      1.430      0.286         0.900        0.050      0.717                       0.161
+brainstem_cerebellar_signs      1.611      0.295         0.975        0.025      0.793                       0.082
+   ct_before_randomisation      1.010      0.127         0.075        0.125      0.221                       0.009
+          deficit_arm_hand      1.265      0.232         0.850        0.000      0.591                       0.121
+              deficit_face      1.206      0.195         0.850        0.000      0.533                       0.075
+          deficit_leg_foot      1.199      0.218         0.800        0.025      0.533                       0.108
+               delay_hours      1.165      0.185         0.975        0.000      0.593                       0.020
+                    drowsy      2.328      0.396         1.000        0.000      0.915                       0.102
+                 dysphasia      1.291      0.231         0.875        0.025      0.629                       0.078
+                hemianopia      1.266      0.244         0.825        0.000      0.549                       0.142
+        heparin_within_24h      1.004      0.260         0.325        0.425      0.437                       0.042
+     infarct_visible_on_ct      1.578      0.355         0.900        0.025      0.742                       0.018
+             other_deficit      1.253      0.216         0.825        0.000      0.576                       0.071
+                  sex_male      1.094      0.153         0.675        0.000      0.394                       0.001
+              subtype_lacs      0.718      0.254         0.000        0.975      0.723                       0.026
+              subtype_pacs      1.254      0.267         0.825        0.050      0.612                       0.150
+              subtype_pocs      1.350      0.331         0.850        0.125      0.708                       0.105
+              subtype_tacs      1.973      0.362         0.975        0.025      0.887                       0.031
+        symptoms_on_waking      1.179      0.206         0.725        0.025      0.479                       0.030
+               systolic_bp      1.193      0.164         0.925        0.050      0.719                       0.001
+               unconscious      3.787      0.607         1.000        0.000      0.957                       0.318
+     visuospatial_disorder      1.233      0.235         0.775        0.000      0.528                       0.135
+2026-10-22 14:15:41,883 | INFO | Answers parsed per model:
+model
+openai/gpt-oss-120b    20
+qwen/qwen3.8-27b       20
+2026-10-22 14:15:41,885 | INFO | Pooled prior table:
+                  variable  or_pooled  log_or_sd  share_higher  share_lower  p_nonnull  between_model_sd_of_log_or
+                       age      1.468      0.272         1.000        0.000      0.938                       0.126
+     aspirin_within_3_days      0.896      0.164         0.025        0.725      0.415                       0.082
+       atrial_fibrillation      1.536      0.239         0.975        0.025      0.864                       0.101
+brainstem_cerebellar_signs      1.586      0.255         0.975        0.025      0.830                       0.086
+   ct_before_randomisation      0.991      0.090         0.025        0.100      0.193                       0.009
+          deficit_arm_hand      1.375      0.198         1.000        0.000      0.768                       0.055
+              deficit_face      1.278      0.183         0.950        0.000      0.668                       0.015
+          deficit_leg_foot      1.288      0.184         0.950        0.000      0.675                       0.043
+               delay_hours      1.135      0.128         0.975        0.000      0.587                       0.003
+                    drowsy      2.011      0.321         1.000        0.000      0.919                       0.033
+                 dysphasia      1.381      0.221         0.975        0.025      0.747                       0.047
+                hemianopia      1.336      0.223         0.925        0.000      0.628                       0.122
+        heparin_within_24h      1.011      0.266         0.425        0.425      0.452                       0.001
+     infarct_visible_on_ct      1.481      0.283         0.950        0.025      0.782                       0.035
+             other_deficit      1.289      0.205         0.950        0.000      0.627                       0.075
+                  sex_male      1.081      0.130         0.675        0.000      0.420                       0.023
+              subtype_lacs      0.738      0.219         0.000        0.975      0.753                       0.028
+              subtype_pacs      1.303      0.225         0.925        0.025      0.671                       0.101
+              subtype_pocs      1.437      0.255         0.925        0.050      0.780                       0.068
+              subtype_tacs      1.895      0.292         0.975        0.025      0.915                       0.016
+        symptoms_on_waking      1.156      0.205         0.650        0.050      0.492                       0.027
+               systolic_bp      1.181      0.155         0.950        0.025      0.734                       0.002
+               unconscious      3.212      0.470         1.000        0.000      0.963                       0.239
+     visuospatial_disorder      1.296      0.223         0.875        0.000      0.602                       0.126
+2026-10-22 14:15:41,904 | INFO | Answers parsed per model:
+model
+openai/gpt-oss-120b    20
+qwen/qwen3.8-27b       20
+2026-10-22 14:15:41,906 | INFO | Pooled prior table:
+             variable  or_pooled  log_or_sd  share_higher  share_lower  p_nonnull  between_model_sd_of_log_or
+                  age      1.583      0.268         1.000        0.000      0.967                       0.122
+                  bmi      1.193      0.113         1.000        0.000      0.844                       0.019
+        bp_medication      1.296      0.288         0.875        0.100      0.809                       0.039
+     coronary_disease      1.576      0.233         1.000        0.000      0.890                       0.089
+       current_smoker      1.266      0.146         0.975        0.025      0.812                       0.026
+        diabetes_told      2.711      0.438         1.000        0.000      0.974                       0.312
+         diastolic_bp      1.201      0.119         1.000        0.000      0.831                       0.047
+      education_level      0.906      0.100         0.025        0.975      0.676                       0.002
+          ever_smoked      1.158      0.121         0.975        0.025      0.710                       0.031
+                hba1c      1.439      0.190         1.000        0.000      0.925                       0.058
+      hdl_cholesterol      0.908      0.103         0.000        1.000      0.654                       0.021
+         heart_attack      1.544      0.228         1.000        0.000      0.862                       0.090
+        heart_failure      1.956      0.325         1.000        0.000      0.923                       0.131
+ income_poverty_ratio      0.902      0.110         0.025        0.975      0.717                       0.004
+     potassium_intake      0.934      0.080         0.000        1.000      0.526                       0.006
+recreational_activity      0.866      0.107         0.000        1.000      0.705                       0.016
+             sex_male      1.213      0.115         1.000        0.000      0.791                       0.020
+        sodium_intake      1.094      0.081         1.000        0.000      0.652                       0.002
+               stroke      1.586      0.256         1.000        0.000      0.874                       0.064
+          systolic_bp      1.318      0.177         1.000        0.000      0.909                       0.069
+         told_high_bp      1.568      0.246         1.000        0.000      0.920                       0.095
+    total_cholesterol      1.072      0.076         0.975        0.000      0.570                       0.012
+                waist      1.216      0.119         1.000        0.000      0.862                       0.003
+2026-10-22 14:15:41,923 | INFO | Answers parsed per model:
+model
+openai/gpt-oss-120b    20
+qwen/qwen3.8-27b       20
+2026-10-22 14:15:41,924 | INFO | Pooled prior table:
+             variable  or_pooled  log_or_sd  share_higher  share_lower  p_nonnull  between_model_sd_of_log_or
+                  age      1.554      0.251         1.000        0.000      0.980                       0.128
+                  bmi      1.379      0.177         1.000        0.000      0.956                       0.052
+     coronary_disease      1.636      0.269         0.975        0.000      0.894                       0.071
+       current_smoker      1.251      0.128         1.000        0.000      0.842                       0.030
+        diabetes_told      1.703      0.217         1.000        0.000      0.961                       0.059
+      education_level      0.905      0.078         0.025        0.975      0.747                       0.014
+          ever_smoked      1.155      0.102         0.975        0.000      0.737                       0.024
+                hba1c      1.242      0.117         1.000        0.000      0.888                       0.001
+      hdl_cholesterol      0.915      0.095         0.000        1.000      0.678                       0.030
+         heart_attack      1.634      0.286         0.950        0.000      0.861                       0.066
+        heart_failure      1.853      0.326         0.975        0.000      0.890                       0.005
+ income_poverty_ratio      0.910      0.079         0.026        0.974      0.739                       0.012
+     potassium_intake      0.912      0.073         0.000        1.000      0.750                       0.000
+recreational_activity      0.825      0.105         0.000        1.000      0.877                       0.017
+             sex_male      1.268      0.128         1.000        0.000      0.886                       0.023
+        sodium_intake      1.151      0.096         1.000        0.000      0.845                       0.009
+               stroke      1.705      0.302         0.975        0.000      0.880                       0.075
+    total_cholesterol      1.081      0.073         0.975        0.025      0.616                       0.023
+                waist      1.348      0.170         1.000        0.000      0.944                       0.049
+2026-10-22 14:15:41,945 | INFO | Answers parsed per model:
+model
+openai/gpt-oss-120b    20
+qwen/qwen3.8-27b       20
+2026-10-22 14:15:41,947 | INFO | Pooled prior table:
+                    variable  or_pooled  log_or_sd  share_higher  share_lower  p_nonnull  between_model_sd_of_log_or
+          admission_elective      0.811      0.145         0.000        1.000      0.816                       0.016
+         admission_emergency      1.365      0.149         1.000        0.000      0.917                       0.015
+            admission_urgent      1.271      0.123         1.000        0.000      0.876                       0.017
+ admitted_via_emergency_room      1.304      0.132         1.000        0.000      0.891                       0.013
+       admitted_via_referral      0.896      0.107         0.025        0.950      0.633                       0.022
+                         age      1.121      0.084         1.000        0.000      0.853                       0.021
+            days_in_hospital      1.200      0.124         1.000        0.000      0.868                       0.040
+         diabetes_medication      1.035      0.122         0.425        0.250      0.479                       0.019
+           diagnoses_entered      1.175      0.114         1.000        0.000      0.812                       0.050
+             discharged_home      0.809      0.240         0.100        0.900      0.896                       0.061
+      discharged_home_health      1.027      0.264         0.600        0.400      0.816                       0.152
+      discharged_to_facility      1.306      0.290         0.825        0.150      0.905                       0.106
+ emergency_visits_prior_year      1.246      0.136         1.000        0.000      0.860                       0.054
+               hba1c_above_7      1.171      0.104         1.000        0.000      0.781                       0.044
+               hba1c_above_8      1.283      0.141         1.000        0.000      0.859                       0.063
+  inpatient_stays_prior_year      1.314      0.166         1.000        0.000      0.878                       0.104
+           insulin_decreased      0.977      0.175         0.275        0.650      0.614                       0.033
+           insulin_increased      1.238      0.126         1.000        0.000      0.804                       0.027
+              insulin_steady      0.945      0.106         0.025        0.525      0.429                       0.024
+                   lab_tests      1.103      0.077         1.000        0.000      0.692                       0.012
+          medication_changed      1.174      0.110         0.975        0.000      0.740                       0.037
+                 medications      1.138      0.089         1.000        0.000      0.796                       0.025
+outpatient_visits_prior_year      1.070      0.133         0.675        0.300      0.713                       0.067
+                  procedures      1.123      0.100         0.975        0.025      0.734                       0.003
+                    sex_male      1.078      0.079         0.975        0.000      0.550                       0.036
+2026-10-22 14:15:41,967 | INFO | Answers parsed per model:
+model
+openai/gpt-oss-120b    20
+qwen/qwen3.8-27b       20
+2026-10-22 14:15:41,969 | INFO | Pooled prior table:
+                         variable  or_pooled  log_or_sd  share_higher  share_lower  p_nonnull  between_model_sd_of_log_or
+                              age      1.391      0.208         1.000        0.000      0.913                       0.071
+                          albumin      0.919      0.437         0.025        0.975      0.887                       0.104
+                        bilirubin      1.448      0.247         1.000        0.000      0.842                       0.081
+                              bun      1.429      0.215         1.000        0.000      0.868                       0.044
+                       coma_score      2.007      0.468         1.000        0.000      0.920                       0.245
+                       creatinine      1.558      0.259         1.000        0.000      0.910                       0.091
+                     dx_cirrhosis      2.409      0.421         1.000        0.000      0.908                       0.216
+                  dx_colon_cancer      1.497      0.298         0.950        0.025      0.718                       0.051
+                          dx_coma      2.841      0.482         1.000        0.000      0.940                       0.157
+                          dx_copd      1.394      0.305         0.875        0.075      0.760                       0.075
+                 dx_heart_failure      1.764      0.316         0.975        0.000      0.857                       0.024
+                   dx_lung_cancer      1.917      0.373         0.975        0.025      0.850                       0.006
+ dx_multiorgan_failure_malignancy      3.448      0.530         1.000        0.000      0.958                       0.269
+dx_resp_failure_multiorgan_sepsis      2.841      0.456         1.000        0.000      0.951                       0.210
+                          glucose      1.265      0.161         1.000        0.000      0.791                       0.011
+                       heart_rate      1.271      0.168         1.000        0.000      0.811                       0.029
+                          mean_bp      0.952      0.362         0.025        0.975      0.839                       0.078
+                num_comorbidities      1.397      0.188         1.000        0.000      0.870                       0.066
+                             pafi      0.912      0.580         0.025        0.975      0.920                       0.148
+                               ph      0.967      0.512         0.000        1.000      0.882                       0.114
+                        resp_rate      1.365      0.195         1.000        0.000      0.853                       0.059
+                         sex_male      1.100      0.119         0.950        0.000      0.518                       0.005
+                           sodium      1.040      0.206         0.475        0.425      0.618                       0.040
+                      temperature      1.104      0.171         0.725        0.200      0.608                       0.019
+                     urine_output      0.948      0.456         0.050        0.950      0.863                       0.119
+                              wbc      1.212      0.150         0.975        0.000      0.680                       0.016
+2026-10-22 14:15:50,933 | INFO | froze 14 prior tables

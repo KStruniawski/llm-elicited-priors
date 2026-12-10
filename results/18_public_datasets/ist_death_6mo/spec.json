@@ -1,0 +1,10 @@
+{
+  "id": "ist_death_6mo",
+  "title": "International Stroke Trial: death within 6 months",
+  "population": "Adults with acute ischaemic stroke seen within 48 hours of onset; the variables were recorded at enrolment into a clinical study, before any study treatment.",
+  "outcome": "death within 6 months of the stroke",
+  "n_pool": 15423,
+  "n_reference": 3856,
+  "events_pool": 3495,
+  "n_predictors": 24
+}

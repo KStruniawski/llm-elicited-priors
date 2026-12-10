@@ -1,0 +1,670 @@
+2026-10-25 09:01:49,517 | INFO | ingested: {}
+2026-10-25 09:03:01,081 | INFO | Answers parsed per model:
+model
+gemma3/27b           12
+gpt-oss/20b          12
+mistral-small/24b    12
+qwen3/32b            12
+2026-10-25 09:03:01,084 | INFO | Pooled prior table:
+            variable  or_pooled  log_or_sd  share_higher  share_lower  p_nonnull  between_model_sd_of_log_or
+                 Age      1.459      0.255         1.000        0.000      0.958                       0.158
+       AnyHealthcare      0.787      0.199         0.146        0.833      0.818                       0.063
+                 BMI      1.807      0.291         1.000        0.000      0.980                       0.108
+           CholCheck      0.862      0.172         0.146        0.771      0.714                       0.045
+            DiffWalk      1.860      0.364         1.000        0.000      0.911                       0.270
+           Education      0.869      0.135         0.125        0.875      0.801                       0.024
+              Fruits      0.865      0.133         0.146        0.854      0.775                       0.029
+             GenHlth      1.238      0.329         0.750        0.250      0.873                       0.270
+HeartDiseaseorAttack      2.297      0.447         1.000        0.000      0.956                       0.359
+              HighBP      1.916      0.342         1.000        0.000      0.953                       0.240
+            HighChol      1.699      0.344         1.000        0.000      0.916                       0.270
+   HvyAlcoholConsump      1.366      0.184         1.000        0.000      0.801                       0.075
+              Income      0.884      0.127         0.125        0.875      0.774                       0.019
+            MentHlth      1.244      0.205         0.917        0.083      0.824                       0.085
+         NoDocbcCost      1.566      0.255         1.000        0.000      0.870                       0.157
+        PhysActivity      0.783      0.196         0.146        0.854      0.881                       0.024
+            PhysHlth      1.318      0.233         0.917        0.083      0.877                       0.106
+              Smoker      1.434      0.248         0.979        0.021      0.890                       0.136
+              Stroke      2.163      0.440         1.000        0.000      0.941                       0.342
+             Veggies      0.850      0.137         0.146        0.854      0.786                       0.025
+            sex_male      1.168      0.203         0.792        0.146      0.781                       0.121
+2026-10-25 09:03:01,117 | INFO | Answers parsed per model:
+model
+gemma3/27b           12
+gpt-oss/20b          12
+mistral-small/24b    12
+qwen3/32b            12
+2026-10-25 09:03:01,119 | INFO | Pooled prior table:
+                  variable  or_pooled  log_or_sd  share_higher  share_lower  p_nonnull  between_model_sd_of_log_or
+                       age      1.353      0.200         1.000        0.000      0.919                       0.131
+     aspirin_within_3_days      0.858      0.185         0.000        0.875      0.601                       0.029
+       atrial_fibrillation      1.684      0.236         1.000        0.000      0.870                       0.098
+brainstem_cerebellar_signs      2.280      0.387         1.000        0.000      0.915                       0.255
+   ct_before_randomisation      0.961      0.175         0.104        0.458      0.474                       0.010
+          deficit_arm_hand      1.526      0.253         0.958        0.000      0.771                       0.118
+              deficit_face      1.508      0.251         0.958        0.000      0.749                       0.141
+          deficit_leg_foot      1.416      0.224         0.958        0.021      0.728                       0.090
+               delay_hours      1.222      0.148         0.979        0.021      0.757                       0.058
+                    drowsy      2.190      0.338         1.000        0.000      0.896                       0.176
+                 dysphasia      1.681      0.281         1.000        0.000      0.832                       0.178
+                hemianopia      1.601      0.247         1.000        0.000      0.791                       0.128
+        heparin_within_24h      0.958      0.282         0.208        0.562      0.557                       0.069
+     infarct_visible_on_ct      2.090      0.382         1.000        0.000      0.904                       0.266
+             other_deficit      1.535      0.238         0.979        0.000      0.788                       0.118
+                  sex_male      1.198      0.137         0.938        0.000      0.641                       0.051
+              subtype_lacs      0.792      0.233         0.000        0.938      0.670                       0.066
+              subtype_pacs      1.638      0.305         0.938        0.021      0.813                       0.147
+              subtype_pocs      1.812      0.295         1.000        0.000      0.851                       0.142
+              subtype_tacs      2.287      0.402         0.979        0.000      0.885                       0.259
+        symptoms_on_waking      1.327      0.352         0.646        0.208      0.677                       0.243
+               systolic_bp      1.183      0.186         0.896        0.104      0.769                       0.048
+               unconscious      3.498      0.488         1.000        0.000      0.959                       0.329
+     visuospatial_disorder      1.609      0.249         1.000        0.000      0.792                       0.121
+2026-10-25 09:03:01,271 | INFO | Answers parsed per model:
+model
+gemma3/27b           12
+gpt-oss/20b          12
+mistral-small/24b    12
+qwen3/32b            12
+2026-10-25 09:03:01,273 | INFO | Pooled prior table:
+                  variable  or_pooled  log_or_sd  share_higher  share_lower  p_nonnull  between_model_sd_of_log_or
+                       age      1.371      0.221         1.000        0.000      0.937                       0.139
+     aspirin_within_3_days      0.884      0.181         0.000        0.792      0.585                       0.036
+       atrial_fibrillation      1.707      0.241         1.000        0.000      0.878                       0.084
+brainstem_cerebellar_signs      2.215      0.338         1.000        0.000      0.915                       0.213
+   ct_before_randomisation      0.960      0.135         0.021        0.354      0.452                       0.018
+          deficit_arm_hand      1.533      0.234         0.979        0.000      0.803                       0.088
+              deficit_face      1.492      0.258         0.938        0.021      0.797                       0.111
+          deficit_leg_foot      1.449      0.214         0.979        0.000      0.758                       0.071
+               delay_hours      1.205      0.142         0.958        0.000      0.744                       0.053
+                    drowsy      1.976      0.281         1.000        0.000      0.898                       0.103
+                 dysphasia      1.721      0.261         1.000        0.000      0.852                       0.146
+                hemianopia      1.615      0.269         0.958        0.000      0.789                       0.144
+        heparin_within_24h      0.943      0.245         0.125        0.521      0.560                       0.048
+     infarct_visible_on_ct      1.874      0.320         1.000        0.000      0.893                       0.197
+             other_deficit      1.469      0.217         0.958        0.000      0.764                       0.075
+                  sex_male      1.168      0.145         0.917        0.021      0.644                       0.040
+              subtype_lacs      0.782      0.245         0.000        0.938      0.672                       0.112
+              subtype_pacs      1.640      0.343         0.896        0.083      0.819                       0.203
+              subtype_pocs      1.934      0.315         1.000        0.000      0.872                       0.182
+              subtype_tacs      2.191      0.374         0.958        0.042      0.901                       0.229
+        symptoms_on_waking      1.278      0.325         0.604        0.229      0.678                       0.219
+               systolic_bp      1.200      0.181         0.875        0.083      0.771                       0.073
+               unconscious      3.126      0.448         1.000        0.000      0.955                       0.287
+     visuospatial_disorder      1.598      0.254         0.958        0.000      0.797                       0.109
+2026-10-25 09:03:01,315 | INFO | Answers parsed per model:
+model
+gemma3/27b           12
+gpt-oss/20b          12
+mistral-small/24b    12
+qwen3/32b            12
+2026-10-25 09:03:01,317 | INFO | Pooled prior table:
+             variable  or_pooled  log_or_sd  share_higher  share_lower  p_nonnull  between_model_sd_of_log_or
+                  age      1.453      0.278         1.000        0.000      0.976                       0.168
+                  bmi      1.375      0.183         1.000        0.000      0.910                       0.087
+        bp_medication      1.403      0.341         0.875        0.104      0.874                       0.123
+     coronary_disease      2.021      0.454         1.000        0.000      0.926                       0.352
+       current_smoker      1.439      0.204         1.000        0.000      0.866                       0.106
+        diabetes_told      2.805      0.480         1.000        0.000      0.982                       0.365
+         diastolic_bp      1.304      0.172         1.000        0.000      0.881                       0.075
+      education_level      0.875      0.150         0.250        0.750      0.685                       0.057
+          ever_smoked      1.325      0.189         1.000        0.000      0.797                       0.100
+                hba1c      1.748      0.356         1.000        0.000      0.940                       0.221
+      hdl_cholesterol      0.883      0.163         0.021        0.958      0.656                       0.069
+         heart_attack      2.057      0.475         1.000        0.000      0.913                       0.397
+        heart_failure      2.455      0.479         1.000        0.000      0.948                       0.374
+ income_poverty_ratio      0.872      0.170         0.208        0.792      0.699                       0.059
+     potassium_intake      0.928      0.121         0.208        0.750      0.583                       0.025
+recreational_activity      0.830      0.156         0.062        0.938      0.717                       0.055
+             sex_male      1.246      0.206         0.917        0.042      0.777                       0.124
+        sodium_intake      1.192      0.136         1.000        0.000      0.704                       0.048
+               stroke      2.213      0.503         1.000        0.000      0.921                       0.400
+          systolic_bp      1.378      0.196         1.000        0.000      0.930                       0.083
+         told_high_bp      1.767      0.337         1.000        0.000      0.937                       0.188
+    total_cholesterol      1.149      0.106         0.917        0.000      0.677                       0.033
+                waist      1.338      0.171         1.000        0.000      0.880                       0.076
+2026-10-25 09:03:01,343 | INFO | Answers parsed per model:
+model
+gemma3/27b           12
+gpt-oss/20b          12
+mistral-small/24b    12
+qwen3/32b            12
+2026-10-25 09:03:01,344 | INFO | Pooled prior table:
+             variable  or_pooled  log_or_sd  share_higher  share_lower  p_nonnull  between_model_sd_of_log_or
+                  age      1.401      0.244         1.000        0.000      0.982                       0.153
+                  bmi      1.443      0.215         1.000        0.000      0.965                       0.090
+     coronary_disease      2.218      0.448         1.000        0.000      0.948                       0.346
+       current_smoker      1.459      0.203         1.000        0.000      0.894                       0.098
+        diabetes_told      2.253      0.359         1.000        0.000      0.971                       0.263
+      education_level      0.880      0.119         0.208        0.792      0.736                       0.008
+          ever_smoked      1.311      0.164         1.000        0.000      0.843                       0.069
+                hba1c      1.523      0.286         1.000        0.000      0.921                       0.118
+      hdl_cholesterol      0.865      0.138         0.062        0.938      0.756                       0.020
+         heart_attack      2.284      0.491         1.000        0.000      0.940                       0.393
+        heart_failure      2.656      0.505         1.000        0.000      0.955                       0.409
+ income_poverty_ratio      0.874      0.148         0.188        0.812      0.727                       0.023
+     potassium_intake      0.887      0.128         0.167        0.833      0.728                       0.022
+recreational_activity      0.792      0.167         0.062        0.938      0.840                       0.028
+             sex_male      1.284      0.132         1.000        0.000      0.879                       0.045
+        sodium_intake      1.244      0.160         1.000        0.000      0.826                       0.071
+               stroke      2.385      0.491         1.000        0.000      0.942                       0.394
+    total_cholesterol      1.155      0.104         0.979        0.000      0.750                       0.020
+                waist      1.429      0.202         1.000        0.000      0.946                       0.091
+2026-10-25 09:03:01,375 | INFO | Answers parsed per model:
+model
+gemma3/27b           12
+gpt-oss/20b          12
+mistral-small/24b    12
+qwen3/32b            12
+2026-10-25 09:03:01,377 | INFO | Pooled prior table:
+                    variable  or_pooled  log_or_sd  share_higher  share_lower  p_nonnull  between_model_sd_of_log_or
+          admission_elective      0.787      0.181         0.000        0.979      0.762                       0.037
+         admission_emergency      1.505      0.185         1.000        0.000      0.896                       0.096
+            admission_urgent      1.460      0.178         1.000        0.000      0.864                       0.099
+ admitted_via_emergency_room      1.477      0.191         1.000        0.000      0.883                       0.115
+       admitted_via_referral      0.863      0.146         0.000        0.958      0.656                       0.040
+                         age      1.150      0.115         0.979        0.000      0.800                       0.063
+            days_in_hospital      1.194      0.148         0.958        0.042      0.807                       0.042
+         diabetes_medication      0.972      0.152         0.146        0.375      0.510                       0.053
+           diagnoses_entered      1.231      0.134         1.000        0.000      0.778                       0.056
+             discharged_home      0.771      0.261         0.062        0.917      0.797                       0.127
+      discharged_home_health      0.974      0.323         0.458        0.500      0.780                       0.240
+      discharged_to_facility      1.706      0.338         0.979        0.021      0.888                       0.275
+ emergency_visits_prior_year      1.363      0.178         1.000        0.000      0.842                       0.090
+               hba1c_above_7      1.419      0.194         1.000        0.000      0.859                       0.110
+               hba1c_above_8      1.637      0.231         1.000        0.000      0.910                       0.152
+  inpatient_stays_prior_year      1.400      0.177         1.000        0.000      0.865                       0.092
+           insulin_decreased      1.019      0.305         0.417        0.542      0.721                       0.108
+           insulin_increased      1.388      0.160         1.000        0.000      0.809                       0.070
+              insulin_steady      0.878      0.157         0.042        0.729      0.631                       0.049
+                   lab_tests      1.157      0.122         0.938        0.021      0.719                       0.045
+          medication_changed      1.349      0.149         1.000        0.000      0.816                       0.046
+                 medications      1.216      0.133         1.000        0.000      0.769                       0.051
+outpatient_visits_prior_year      0.961      0.175         0.271        0.729      0.695                       0.090
+                  procedures      1.244      0.129         1.000        0.000      0.793                       0.031
+                    sex_male      1.114      0.121         0.813        0.062      0.624                       0.063
+2026-10-25 09:03:01,470 | INFO | Answers parsed per model:
+model
+gemma3/27b           12
+gpt-oss/20b          12
+mistral-small/24b    12
+qwen3/32b            12
+2026-10-25 09:03:01,472 | INFO | Pooled prior table:
+                         variable  or_pooled  log_or_sd  share_higher  share_lower  p_nonnull  between_model_sd_of_log_or
+                              age      1.370      0.233         1.000        0.000      0.929                       0.157
+                          albumin      0.865      0.535         0.021        0.979      0.876                       0.371
+                        bilirubin      1.581      0.243         1.000        0.000      0.865                       0.110
+                              bun      1.510      0.220         1.000        0.000      0.879                       0.077
+                       coma_score      1.823      0.380         1.000        0.000      0.913                       0.230
+                       creatinine      1.627      0.253         1.000        0.000      0.906                       0.101
+                     dx_cirrhosis      2.205      0.306         1.000        0.000      0.904                       0.115
+                  dx_colon_cancer      1.750      0.306         1.000        0.000      0.820                       0.099
+                          dx_coma      3.296      0.502         1.000        0.000      0.950                       0.306
+                          dx_copd      1.671      0.256         1.000        0.000      0.847                       0.073
+                 dx_heart_failure      1.997      0.300         1.000        0.000      0.898                       0.100
+                   dx_lung_cancer      1.973      0.304         1.000        0.000      0.860                       0.084
+ dx_multiorgan_failure_malignancy      3.135      0.499         1.000        0.000      0.943                       0.295
+dx_resp_failure_multiorgan_sepsis      3.391      0.493         1.000        0.000      0.961                       0.308
+                          glucose      1.336      0.178         1.000        0.000      0.795                       0.046
+                       heart_rate      1.336      0.189         1.000        0.000      0.804                       0.083
+                          mean_bp      0.927      0.478         0.021        0.979      0.840                       0.352
+                num_comorbidities      1.507      0.232         1.000        0.000      0.904                       0.148
+                             pafi      0.890      0.648         0.021        0.979      0.907                       0.483
+                               ph      0.855      0.588         0.083        0.917      0.852                       0.413
+                        resp_rate      1.425      0.207         1.000        0.000      0.845                       0.087
+                         sex_male      1.209      0.129         1.000        0.000      0.690                       0.035
+                           sodium      0.956      0.415         0.125        0.875      0.785                       0.277
+                      temperature      1.227      0.361         0.688        0.312      0.783                       0.104
+                     urine_output      0.880      0.541         0.021        0.979      0.840                       0.382
+                              wbc      1.405      0.188         1.000        0.000      0.822                       0.067
+2026-10-25 09:03:01,498 | INFO | Answers parsed per model:
+model
+gemma3/27b           12
+gpt-oss/20b          12
+mistral-small/24b    12
+qwen3/32b            12
+2026-10-25 09:03:01,500 | INFO | Pooled prior table:
+            variable  or_pooled  log_or_sd  share_higher  share_lower  p_nonnull  between_model_sd_of_log_or
+                 Age      1.492      0.251         1.000        0.000      0.955                       0.153
+       AnyHealthcare      0.814      0.259         0.104        0.875      0.790                       0.078
+                 BMI      1.828      0.266         1.000        0.000      0.981                       0.088
+           CholCheck      0.877      0.212         0.104        0.750      0.660                       0.047
+            DiffWalk      1.868      0.371         1.000        0.000      0.883                       0.292
+           Education      0.856      0.142         0.125        0.875      0.794                       0.017
+              Fruits      0.840      0.150         0.125        0.875      0.736                       0.053
+             GenHlth      1.228      0.303         0.771        0.229      0.850                       0.233
+HeartDiseaseorAttack      2.369      0.476         1.000        0.000      0.950                       0.396
+              HighBP      2.056      0.396         1.000        0.000      0.943                       0.311
+            HighChol      1.782      0.394         1.000        0.000      0.893                       0.324
+   HvyAlcoholConsump      1.358      0.222         0.958        0.021      0.751                       0.107
+              Income      0.857      0.144         0.125        0.875      0.763                       0.023
+            MentHlth      1.236      0.205         0.917        0.083      0.795                       0.068
+         NoDocbcCost      1.577      0.247         1.000        0.000      0.840                       0.155
+        PhysActivity      0.762      0.190         0.146        0.854      0.871                       0.054
+            PhysHlth      1.316      0.232         0.917        0.083      0.859                       0.078
+              Smoker      1.467      0.235         1.000        0.000      0.863                       0.148
+              Stroke      2.228      0.442         1.000        0.000      0.929                       0.347
+             Veggies      0.832      0.149         0.125        0.875      0.746                       0.044
+            sex_male      1.145      0.206         0.750        0.167      0.740                       0.147
+2026-10-25 09:03:01,540 | INFO | Answers parsed per model:
+model
+gemma3/27b             12
+gpt-oss/20b            12
+mistral-small/24b      12
+openai/gpt-oss-120b    20
+qwen/qwen3.8-27b       20
+qwen3/32b              12
+2026-10-25 09:03:01,541 | INFO | Pooled prior table:
+            variable  or_pooled  log_or_sd  share_higher  share_lower  p_nonnull  between_model_sd_of_log_or
+                 Age      1.473      0.250         1.000        0.000      0.957                       0.138
+       AnyHealthcare      0.837      0.247         0.128        0.850      0.791                       0.075
+                 BMI      1.800      0.274         0.992        0.008      0.980                       0.119
+           CholCheck      0.905      0.211         0.144        0.700      0.665                       0.060
+            DiffWalk      1.701      0.348         1.000        0.000      0.874                       0.273
+           Education      0.865      0.128         0.083        0.917      0.783                       0.020
+              Fruits      0.861      0.139         0.092        0.892      0.688                       0.057
+             GenHlth      1.246      0.276         0.831        0.169      0.855                       0.194
+HeartDiseaseorAttack      2.129      0.445         1.000        0.000      0.947                       0.363
+              HighBP      1.898      0.373         1.000        0.000      0.942                       0.292
+            HighChol      1.663      0.366         1.000        0.000      0.889                       0.294
+   HvyAlcoholConsump      1.287      0.214         0.922        0.056      0.725                       0.118
+              Income      0.866      0.133         0.083        0.917      0.760                       0.026
+            MentHlth      1.195      0.183         0.936        0.064      0.763                       0.074
+         NoDocbcCost      1.474      0.250         0.967        0.033      0.830                       0.159
+        PhysActivity      0.775      0.174         0.106        0.894      0.877                       0.051
+            PhysHlth      1.274      0.217         0.936        0.064      0.840                       0.084
+              Smoker      1.391      0.221         0.983        0.008      0.848                       0.143
+              Stroke      2.004      0.421         1.000        0.000      0.926                       0.323
+             Veggies      0.854      0.139         0.092        0.908      0.702                       0.053
+            sex_male      1.157      0.185         0.817        0.119      0.741                       0.121
+2026-10-25 09:03:01,570 | INFO | Answers parsed per model:
+model
+gemma3/27b           12
+gpt-oss/20b          12
+mistral-small/24b    12
+qwen3/32b            12
+2026-10-25 09:03:01,572 | INFO | Pooled prior table:
+                  variable  or_pooled  log_or_sd  share_higher  share_lower  p_nonnull  between_model_sd_of_log_or
+                       age      1.382      0.237         1.000        0.000      0.913                       0.158
+     aspirin_within_3_days      0.841      0.214         0.000        0.854      0.565                       0.048
+       atrial_fibrillation      1.820      0.300         1.000        0.000      0.876                       0.142
+brainstem_cerebellar_signs      2.458      0.448         1.000        0.000      0.910                       0.300
+   ct_before_randomisation      0.949      0.180         0.062        0.438      0.430                       0.024
+          deficit_arm_hand      1.601      0.280         0.958        0.000      0.786                       0.148
+              deficit_face      1.579      0.288         0.958        0.000      0.754                       0.175
+          deficit_leg_foot      1.475      0.257         0.958        0.021      0.730                       0.120
+               delay_hours      1.212      0.190         0.938        0.021      0.719                       0.080
+                    drowsy      2.312      0.376         1.000        0.000      0.906                       0.213
+                 dysphasia      1.863      0.337         1.000        0.000      0.854                       0.210
+                hemianopia      1.773      0.325         1.000        0.000      0.805                       0.184
+        heparin_within_24h      0.945      0.350         0.229        0.542      0.528                       0.161
+     infarct_visible_on_ct      2.212      0.429         1.000        0.000      0.907                       0.318
+             other_deficit      1.594      0.251         1.000        0.000      0.801                       0.102
+                  sex_male      1.210      0.162         0.938        0.000      0.624                       0.050
+              subtype_lacs      0.776      0.275         0.000        0.958      0.651                       0.082
+              subtype_pacs      1.792      0.344         0.979        0.000      0.834                       0.175
+              subtype_pocs      1.836      0.388         0.958        0.042      0.841                       0.192
+              subtype_tacs      2.408      0.457         0.979        0.000      0.893                       0.294
+        symptoms_on_waking      1.431      0.372         0.729        0.104      0.678                       0.239
+               systolic_bp      1.242      0.180         0.958        0.021      0.768                       0.032
+               unconscious      3.700      0.501         1.000        0.000      0.963                       0.341
+     visuospatial_disorder      1.732      0.309         1.000        0.000      0.796                       0.162
+2026-10-25 09:03:01,616 | INFO | Answers parsed per model:
+model
+gemma3/27b             12
+gpt-oss/20b            12
+mistral-small/24b      12
+openai/gpt-oss-120b    20
+qwen/qwen3.8-27b       20
+qwen3/32b              12
+2026-10-25 09:03:01,617 | INFO | Pooled prior table:
+                  variable  or_pooled  log_or_sd  share_higher  share_lower  p_nonnull  between_model_sd_of_log_or
+                       age      1.382      0.229         1.000        0.000      0.914                       0.142
+     aspirin_within_3_days      0.856      0.209         0.008        0.828      0.520                       0.073
+       atrial_fibrillation      1.680      0.317         0.967        0.017      0.823                       0.187
+brainstem_cerebellar_signs      2.135      0.450         0.992        0.008      0.871                       0.319
+   ct_before_randomisation      0.969      0.167         0.067        0.333      0.360                       0.036
+          deficit_arm_hand      1.480      0.287         0.922        0.000      0.721                       0.179
+              deficit_face      1.443      0.290         0.922        0.000      0.680                       0.196
+          deficit_leg_foot      1.377      0.263         0.906        0.022      0.664                       0.151
+               delay_hours      1.196      0.189         0.950        0.014      0.677                       0.069
+                    drowsy      2.317      0.383         1.000        0.000      0.909                       0.183
+                 dysphasia      1.649      0.351         0.958        0.008      0.779                       0.247
+                hemianopia      1.585      0.340         0.942        0.000      0.720                       0.234
+        heparin_within_24h      0.964      0.324         0.261        0.503      0.498                       0.137
+     infarct_visible_on_ct      1.977      0.436         0.967        0.008      0.852                       0.305
+             other_deficit      1.472      0.266         0.942        0.000      0.726                       0.147
+                  sex_male      1.170      0.166         0.850        0.000      0.547                       0.063
+              subtype_lacs      0.756      0.270         0.000        0.964      0.675                       0.077
+              subtype_pacs      1.591      0.362         0.928        0.017      0.760                       0.237
+              subtype_pocs      1.657      0.398         0.922        0.069      0.797                       0.222
+              subtype_tacs      2.253      0.438         0.978        0.008      0.891                       0.259
+        symptoms_on_waking      1.342      0.338         0.728        0.078      0.612                       0.216
+               systolic_bp      1.225      0.176         0.947        0.031      0.751                       0.033
+               unconscious      3.728      0.539         1.000        0.000      0.961                       0.334
+     visuospatial_disorder      1.546      0.328         0.925        0.000      0.707                       0.222
+2026-10-25 09:03:01,646 | INFO | Answers parsed per model:
+model
+gemma3/27b           12
+gpt-oss/20b          12
+mistral-small/24b    12
+qwen3/32b            12
+2026-10-25 09:03:01,648 | INFO | Pooled prior table:
+                  variable  or_pooled  log_or_sd  share_higher  share_lower  p_nonnull  between_model_sd_of_log_or
+                       age      1.430      0.240         1.000        0.000      0.931                       0.146
+     aspirin_within_3_days      0.848      0.208         0.000        0.854      0.602                       0.041
+       atrial_fibrillation      1.807      0.262         1.000        0.000      0.897                       0.099
+brainstem_cerebellar_signs      2.344      0.394         1.000        0.000      0.915                       0.264
+   ct_before_randomisation      0.969      0.143         0.042        0.354      0.404                       0.011
+          deficit_arm_hand      1.613      0.271         1.000        0.000      0.812                       0.116
+              deficit_face      1.584      0.281         1.000        0.000      0.809                       0.141
+          deficit_leg_foot      1.507      0.239         1.000        0.000      0.765                       0.099
+               delay_hours      1.240      0.166         0.979        0.000      0.728                       0.057
+                    drowsy      2.088      0.305         1.000        0.000      0.896                       0.123
+                 dysphasia      1.838      0.314         1.000        0.000      0.857                       0.191
+                hemianopia      1.740      0.293         1.000        0.000      0.821                       0.153
+        heparin_within_24h      0.901      0.240         0.083        0.625      0.539                       0.068
+     infarct_visible_on_ct      2.009      0.353         1.000        0.000      0.898                       0.225
+             other_deficit      1.563      0.255         1.000        0.000      0.775                       0.099
+                  sex_male      1.207      0.154         0.917        0.000      0.633                       0.033
+              subtype_lacs      0.788      0.238         0.000        0.958      0.674                       0.043
+              subtype_pacs      1.737      0.352         0.938        0.042      0.818                       0.196
+              subtype_pocs      1.949      0.373         0.979        0.021      0.862                       0.209
+              subtype_tacs      2.327      0.388         1.000        0.000      0.906                       0.246
+        symptoms_on_waking      1.320      0.368         0.646        0.250      0.697                       0.270
+               systolic_bp      1.194      0.216         0.812        0.146      0.758                       0.061
+               unconscious      3.427      0.451         1.000        0.000      0.958                       0.297
+     visuospatial_disorder      1.714      0.299         1.000        0.000      0.820                       0.150
+2026-10-25 09:03:01,688 | INFO | Answers parsed per model:
+model
+gemma3/27b             12
+gpt-oss/20b            12
+mistral-small/24b      12
+openai/gpt-oss-120b    20
+qwen/qwen3.8-27b       20
+qwen3/32b              12
+2026-10-25 09:03:01,690 | INFO | Pooled prior table:
+                  variable  or_pooled  log_or_sd  share_higher  share_lower  p_nonnull  between_model_sd_of_log_or
+                       age      1.443      0.252         1.000        0.000      0.933                       0.140
+     aspirin_within_3_days      0.864      0.196         0.008        0.811      0.540                       0.064
+       atrial_fibrillation      1.711      0.266         0.992        0.008      0.886                       0.126
+brainstem_cerebellar_signs      2.058      0.399         0.992        0.008      0.887                       0.288
+   ct_before_randomisation      0.976      0.128         0.036        0.269      0.334                       0.015
+          deficit_arm_hand      1.529      0.260         1.000        0.000      0.797                       0.125
+              deficit_face      1.475      0.272         0.983        0.000      0.762                       0.153
+          deficit_leg_foot      1.430      0.234         0.983        0.000      0.735                       0.112
+               delay_hours      1.204      0.160         0.978        0.000      0.681                       0.062
+                    drowsy      2.062      0.311         1.000        0.000      0.903                       0.104
+                 dysphasia      1.671      0.316         0.992        0.008      0.820                       0.208
+                hemianopia      1.593      0.299         0.975        0.000      0.757                       0.190
+        heparin_within_24h      0.936      0.255         0.197        0.558      0.510                       0.078
+     infarct_visible_on_ct      1.815      0.361         0.983        0.008      0.860                       0.234
+             other_deficit      1.466      0.256         0.983        0.000      0.726                       0.129
+                  sex_male      1.164      0.155         0.836        0.000      0.562                       0.060
+              subtype_lacs      0.771      0.234         0.000        0.964      0.700                       0.049
+              subtype_pacs      1.578      0.343         0.933        0.036      0.769                       0.218
+              subtype_pocs      1.761      0.367         0.961        0.031      0.835                       0.226
+              subtype_tacs      2.173      0.371         0.992        0.008      0.909                       0.223
+        symptoms_on_waking      1.263      0.329         0.647        0.183      0.629                       0.230
+               systolic_bp      1.190      0.198         0.858        0.106      0.750                       0.050
+               unconscious      3.354      0.459         1.000        0.000      0.960                       0.281
+     visuospatial_disorder      1.561      0.306         0.958        0.000      0.748                       0.194
+2026-10-25 09:03:01,717 | INFO | Answers parsed per model:
+model
+gemma3/27b           12
+gpt-oss/20b          12
+mistral-small/24b    12
+qwen3/32b            12
+2026-10-25 09:03:01,719 | INFO | Pooled prior table:
+             variable  or_pooled  log_or_sd  share_higher  share_lower  p_nonnull  between_model_sd_of_log_or
+                  age      1.505      0.272         1.000        0.000      0.974                       0.157
+                  bmi      1.414      0.205         1.000        0.000      0.896                       0.078
+        bp_medication      1.546      0.415         0.896        0.083      0.889                       0.265
+     coronary_disease      2.177      0.493         1.000        0.000      0.920                       0.395
+       current_smoker      1.496      0.222         1.000        0.000      0.866                       0.116
+        diabetes_told      3.055      0.520         1.000        0.000      0.981                       0.386
+         diastolic_bp      1.358      0.200         1.000        0.000      0.877                       0.071
+      education_level      0.858      0.178         0.208        0.792      0.697                       0.057
+          ever_smoked      1.369      0.193         1.000        0.000      0.800                       0.105
+                hba1c      1.781      0.371         1.000        0.000      0.936                       0.201
+      hdl_cholesterol      0.871      0.153         0.021        0.958      0.665                       0.035
+         heart_attack      2.251      0.518         1.000        0.000      0.909                       0.428
+        heart_failure      2.730      0.522         1.000        0.000      0.948                       0.423
+ income_poverty_ratio      0.868      0.169         0.208        0.792      0.698                       0.050
+     potassium_intake      0.902      0.137         0.188        0.771      0.598                       0.029
+recreational_activity      0.800      0.190         0.000        1.000      0.731                       0.046
+             sex_male      1.270      0.203         0.917        0.021      0.767                       0.106
+        sodium_intake      1.207      0.133         1.000        0.000      0.693                       0.042
+               stroke      2.436      0.541         1.000        0.000      0.918                       0.438
+          systolic_bp      1.450      0.229         1.000        0.000      0.924                       0.087
+         told_high_bp      1.906      0.338         1.000        0.000      0.940                       0.225
+    total_cholesterol      1.161      0.125         0.917        0.000      0.659                       0.049
+                waist      1.377      0.184         1.000        0.000      0.879                       0.065
+2026-10-25 09:03:01,758 | INFO | Answers parsed per model:
+model
+gemma3/27b             12
+gpt-oss/20b            12
+mistral-small/24b      12
+openai/gpt-oss-120b    20
+qwen/qwen3.8-27b       20
+qwen3/32b              12
+2026-10-25 09:03:01,760 | INFO | Pooled prior table:
+             variable  or_pooled  log_or_sd  share_higher  share_lower  p_nonnull  between_model_sd_of_log_or
+                  age      1.531      0.272         1.000        0.000      0.972                       0.148
+                  bmi      1.336      0.196         1.000        0.000      0.879                       0.103
+        bp_medication      1.458      0.387         0.889        0.089      0.863                       0.233
+     coronary_disease      1.955      0.451         1.000        0.000      0.910                       0.361
+       current_smoker      1.415      0.215         0.992        0.008      0.848                       0.124
+        diabetes_told      2.936      0.497         1.000        0.000      0.979                       0.367
+         diastolic_bp      1.303      0.186         1.000        0.000      0.862                       0.086
+      education_level      0.874      0.159         0.147        0.853      0.690                       0.053
+          ever_smoked      1.294      0.190         0.992        0.008      0.770                       0.118
+                hba1c      1.659      0.337         1.000        0.000      0.932                       0.195
+      hdl_cholesterol      0.884      0.139         0.014        0.972      0.661                       0.037
+         heart_attack      1.985      0.477         1.000        0.000      0.893                       0.396
+        heart_failure      2.443      0.492         1.000        0.000      0.940                       0.387
+ income_poverty_ratio      0.879      0.153         0.147        0.853      0.704                       0.044
+     potassium_intake      0.913      0.122         0.125        0.847      0.574                       0.029
+recreational_activity      0.821      0.171         0.000        1.000      0.722                       0.054
+             sex_male      1.251      0.180         0.944        0.014      0.775                       0.090
+        sodium_intake      1.168      0.127         1.000        0.000      0.679                       0.057
+               stroke      2.112      0.508         1.000        0.000      0.903                       0.413
+          systolic_bp      1.404      0.217         1.000        0.000      0.919                       0.093
+         told_high_bp      1.786      0.324         1.000        0.000      0.933                       0.213
+    total_cholesterol      1.130      0.117         0.936        0.000      0.630                       0.055
+                waist      1.321      0.175         1.000        0.000      0.873                       0.079
+2026-10-25 09:03:01,784 | INFO | Answers parsed per model:
+model
+gemma3/27b           12
+gpt-oss/20b          12
+mistral-small/24b    12
+qwen3/32b            12
+2026-10-25 09:03:01,786 | INFO | Pooled prior table:
+             variable  or_pooled  log_or_sd  share_higher  share_lower  p_nonnull  between_model_sd_of_log_or
+                  age      1.504      0.346         1.000        0.000      0.983                       0.236
+                  bmi      1.468      0.224         1.000        0.000      0.966                       0.121
+     coronary_disease      2.359      0.476         1.000        0.000      0.946                       0.364
+       current_smoker      1.473      0.206         1.000        0.000      0.898                       0.093
+        diabetes_told      2.228      0.361         1.000        0.000      0.971                       0.253
+      education_level      0.870      0.119         0.188        0.812      0.752                       0.013
+          ever_smoked      1.311      0.170         1.000        0.000      0.839                       0.075
+                hba1c      1.529      0.302         1.000        0.000      0.932                       0.131
+      hdl_cholesterol      0.857      0.124         0.062        0.917      0.765                       0.029
+         heart_attack      2.397      0.520         1.000        0.000      0.938                       0.411
+        heart_failure      2.809      0.516         1.000        0.000      0.954                       0.399
+ income_poverty_ratio      0.876      0.120         0.189        0.811      0.750                       0.027
+     potassium_intake      0.867      0.126         0.104        0.896      0.757                       0.039
+recreational_activity      0.778      0.150         0.062        0.938      0.860                       0.038
+             sex_male      1.290      0.147         1.000        0.000      0.882                       0.073
+        sodium_intake      1.241      0.160         1.000        0.000      0.842                       0.067
+               stroke      2.543      0.528         1.000        0.000      0.944                       0.419
+    total_cholesterol      1.152      0.110         0.958        0.000      0.750                       0.012
+                waist      1.447      0.223         1.000        0.000      0.948                       0.117
+2026-10-25 09:03:01,823 | INFO | Answers parsed per model:
+model
+gemma3/27b             12
+gpt-oss/20b            12
+mistral-small/24b      12
+openai/gpt-oss-120b    20
+qwen/qwen3.8-27b       20
+qwen3/32b              12
+2026-10-25 09:03:01,824 | INFO | Pooled prior table:
+             variable  or_pooled  log_or_sd  share_higher  share_lower  p_nonnull  between_model_sd_of_log_or
+                  age      1.520      0.318         1.000        0.000      0.982                       0.207
+                  bmi      1.438      0.212         1.000        0.000      0.963                       0.107
+     coronary_disease      2.088      0.452         0.992        0.000      0.929                       0.346
+       current_smoker      1.395      0.199         1.000        0.000      0.879                       0.110
+        diabetes_told      2.037      0.344         1.000        0.000      0.967                       0.245
+      education_level      0.882      0.109         0.133        0.867      0.751                       0.023
+          ever_smoked      1.256      0.162         0.992        0.000      0.805                       0.086
+                hba1c      1.427      0.274         1.000        0.000      0.917                       0.145
+      hdl_cholesterol      0.875      0.119         0.042        0.944      0.736                       0.043
+         heart_attack      2.110      0.490         0.983        0.000      0.913                       0.383
+        heart_failure      2.446      0.501         0.992        0.000      0.933                       0.380
+ income_poverty_ratio      0.887      0.109         0.135        0.865      0.746                       0.029
+     potassium_intake      0.882      0.114         0.069        0.931      0.754                       0.039
+recreational_activity      0.793      0.140         0.042        0.958      0.866                       0.043
+             sex_male      1.283      0.141         1.000        0.000      0.883                       0.062
+        sodium_intake      1.210      0.146         1.000        0.000      0.843                       0.065
+               stroke      2.226      0.502         0.992        0.000      0.922                       0.393
+    total_cholesterol      1.128      0.104         0.964        0.008      0.706                       0.034
+                waist      1.413      0.209         1.000        0.000      0.947                       0.105
+2026-10-25 09:03:01,854 | INFO | Answers parsed per model:
+model
+gemma3/27b           12
+gpt-oss/20b          12
+mistral-small/24b    12
+qwen3/32b            12
+2026-10-25 09:03:01,856 | INFO | Pooled prior table:
+                    variable  or_pooled  log_or_sd  share_higher  share_lower  p_nonnull  between_model_sd_of_log_or
+          admission_elective      0.794      0.179         0.000        1.000      0.742                       0.038
+         admission_emergency      1.537      0.196         1.000        0.000      0.898                       0.103
+            admission_urgent      1.477      0.203         1.000        0.000      0.860                       0.106
+ admitted_via_emergency_room      1.498      0.203         1.000        0.000      0.883                       0.125
+       admitted_via_referral      0.896      0.146         0.021        0.854      0.612                       0.055
+                         age      1.149      0.117         0.958        0.021      0.810                       0.053
+            days_in_hospital      1.226      0.142         0.979        0.021      0.816                       0.053
+         diabetes_medication      0.955      0.145         0.104        0.396      0.461                       0.054
+           diagnoses_entered      1.264      0.134         1.000        0.000      0.793                       0.049
+             discharged_home      0.782      0.301         0.062        0.896      0.788                       0.171
+      discharged_home_health      1.021      0.306         0.500        0.479      0.766                       0.240
+      discharged_to_facility      1.674      0.407         0.938        0.062      0.891                       0.315
+ emergency_visits_prior_year      1.396      0.183         1.000        0.000      0.849                       0.099
+               hba1c_above_7      1.438      0.201         1.000        0.000      0.860                       0.113
+               hba1c_above_8      1.686      0.231         1.000        0.000      0.911                       0.142
+  inpatient_stays_prior_year      1.437      0.182         1.000        0.000      0.868                       0.097
+           insulin_decreased      1.055      0.289         0.396        0.542      0.703                       0.080
+           insulin_increased      1.375      0.222         0.958        0.042      0.799                       0.090
+              insulin_steady      0.882      0.168         0.042        0.667      0.620                       0.048
+                   lab_tests      1.178      0.128         0.958        0.042      0.748                       0.031
+          medication_changed      1.358      0.152         1.000        0.000      0.798                       0.040
+                 medications      1.240      0.133         1.000        0.000      0.786                       0.046
+outpatient_visits_prior_year      1.011      0.180         0.396        0.583      0.685                       0.110
+                  procedures      1.269      0.134         1.000        0.000      0.804                       0.030
+                    sex_male      1.114      0.122         0.750        0.000      0.605                       0.067
+2026-10-25 09:03:01,898 | INFO | Answers parsed per model:
+model
+gemma3/27b             12
+gpt-oss/20b            12
+mistral-small/24b      12
+openai/gpt-oss-120b    20
+qwen/qwen3.8-27b       20
+qwen3/32b              12
+2026-10-25 09:03:01,900 | INFO | Pooled prior table:
+                    variable  or_pooled  log_or_sd  share_higher  share_lower  p_nonnull  between_model_sd_of_log_or
+          admission_elective      0.800      0.168         0.000        1.000      0.767                       0.034
+         admission_emergency      1.477      0.190         1.000        0.000      0.904                       0.101
+            admission_urgent      1.405      0.194         1.000        0.000      0.866                       0.113
+ admitted_via_emergency_room      1.430      0.194         1.000        0.000      0.885                       0.122
+       admitted_via_referral      0.896      0.135         0.022        0.886      0.619                       0.046
+                         age      1.140      0.108         0.972        0.014      0.824                       0.046
+            days_in_hospital      1.217      0.137         0.986        0.014      0.833                       0.050
+         diabetes_medication      0.981      0.143         0.211        0.347      0.467                       0.059
+           diagnoses_entered      1.234      0.132         1.000        0.000      0.799                       0.060
+             discharged_home      0.791      0.282         0.075        0.897      0.824                       0.145
+      discharged_home_health      1.023      0.292         0.533        0.453      0.782                       0.214
+      discharged_to_facility      1.541      0.390         0.900        0.092      0.896                       0.289
+ emergency_visits_prior_year      1.344      0.177         1.000        0.000      0.853                       0.102
+               hba1c_above_7      1.343      0.200         1.000        0.000      0.834                       0.136
+               hba1c_above_8      1.539      0.242         1.000        0.000      0.894                       0.177
+  inpatient_stays_prior_year      1.395      0.182         1.000        0.000      0.871                       0.108
+           insulin_decreased      1.029      0.260         0.356        0.578      0.673                       0.077
+           insulin_increased      1.328      0.201         0.972        0.028      0.801                       0.090
+              insulin_steady      0.903      0.154         0.036        0.619      0.556                       0.052
+                   lab_tests      1.152      0.118         0.972        0.028      0.729                       0.041
+          medication_changed      1.294      0.155         0.992        0.000      0.779                       0.079
+                 medications      1.205      0.127         1.000        0.000      0.789                       0.057
+outpatient_visits_prior_year      1.030      0.168         0.489        0.489      0.695                       0.101
+                  procedures      1.219      0.136         0.992        0.008      0.781                       0.063
+                    sex_male      1.101      0.111         0.825        0.000      0.587                       0.061
+2026-10-25 09:03:01,932 | INFO | Answers parsed per model:
+model
+gemma3/27b           12
+gpt-oss/20b          12
+mistral-small/24b    12
+qwen3/32b            12
+2026-10-25 09:03:01,934 | INFO | Pooled prior table:
+                         variable  or_pooled  log_or_sd  share_higher  share_lower  p_nonnull  between_model_sd_of_log_or
+                              age      1.390      0.231         1.000        0.000      0.923                       0.120
+                          albumin      0.932      0.552         0.042        0.958      0.869                       0.403
+                        bilirubin      1.614      0.271         1.000        0.000      0.853                       0.130
+                              bun      1.570      0.243         1.000        0.000      0.872                       0.090
+                       coma_score      1.924      0.433         1.000        0.000      0.925                       0.213
+                       creatinine      1.663      0.266         1.000        0.000      0.898                       0.112
+                     dx_cirrhosis      2.347      0.357         1.000        0.000      0.904                       0.139
+                  dx_colon_cancer      1.800      0.335         1.000        0.000      0.808                       0.161
+                          dx_coma      3.621      0.616         1.000        0.000      0.955                       0.414
+                          dx_copd      1.686      0.296         0.979        0.000      0.824                       0.120
+                 dx_heart_failure      2.073      0.319         1.000        0.000      0.894                       0.122
+                   dx_lung_cancer      2.085      0.352         1.000        0.000      0.858                       0.167
+ dx_multiorgan_failure_malignancy      3.582      0.581         1.000        0.000      0.946                       0.366
+dx_resp_failure_multiorgan_sepsis      3.898      0.600         1.000        0.000      0.964                       0.383
+                          glucose      1.374      0.198         1.000        0.000      0.787                       0.057
+                       heart_rate      1.356      0.192         1.000        0.000      0.783                       0.071
+                          mean_bp      0.995      0.497         0.000        1.000      0.822                       0.371
+                num_comorbidities      1.506      0.232         1.000        0.000      0.893                       0.113
+                             pafi      0.882      0.702         0.000        1.000      0.911                       0.466
+                               ph      0.921      0.578         0.062        0.938      0.864                       0.429
+                        resp_rate      1.479      0.231         1.000        0.000      0.834                       0.093
+                         sex_male      1.211      0.145         0.917        0.000      0.656                       0.042
+                           sodium      1.004      0.433         0.125        0.875      0.781                       0.281
+                      temperature      1.298      0.297         0.687        0.292      0.750                       0.162
+                     urine_output      0.917      0.571         0.021        0.979      0.834                       0.351
+                              wbc      1.445      0.225         1.000        0.000      0.808                       0.095
+2026-10-25 09:03:01,980 | INFO | Answers parsed per model:
+model
+gemma3/27b             12
+gpt-oss/20b            12
+mistral-small/24b      12
+openai/gpt-oss-120b    20
+qwen/qwen3.8-27b       20
+qwen3/32b              12
+2026-10-25 09:03:01,982 | INFO | Pooled prior table:
+                         variable  or_pooled  log_or_sd  share_higher  share_lower  p_nonnull  between_model_sd_of_log_or
+                              age      1.390      0.223         1.000        0.000      0.920                       0.106
+                          albumin      0.928      0.517         0.036        0.964      0.875                       0.335
+                        bilirubin      1.557      0.268         1.000        0.000      0.849                       0.127
+                              bun      1.521      0.238         1.000        0.000      0.870                       0.090
+                       coma_score      1.952      0.445         1.000        0.000      0.924                       0.225
+                       creatinine      1.627      0.265         1.000        0.000      0.902                       0.110
+                     dx_cirrhosis      2.367      0.380         1.000        0.000      0.905                       0.169
+                  dx_colon_cancer      1.693      0.335         0.983        0.008      0.778                       0.160
+                          dx_coma      3.340      0.586         1.000        0.000      0.950                       0.368
+                          dx_copd      1.582      0.312         0.944        0.025      0.803                       0.140
+                 dx_heart_failure      1.964      0.327         0.992        0.000      0.881                       0.126
+                   dx_lung_cancer      2.028      0.361         0.992        0.008      0.855                       0.142
+ dx_multiorgan_failure_malignancy      3.537      0.564         1.000        0.000      0.950                       0.337
+dx_resp_failure_multiorgan_sepsis      3.508      0.576         1.000        0.000      0.960                       0.367
+                          glucose      1.336      0.190         1.000        0.000      0.788                       0.061
+                       heart_rate      1.327      0.187         1.000        0.000      0.792                       0.068
+                          mean_bp      0.981      0.457         0.008        0.992      0.828                       0.307
+                num_comorbidities      1.469      0.221         1.000        0.000      0.885                       0.106
+                             pafi      0.892      0.664         0.008        0.992      0.914                       0.391
+                               ph      0.936      0.557         0.042        0.958      0.870                       0.357
+                        resp_rate      1.440      0.223         1.000        0.000      0.841                       0.092
+                         sex_male      1.173      0.144         0.928        0.000      0.610                       0.057
+                           sodium      1.016      0.374         0.242        0.725      0.727                       0.231
+                      temperature      1.230      0.272         0.700        0.261      0.703                       0.153
+                     urine_output      0.927      0.536         0.031        0.969      0.844                       0.295
+                              wbc      1.363      0.220         0.992        0.000      0.766                       0.114
+2026-10-25 09:03:01,982 | INFO | ingested: {('adjusted', 'brfss_diabetes'): {'gemma3:27b': 12, 'gpt-oss:20b': 12, 'mistral-small:24b': 12, 'qwen3:32b': 12}, ('adjusted', 'ist_death_14d'): {'gemma3:27b': 12, 'gpt-oss:20b': 12, 'mistral-small:24b': 12, 'qwen3:32b': 12}, ('adjusted', 'ist_death_6mo'): {'gemma3:27b': 12, 'gpt-oss:20b': 12, 'mistral-small:24b': 12, 'qwen3:32b': 12}, ('adjusted', 'nhanes_ckd'): {'gemma3:27b': 12, 'gpt-oss:20b': 12, 'mistral-small:24b': 12, 'qwen3:32b': 12}, ('adjusted', 'nhanes_hypertension'): {'gemma3:27b': 12, 'gpt-oss:20b': 12, 'mistral-small:24b': 12, 'qwen3:32b': 12}, ('adjusted', 'readmission_30d'): {'gemma3:27b': 12, 'gpt-oss:20b': 13, 'mistral-small:24b': 12, 'qwen3:32b': 12}, ('adjusted', 'support2_hospital_death'): {'gemma3:27b': 12, 'gpt-oss:20b': 12, 'mistral-small:24b': 12, 'qwen3:32b': 12}, ('baseline', 'brfss_diabetes'): {'gemma3:27b': 12, 'gpt-oss:20b': 12, 'mistral-small:24b': 12, 'qwen3:32b': 12}, ('baseline', 'ist_death_14d'): {'gemma3:27b': 12, 'gpt-oss:20b': 12, 'mistral-small:24b': 12, 'qwen3:32b': 12}, ('baseline', 'ist_death_6mo'): {'gemma3:27b': 12, 'gpt-oss:20b': 12, 'mistral-small:24b': 12, 'qwen3:32b': 12}, ('baseline', 'nhanes_ckd'): {'gemma3:27b': 12, 'gpt-oss:20b': 12, 'mistral-small:24b': 12, 'qwen3:32b': 12}, ('baseline', 'nhanes_hypertension'): {'gemma3:27b': 12, 'gpt-oss:20b': 12, 'mistral-small:24b': 12, 'qwen3:32b': 12}, ('baseline', 'readmission_30d'): {'gemma3:27b': 12, 'gpt-oss:20b': 13, 'mistral-small:24b': 12, 'qwen3:32b': 12}, ('baseline', 'support2_hospital_death'): {'gemma3:27b': 12, 'gpt-oss:20b': 12, 'mistral-small:24b': 12, 'qwen3:32b': 12}}

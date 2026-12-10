@@ -1,0 +1,30 @@
+2026-10-22 14:20:59,586 | INFO | brfss_diabetes n=80: 30 draws done (307 s elapsed); mean AUC ridge 0.783, anchored LLM 0.802
+2026-10-22 14:27:25,986 | INFO | brfss_diabetes n=40: 30 draws done (694 s elapsed); mean AUC ridge 0.743, anchored LLM 0.774
+2026-10-22 14:35:13,730 | INFO | brfss_diabetes n=160: 30 draws done (1162 s elapsed); mean AUC ridge 0.801, anchored LLM 0.808
+2026-10-22 14:43:13,088 | INFO | ist_death_14d n=80: 30 draws done (1641 s elapsed); mean AUC ridge 0.751, anchored LLM 0.771
+2026-10-22 14:51:12,101 | INFO | ist_death_14d n=40: 30 draws done (2120 s elapsed); mean AUC ridge 0.699, anchored LLM 0.765
+2026-10-22 15:01:05,657 | INFO | ist_death_14d n=160: 30 draws done (2713 s elapsed); mean AUC ridge 0.774, anchored LLM 0.784
+2026-10-22 15:09:54,178 | INFO | ist_death_6mo n=80: 30 draws done (3242 s elapsed); mean AUC ridge 0.727, anchored LLM 0.760
+2026-10-22 15:19:41,106 | INFO | ist_death_6mo n=40: 30 draws done (3829 s elapsed); mean AUC ridge 0.692, anchored LLM 0.743
+2026-10-22 15:32:21,484 | INFO | ist_death_6mo n=160: 30 draws done (4589 s elapsed); mean AUC ridge 0.751, anchored LLM 0.765
+2026-10-22 15:42:48,546 | INFO | nhanes_ckd n=80: 30 draws done (5216 s elapsed); mean AUC ridge 0.765, anchored LLM 0.770
+2026-10-22 15:51:56,872 | INFO | nhanes_ckd n=40: 30 draws done (5765 s elapsed); mean AUC ridge 0.736, anchored LLM 0.763
+2026-10-22 16:00:48,405 | INFO | nhanes_ckd n=160: 30 draws done (6296 s elapsed); mean AUC ridge 0.777, anchored LLM 0.776
+2026-10-22 16:08:08,876 | INFO | nhanes_hypertension n=80: 30 draws done (6737 s elapsed); mean AUC ridge 0.781, anchored LLM 0.799
+2026-10-22 16:15:29,537 | INFO | nhanes_hypertension n=40: 30 draws done (7177 s elapsed); mean AUC ridge 0.772, anchored LLM 0.792
+2026-10-22 16:23:12,059 | INFO | nhanes_hypertension n=160: 30 draws done (7640 s elapsed); mean AUC ridge 0.808, anchored LLM 0.814
+2026-10-22 16:32:16,142 | INFO | readmission_30d n=80: 30 draws done (8184 s elapsed); mean AUC ridge 0.572, anchored LLM 0.599
+2026-10-22 16:41:28,830 | INFO | readmission_30d n=40: 30 draws done (8737 s elapsed); mean AUC ridge 0.548, anchored LLM 0.593
+2026-10-22 16:51:52,727 | INFO | readmission_30d n=160: 30 draws done (9361 s elapsed); mean AUC ridge 0.577, anchored LLM 0.594
+2026-10-22 17:01:39,918 | INFO | support2_hospital_death n=80: 30 draws done (9948 s elapsed); mean AUC ridge 0.727, anchored LLM 0.738
+2026-10-22 17:11:39,292 | INFO | support2_hospital_death n=40: 30 draws done (10547 s elapsed); mean AUC ridge 0.696, anchored LLM 0.718
+2026-10-22 17:22:47,678 | INFO | support2_hospital_death n=160: 30 draws done (11216 s elapsed); mean AUC ridge 0.757, anchored LLM 0.758
+2026-10-22 17:22:47,732 | INFO | prior accuracy:
+                dataset  n_variables  sign_agreement  spearman_prior_vs_oracle  mean_abs_prior  mean_abs_oracle
+         brfss_diabetes           21           0.667                     0.699           0.144            0.142
+          ist_death_14d           24           0.667                     0.541           0.127            0.153
+          ist_death_6mo           24           0.625                     0.528           0.131            0.139
+             nhanes_ckd           23           0.652                     0.508           0.154            0.122
+    nhanes_hypertension           19           0.737                     0.704           0.151            0.165
+        readmission_30d           25           0.680                     0.424           0.098            0.059
+support2_hospital_death           26           0.615                     0.664           0.227            0.161

@@ -1,0 +1,7 @@
+808ea4104146b94082b4249c0130dd1afaf2586cd58682b0e5756fb4cfe72a3b  prior_table_pooled.csv
+9a0ec09d72996c1099ccc07a00120257dd009ed320cda22c4325a2349a0d6105  prior_table_by_model.csv
+534914623c0b371c535fa81ef861a5b1cae69b9f86aabb83799d7af287e1e099  raw_answers/openai__gpt-oss-120b.jsonl
+a7b3792be73113ef82744a686e880b3f92e64527b746d1eb9699be27bd97f760  raw_answers/openai__gpt-oss-20b.jsonl
+0d5298107457e4c6d55afd16dce855a4d937e9e5b1c7b7d611fbd28ae7fd9e93  raw_answers/qwen__qwen3.8-27b.jsonl
+79dd8386a4e8e5cba014bef06a8e3cd4168fe1e8cacfb0d256cf4d6ed7a80d9d  prompts.jsonl
+Frozen 2026-10-20 00:28 before any use of the cohort outcome with these priors (P5). Do not edit the files listed here.

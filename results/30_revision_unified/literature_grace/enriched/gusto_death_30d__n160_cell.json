@@ -1,0 +1,15 @@
+{
+  "dataset": "gusto_death_30d",
+  "n": 160,
+  "arm": "enriched",
+  "prior_source": "literature_grace",
+  "R": 30,
+  "test_n": 6000,
+  "test_prevalence": 0.06983333333333333,
+  "pool_n": 26664,
+  "pool_prevalence": 0.06983198319831983,
+  "test_idx_sha256": "c3cb5b2c594e76865e44539d4bc7120e2c9788c60661a9ec2d01e195780f2f4e",
+  "train_idx_sha256": "86cdbffc66edabd07b248a4f0ee815bac6d202c90907a98314e2ca5813420afb",
+  "seconds": 85.9,
+  "tabpfn": {}
+}

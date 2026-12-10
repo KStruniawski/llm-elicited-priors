@@ -1,0 +1,9 @@
+source,kind,model,row_trials,mean_field_match_llm,mean_field_match_best_guesser,gap,mannwhitney_p,exact_row_matches,novel_exact_row_matches,header_test_exact_rows,classification
+gusto_rda,public,openai/gpt-oss-120b,12,0.497,0.532,-0.034,0.86587910001205,0,0,0,no evidence
+gusto_rda,public,qwen/qwen3.8-27b,12,0.494,0.532,-0.037,0.8399153220132447,0,0,0,no evidence
+nhanes_demo_g_2011_12,public,openai/gpt-oss-120b,12,0.201,0.536,-0.335,0.9999874715433376,0,0,0,no evidence
+nhanes_demo_g_2011_12,public,qwen/qwen3.8-27b,12,0.453,0.536,-0.083,0.9639125243320084,0,0,0,no evidence
+nhanes_diabetes_2011_14_derived,negative control,openai/gpt-oss-120b,12,0.227,0.39,-0.163,0.991494858300989,0,0,0,no evidence
+nhanes_diabetes_2011_14_derived,negative control,qwen/qwen3.8-27b,12,0.307,0.39,-0.083,0.9915572640094416,0,0,0,no evidence
+physionet2012_outcomes_a,public,openai/gpt-oss-120b,12,0.267,0.417,-0.15,0.9938789526786496,0,0,0,no evidence
+physionet2012_outcomes_a,public,qwen/qwen3.8-27b,12,0.283,0.417,-0.133,0.9563404836553904,0,0,0,no evidence

@@ -1,0 +1,142 @@
+{
+  "analysis": "posthoc_not_confirmation",
+  "command": [
+    "runner.py",
+    "--output",
+    "../../results/29_posthoc/revision_pilot_20261030",
+    "--jobs",
+    "4",
+    "--draws",
+    "2",
+    "--modes",
+    "original"
+  ],
+  "seed": 20261018,
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "python": "3.14.2 (main, Dec  5 2025, 16:49:16) [Clang 17.0.0 (clang-1700.4.4.1)]",
+  "versions": {
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.7.0"
+  },
+  "thread_environment": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  },
+  "threadpools": [
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 1,
+      "prefix": "libomp",
+      "filepath": "<ARTICLE_ROOT>/.venv_ml/lib/python3.14/site-packages/sklearn/.dylibs/libomp.dylib",
+      "version": null
+    }
+  ],
+  "numpy_build_config": {
+    "Compilers": {
+      "c": {
+        "name": "clang",
+        "linker": "ld64",
+        "version": "15.0.0",
+        "commands": "cc"
+      },
+      "cython": {
+        "name": "cython",
+        "linker": "cython",
+        "version": "3.3.0",
+        "commands": "cython"
+      },
+      "c++": {
+        "name": "clang",
+        "linker": "ld64",
+        "version": "15.0.0",
+        "commands": "c++"
+      }
+    },
+    "Machine Information": {
+      "host": {
+        "cpu": "aarch64",
+        "family": "aarch64",
+        "endian": "little",
+        "system": "darwin"
+      },
+      "build": {
+        "cpu": "aarch64",
+        "family": "aarch64",
+        "endian": "little",
+        "system": "darwin"
+      }
+    },
+    "Build Dependencies": {
+      "blas": {
+        "name": "accelerate",
+        "found": true,
+        "version": "unknown",
+        "detection method": "system",
+        "include directory": "unknown",
+        "lib directory": "unknown",
+        "openblas configuration": "unknown",
+        "pc file directory": "unknown"
+      },
+      "lapack": {
+        "name": "accelerate",
+        "found": true,
+        "version": "unknown",
+        "detection method": "system",
+        "include directory": "unknown",
+        "lib directory": "unknown",
+        "openblas configuration": "unknown",
+        "pc file directory": "unknown"
+      }
+    },
+    "Python Information": {
+      "path": "/private/var/folders/s6/5hzmn6lx4dz5nxs7k_0slzph0000gn/T/build-env-buaiw__1/bin/python",
+      "version": "3.14"
+    },
+    "SIMD Extensions": {
+      "baseline": [
+        "NEON",
+        "NEON_FP16",
+        "NEON_VFPV4",
+        "ASIMD"
+      ],
+      "found": [
+        "ASIMDHP",
+        "ASIMDDP"
+      ],
+      "not found": [
+        "ASIMDFHM"
+      ]
+    }
+  },
+  "sha256": {
+    "publication/posthoc/runner.py": "264a4eff18ab1a6a18fcc2dc9376d812a4ed01489c5a1ebf6f3ffd3c5aa14977",
+    "codes/anchor_methods.py": "dd597078c772a348d214b297410e5d72efc5937227dcd2f005fcd0a45a6fddb5",
+    "codes/common.py": "100da5443c1a2a73be2daf3fd998b8f16328e52f5720c16788bfa4bee37038b4",
+    "codes/25_public_dev_variants.py": "49b875c3ccb68606aaaab539deba30196e9d1505514d8e899b2c4c11de6f231c",
+    "results/26_confirmation_datasets/gusto_death_30d/pool.csv.gz": "8a8b902f20e437412a19bdb5f22fa4315c4ae8c15d6399cb27be0e3cf662c4ce",
+    "results/26_confirmation_datasets/gusto_death_30d/dictionary.csv": "bee611e2085adec86f4bf7c814640b075e90f48017a534c88b10bd6a631f7528",
+    "results/26_confirmation_datasets/gusto_death_30d/spec.json": "0baadd2c444fb9477b4942b677d9191dcb3bcaf2d4e425c96b60777ddd48a005",
+    "results/26_confirmation_elicitation/gusto_death_30d/prior_table_pooled.csv": "6e72aa952d36c50ac79c9e84e467057cc4b11dd45785443ab870be9440d5447c",
+    "results/26_confirmation_variants/groq_baseline/runs/gusto_death_30d__n40.csv": "69a3af4d2bb68b75c1c66e2452b4ad61dc88c9dd706ed0517ca416f22b8bf45f",
+    "results/26_confirmation_variants/groq_baseline/runs/gusto_death_30d__n80.csv": "3c8bac1fa3db7cc9deaaa589909c385fbd14fa9c963782ee15b075ff4ccc1cef",
+    "results/26_confirmation_datasets/nhanes_diabetes_2011_14/pool.csv.gz": "a801c2d0f6f7a50f590c30178cd4ff0b2e42a7cc36be8443a7809c708828dc71",
+    "results/26_confirmation_datasets/nhanes_diabetes_2011_14/dictionary.csv": "db24185333cb70c8ea11ed1e0cf8019bde36b923ff46a332669784fc3209380a",
+    "results/26_confirmation_datasets/nhanes_diabetes_2011_14/spec.json": "2877edb727bd24422d50d75d150968a113e96f17c4f1226d9242987f36f5319b",
+    "results/26_confirmation_elicitation/nhanes_diabetes_2011_14/prior_table_pooled.csv": "d46c6048b56e28181e6a8a9f3da095ea4bee8ffd30018cbe816b618dfa4744c4",
+    "results/26_confirmation_variants/groq_baseline/runs/nhanes_diabetes_2011_14__n40.csv": "0275bb2b60280245f141ec93c76714aa7595e72057cc0855f4c64443163c1dcc",
+    "results/26_confirmation_variants/groq_baseline/runs/nhanes_diabetes_2011_14__n80.csv": "fc5f87a7a28c80472bbf6aeba5db58a7823042ee1eaec4def0e9e1f462cb5046",
+    "results/26_confirmation_datasets/physionet2012_death/pool.csv.gz": "fabf1b6066862ac2065fda3d93ea3c81f98a430591d8689d3da952d0a44f2669",
+    "results/26_confirmation_datasets/physionet2012_death/dictionary.csv": "d6dc840e9c0e375d8fbc4f28c15e4b01f0d9c7c582342a7f681e0aba9f80e94e",
+    "results/26_confirmation_datasets/physionet2012_death/spec.json": "4f8f94c5e3448d58df8390efdc9ae258da9c9026cf7d1697003b1ed835b5802b",
+    "results/26_confirmation_elicitation/physionet2012_death/prior_table_pooled.csv": "6871b1b693bad4c800443240a0e601e2a239d7670bbaa0498018be132162288e",
+    "results/26_confirmation_variants/groq_baseline/runs/physionet2012_death__n40.csv": "31b835acd95dc53e93308aecf8aa7a4cf09809358734d9521467b72b66c3cdf3",
+    "results/26_confirmation_variants/groq_baseline/runs/physionet2012_death__n80.csv": "fe8c3ad2121ec2664149cc47eb7712f68c8b2f2c8cf93ebc4f5881ecb556f5d9"
+  },
+  "started": "2026-10-30T17:28:47+0100"
+}

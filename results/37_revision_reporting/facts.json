@@ -1,0 +1,112 @@
+{
+ "proposed - ridge n40": "0.038 (0.032 to 0.044)",
+ "proposed - ridge n80": "0.022 (0.014 to 0.030)",
+ "proposed - ridge n160": "0.012 (0.007 to 0.018)",
+ "proposed - ridge n320": "0.007 (0.003 to 0.011)",
+ "simple - ridge n40": "0.033 (0.025 to 0.040)",
+ "simple - ridge n80": "0.017 (0.008 to 0.025)",
+ "simple - ridge n160": "0.007 (0.002 to 0.012)",
+ "simple - ridge n320": "0.003 (\\ensuremath{-}0.000 to 0.006)",
+ "proposed - simple n40": "0.004 (0.001 to 0.008)",
+ "proposed - simple n80": "0.005 (0.003 to 0.007)",
+ "proposed - simple n320": "0.003 (0.002 to 0.005)",
+ "map - ridge n40": "0.052 (0.044 to 0.061)",
+ "map - ridge n80": "0.027 (0.018 to 0.035)",
+ "map - ridge n320": "0.008 (0.005 to 0.012)",
+ "map - proposed n40": "0.013 (0.009 to 0.017)",
+ "map - proposed n80": "0.004 (0.002 to 0.007)",
+ "map - proposed n320": "0.001 (0.001 to 0.002)",
+ "tabpfn_2_5 - ridge n80": "0.003 (\\ensuremath{-}0.007 to 0.014)",
+ "tabpfn_2_5 - ridge n320": "0.008 (0.003 to 0.013)",
+ "proposed - ridge development n40": "0.038 (0.030 to 0.046)",
+ "proposed - ridge development n80": "0.023 (0.014 to 0.033)",
+ "proposed - ridge development n160": "0.013 (0.005 to 0.021)",
+ "proposed - ridge development n320": "0.007 (0.001 to 0.013)",
+ "proposed - ridge held-out n40": "0.039 (0.017 to 0.060)",
+ "proposed - ridge held-out n80": "0.020 (\\ensuremath{-}0.018 to 0.058)",
+ "proposed - ridge held-out n160": "0.010 (\\ensuremath{-}0.005 to 0.024)",
+ "proposed - ridge held-out n320": "0.006 (\\ensuremath{-}0.007 to 0.020)",
+ "natural proposed - ridge n160": "0.020 (0.010 to 0.030)",
+ "natural proposed - ridge n320": "0.011 (0.004 to 0.018)",
+ "natural simple - ridge n160": "0.016 (0.006 to 0.025)",
+ "natural simple - ridge n320": "0.007 (\\ensuremath{-}0.000 to 0.013)",
+ "natural map - ridge n160": "0.025 (0.012 to 0.037)",
+ "natural map - ridge n320": "0.014 (0.007 to 0.021)",
+ "natural proposed - proposed__shuffled_mean n160": "0.026 (0.016 to 0.037)",
+ "natural proposed - proposed__shuffled_mean n320": "0.013 (0.006 to 0.020)",
+ "natural tabpfn_2_5 - ridge n160": "---",
+ "natural tabpfn_2_5 - ridge n320": "0.006 (0.001 to 0.012)",
+ "natural proposed - simple n160": "0.004 (0.002 to 0.007)",
+ "natural proposed - simple n320": "0.004 (0.002 to 0.006)",
+ "ratios proposed": [
+  0.59,
+  0.54,
+  0.57
+ ],
+ "range n40": [
+  "0.029",
+  "nhanes_ckd",
+  "0.052",
+  "physionet2012_death"
+ ],
+ "range n80": [
+  "0.006",
+  "nhanes_diabetes_2011_14",
+  "0.040",
+  "readmission_30d"
+ ],
+ "range n160": [
+  "0.002",
+  "nhanes_ckd",
+  "0.026",
+  "ist_death_6mo"
+ ],
+ "range n320": [
+  "0.000",
+  "nhanes_ckd",
+  "0.018",
+  "readmission_30d"
+ ],
+ "positives": {
+  "simple - ridge n40": 10,
+  "simple - ridge n80": 10,
+  "simple - ridge n160": 8,
+  "simple - ridge n320": 7,
+  "proposed - ridge n40": 10,
+  "proposed - ridge n80": 10,
+  "proposed - ridge n160": 10,
+  "proposed - ridge n320": 10,
+  "proposed - simple n40": 9,
+  "proposed - simple n80": 10,
+  "proposed - simple n160": 10,
+  "proposed - simple n320": 10,
+  "proposed__shuffled_mean - ridge n40": 2,
+  "proposed__shuffled_mean - ridge n80": 1,
+  "proposed__shuffled_mean - ridge n160": 1,
+  "proposed__shuffled_mean - ridge n320": 1,
+  "map - ridge n40": 10,
+  "map - ridge n80": 10,
+  "map - ridge n160": 10,
+  "map - ridge n320": 10,
+  "map - proposed n40": 10,
+  "map - proposed n80": 9,
+  "map - proposed n160": 9,
+  "map - proposed n320": 9,
+  "tabpfn_2_5 - ridge n80": 5,
+  "tabpfn_2_5 - ridge n320": 10
+ },
+ "carotid_coef_stability": {
+  "ridge": {
+   "median_sd": 0.26291799051635223,
+   "n_sign_share_ge_080": 20
+  },
+  "simple": {
+   "median_sd": 0.2792589696894569,
+   "n_sign_share_ge_080": 20
+  },
+  "proposed": {
+   "median_sd": 0.27074570882527155,
+   "n_sign_share_ge_080": 20
+  }
+ }
+}
