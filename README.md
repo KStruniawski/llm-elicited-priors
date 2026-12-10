@@ -1,5 +1,7 @@
 # When do large language model–elicited priors help small-sample clinical prediction?
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25045140.svg)](https://doi.org/10.5281/zenodo.25045140)
+
 Code, protocols, prompts, LLM answers, frozen prior tables and aggregate results for the article
 
 > Płoński A., Struniawski K., Konopka A., Płoński A.F., Jurczuk A., Gałażyn-Sidorczuk M., Zięba A., Matus Ł., Jurczuk M., Gabriel M.
@@ -60,4 +62,4 @@ Random seeds are fixed in the scripts and recorded in the manifests. The hyperpa
 
 ## Citation
 
-Please cite the article and this repository (see `CITATION.cff`).
+Please cite the article and this repository (see `CITATION.cff`). The repository is archived on Zenodo: https://doi.org/10.5281/zenodo.25045140.
